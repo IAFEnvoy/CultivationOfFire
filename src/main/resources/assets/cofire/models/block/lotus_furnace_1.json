@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "cofire:block/lotus_furnace_craft",
+    "particle": "cofire:block/still_iron"
+  },
+  "elements": []
+}

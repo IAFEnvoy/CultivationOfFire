@@ -1,0 +1,37 @@
+{
+  "variants": {
+    "phase=0": {
+      "model": "cofire:block/rain_lamp_cold"
+    },
+    "phase=1": {
+      "model": "cofire:block/rain_lamp_lit"
+    },
+    "phase=2": {
+      "model": "cofire:block/rain_lamp_cold"
+    },
+    "phase=3": {
+      "model": "cofire:block/rain_lamp_lit"
+    },
+    "phase=4": {
+      "model": "cofire:block/rain_lamp_cold"
+    },
+    "phase=5": {
+      "model": "cofire:block/rain_lamp_lit"
+    },
+    "phase=6": {
+      "model": "cofire:block/rain_lamp_lit"
+    },
+    "phase=7": {
+      "model": "cofire:block/rain_lamp_lit"
+    },
+    "phase=8": {
+      "model": "cofire:block/rain_lamp_lit"
+    },
+    "phase=9": {
+      "model": "cofire:block/rain_lamp_lit"
+    },
+    "phase=10": {
+      "model": "cofire:block/rain_lamp_lit"
+    }
+  }
+}

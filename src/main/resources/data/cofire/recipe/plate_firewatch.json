@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:ringing_iron",
+    "minecraft:amethyst_shard",
+    "minecraft:brick"
+  ],
+  "result": {
+    "id": "mxt:formation_plate",
+    "components": {
+      "mxt:formation_plate": {
+        "allowed": [
+          "cofire:firewatch"
+        ],
+        "formation": "cofire:firewatch"
+      }
+    }
+  }
+}

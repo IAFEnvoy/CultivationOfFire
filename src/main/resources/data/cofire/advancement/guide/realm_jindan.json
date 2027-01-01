@@ -1,0 +1,23 @@
+{
+  "parent": "cofire:guide/realm_zhuji",
+  "criteria": {
+    "breakthrough": {
+      "trigger": "mxt:breakthrough",
+      "conditions": {
+        "definition": "cofire:jindan"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:gold_block"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.realm_jindan.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.realm_jindan.description"
+    },
+    "announce_to_chat": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:kelp",
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "cofire:tidal_sprout",
+    "count": 2
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:amethyst_shard",
+  "auxiliary": "minecraft:glow_berries",
+  "catalyst": "minecraft:redstone",
+  "nature": "cofire:restore",
+  "result": "cofire:foundation",
+  "hint": "固脉筑基丹 · 紫水晶碎片、发光浆果、红石粉 · 开炉6灵，备齐突破条件后服用，破境回10灵",
+  "min_heat": 340,
+  "max_heat": 500,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 56,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 113,
+      "high": 272
+    },
+    "catalyst": {
+      "low": 226,
+      "high": 340
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:paper",
+    "cofire:rough_14",
+    "minecraft:iron_nugget"
+  ],
+  "result": {
+    "id": "cofire:text_blueprint",
+    "count": 1
+  }
+}

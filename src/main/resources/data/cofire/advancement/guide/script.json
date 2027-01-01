@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "held": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:ink_paper"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:ink_paper"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.script.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.script.description"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "cofire:guide/start"
+}

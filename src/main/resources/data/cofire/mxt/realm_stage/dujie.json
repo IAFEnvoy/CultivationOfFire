@@ -1,0 +1,21 @@
+{
+  "aura": "cofire:hearth",
+  "cultivate_condition": {
+    "type": "cofire:hearth_method"
+  },
+  "minor_stages": 9,
+  "breakthrough_exp": 2400,
+  "max_experience": 2400,
+  "costs": [
+    {
+      "type": "saturn:item",
+      "items": "minecraft:nether_star",
+      "amount": 1
+    },
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 90
+    }
+  ]
+}

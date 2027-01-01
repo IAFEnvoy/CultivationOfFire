@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:dried_kelp",
+    "minecraft:dead_bush"
+  ],
+  "result": {
+    "id": "cofire:dry_rush",
+    "count": 2
+  }
+}

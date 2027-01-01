@@ -1,0 +1,13 @@
+{
+  "exclusive_tags": [
+    "cofire:bone"
+  ],
+  "attribute_modifiers": [
+    {
+      "attribute": "minecraft:fall_damage_multiplier",
+      "operation": "add_multiplied_total",
+      "amount": -0.3,
+      "id": "cofire:body/light"
+    }
+  ]
+}

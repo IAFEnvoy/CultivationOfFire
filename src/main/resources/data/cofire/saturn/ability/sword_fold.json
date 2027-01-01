@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:golden_sword"
+  },
+  "cooldown": 100,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 11
+    }
+  ],
+  "condition": {
+    "type": "cofire:workshop_ready",
+    "move": 10
+  },
+  "entity_action": {
+    "type": "cofire:workshop_art",
+    "move": 10
+  }
+}

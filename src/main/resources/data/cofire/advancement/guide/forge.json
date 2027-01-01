@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "held": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:billet"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:billet"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.forge.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.forge.description"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "cofire:guide/iron"
+}

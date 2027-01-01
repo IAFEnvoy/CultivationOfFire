@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:berry_still",
+    "minecraft:copper_block",
+    "minecraft:glass",
+    "cofire:ringing_iron",
+    "cofire:ringing_iron"
+  ],
+  "result": {
+    "id": "cofire:great_still",
+    "count": 1
+  }
+}

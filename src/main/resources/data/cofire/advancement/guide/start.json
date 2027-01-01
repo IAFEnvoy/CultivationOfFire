@@ -1,0 +1,48 @@
+{
+  "criteria": {
+    "held": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:crafting_table"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:crafting_table"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.start.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.start.description"
+    },
+    "announce_to_chat": false,
+    "background": "minecraft:gui/advancements/backgrounds/stone"
+  },
+  "rewards": {
+    "recipes": [
+      "cofire:field_notes",
+      "cofire:manual",
+      "cofire:practice",
+      "cofire:optic_shadeglass",
+      "cofire:optic_sonar",
+      "cofire:reglass",
+      "cofire:brush",
+      "cofire:reed_paper",
+      "cofire:cinnabar",
+      "cofire:inkstone",
+      "cofire:sprig",
+      "cofire:bell",
+      "cofire:snow_cup",
+      "cofire:mirror_bean",
+      "cofire:rain_lamp",
+      "cofire:ringing_iron",
+      "cofire:drying_rack"
+    ]
+  }
+}

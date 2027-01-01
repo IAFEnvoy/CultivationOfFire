@@ -1,0 +1,41 @@
+{
+  "name": "溪石渊火",
+  "foundation": "minecraft:prismarine",
+  "neighbor": "minecraft:glowstone",
+  "moisture": false,
+  "vents": "EWE",
+  "temperature": 725,
+  "rate": 4,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 12739996,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "gift": {
+    "tier": 3,
+    "required": 10,
+    "offering": "minecraft:diamond",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 15
+      },
+      {
+        "kind": "strike",
+        "strength": 16
+      }
+    ],
+    "study": {
+      "realm": "cofire:jindan",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 4
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cofire:rbc/plant_warm",
+  "features": [
+    "cofire:rbc/plants/herb_cinder",
+    "cofire:rbc/plants/herb_wick",
+    "cofire:rbc/plants/herb_tongue",
+    "cofire:rbc/plants/herb_ash",
+    "cofire:rbc/plants/herb_sun",
+    "cofire:rbc/plants/herb_sand",
+    "cofire:rbc/plants/herb_wolf"
+  ],
+  "step": "vegetal_decoration"
+}

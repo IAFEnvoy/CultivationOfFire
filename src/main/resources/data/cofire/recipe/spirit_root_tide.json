@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:amethyst_shard",
+    "minecraft:emerald",
+    "minecraft:kelp"
+  ],
+  "result": {
+    "id": "mxt:spirit_root",
+    "components": {
+      "mxt:spirit_root": "cofire:tide"
+    }
+  }
+}

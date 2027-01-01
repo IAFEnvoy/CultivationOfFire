@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:beetroot",
+  "auxiliary": "minecraft:blaze_powder",
+  "catalyst": "minecraft:sugar",
+  "nature": "cofire:restore",
+  "result": "cofire:warm_breath",
+  "hint": "甜菜根 → 烈焰粉 → 糖 → 凝丹",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 5
+    }
+  ],
+  "min_heat": 340,
+  "max_heat": 500,
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 56,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 113,
+      "high": 272
+    },
+    "catalyst": {
+      "low": 226,
+      "high": 340
+    }
+  }
+}

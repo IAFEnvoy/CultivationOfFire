@@ -1,0 +1,9 @@
+{
+  "color": "#CE9660",
+  "overcomes": [
+    {
+      "elements": "cofire:water",
+      "multiplier": 1.12
+    }
+  ]
+}

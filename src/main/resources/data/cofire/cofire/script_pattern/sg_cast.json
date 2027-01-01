@@ -1,0 +1,27 @@
+{
+  "strokes": "963258741",
+  "inscription": "cofire:sg_cast",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 10
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 120,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:jindan",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.sg_cast",
+  "substrate": "cofire:ink_silk"
+}

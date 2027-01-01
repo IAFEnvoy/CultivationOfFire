@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cofire:item/clear_lens",
+    "layer1": "cofire:item/ringing_iron"
+  }
+}

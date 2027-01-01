@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:alloy",
+    "cofire:alloy",
+    "cofire:cell",
+    "cofire:scale_cord"
+  ],
+  "result": {
+    "id": "cofire:heart_blank"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["#cofire:cinnabar", "#cofire:cinnabar", "#cofire:cinnabar", "#cofire:ink_charcoal", "cofire:salt"],
+  "result": {"id": "cofire:sig_ink", "count": 3}
+}

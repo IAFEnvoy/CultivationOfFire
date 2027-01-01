@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "cofire:rbc_vein/water",
+  "step": "underground_ores"
+}

@@ -1,0 +1,82 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "cofire:block/desk_paper",
+    "1": "cofire:block/desk_wood",
+    "2": "cofire:block/desk_brush",
+    "3": "cofire:block/still_jade",
+    "4": "cofire:block/still_bronze",
+    "5": "cofire:block/still_iron",
+    "particle": "cofire:block/desk_wood"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        15,
+        2
+      ],
+      "to": [
+        14,
+        15.2,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            2,
+            0.8,
+            14,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            2,
+            0.8,
+            14,
+            1
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            2,
+            0.8,
+            14,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            2,
+            0.8,
+            14,
+            1
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ]
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ]
+        }
+      }
+    }
+  ]
+}

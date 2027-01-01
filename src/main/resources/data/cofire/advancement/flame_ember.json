@@ -1,0 +1,27 @@
+{
+  "parent": "cofire:guide/flame",
+  "criteria": {
+    "held": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:fire_vial"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:fire_vial"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.flame_ember.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.flame_ember.description"
+    },
+    "announce_to_chat": false
+  }
+}

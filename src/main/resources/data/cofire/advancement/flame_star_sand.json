@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:sea_lantern"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.flame_star_sand.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.flame_star_sand.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "parent": "cofire:guide/flame",
+  "criteria": {
+    "end_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:end_stone"
+          }
+        ]
+      }
+    },
+    "sea_lantern": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:sea_lantern"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "end_stone"
+    ],
+    [
+      "sea_lantern"
+    ]
+  ]
+}

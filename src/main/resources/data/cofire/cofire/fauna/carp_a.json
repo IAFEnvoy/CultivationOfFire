@@ -1,0 +1,7 @@
+{
+  "animal": "minecraft:salmon",
+  "tool": "minecraft:brush",
+  "result": "cofire:beast_carp_a",
+  "group": "cofire:carp",
+  "site": "river"
+}

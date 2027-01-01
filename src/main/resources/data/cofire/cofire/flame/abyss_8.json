@@ -1,0 +1,41 @@
+{
+  "name": "瓦霜渊火",
+  "foundation": "minecraft:quartz_block",
+  "neighbor": "minecraft:sculk",
+  "moisture": false,
+  "vents": "WWW",
+  "temperature": 665,
+  "rate": 6,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 12739904,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "gift": {
+    "tier": 3,
+    "required": 10,
+    "offering": "minecraft:diamond",
+    "powers": [
+      {
+        "kind": "temper",
+        "strength": 14
+      },
+      {
+        "kind": "simmer",
+        "strength": 15
+      }
+    ],
+    "study": {
+      "realm": "cofire:jindan",
+      "affinity": "cofire:mud",
+      "craft": "FORGING",
+      "practice": 4
+    }
+  }
+}

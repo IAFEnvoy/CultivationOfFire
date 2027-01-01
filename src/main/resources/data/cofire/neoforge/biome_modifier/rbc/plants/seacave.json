@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cofire:rbc/plant_seacave",
+  "features": [
+    "cofire:rbc/plants/herb_bellb"
+  ],
+  "step": "vegetal_decoration"
+}

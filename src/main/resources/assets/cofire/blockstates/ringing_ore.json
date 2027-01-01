@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "cofire:block/ringing_ore"
+    }
+  }
+}

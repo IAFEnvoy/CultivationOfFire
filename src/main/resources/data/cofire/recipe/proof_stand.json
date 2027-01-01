@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:oak_slab",
+    "minecraft:iron_chain",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "cofire:proof_stand",
+    "count": 1
+  }
+}

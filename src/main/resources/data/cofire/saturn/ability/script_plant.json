@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:paper"
+  },
+  "cooldown": 280,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "condition": {
+    "type": "cofire:workshop_ready",
+    "move": 8
+  },
+  "entity_action": {
+    "type": "cofire:workshop_art",
+    "move": 8
+  }
+}

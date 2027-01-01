@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:alloy",
+    "cofire:coil",
+    "cofire:peg"
+  ],
+  "result": {
+    "id": "cofire:perch_blank"
+  }
+}

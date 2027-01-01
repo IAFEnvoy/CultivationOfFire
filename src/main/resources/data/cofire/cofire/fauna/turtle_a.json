@@ -1,0 +1,7 @@
+{
+  "animal": "minecraft:turtle",
+  "tool": "minecraft:brush",
+  "result": "cofire:beast_turtle_a",
+  "group": "cofire:turtle",
+  "site": "coast"
+}

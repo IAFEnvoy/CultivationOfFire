@@ -1,0 +1,29 @@
+{
+  "plastic_min": 620,
+  "plastic_max": 780,
+  "heat_step": 100,
+  "blade_seconds": 110,
+  "vessel_seconds": 100,
+  "perfect_durability_percent": 10,
+  "perfect_stability_ticks": 8,
+  "products": [
+    "cofire:smoke_sword",
+    "cofire:knife",
+    "cofire:double_pot",
+    "cofire:single_pan",
+    "cofire:scrap"
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "delivery_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 18
+    }
+  ]
+}

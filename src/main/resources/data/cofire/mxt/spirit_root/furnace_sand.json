@@ -1,0 +1,21 @@
+{
+  "elements": [
+    {
+      "element": "cofire:fire",
+      "weight": 3
+    },
+    {
+      "element": "cofire:metal",
+      "weight": 2
+    }
+  ],
+  "cultivation_multiplier": 1,
+  "element_ability_modifier": 1.08,
+  "conflicting_elements": [
+    "cofire:metal",
+    "cofire:wood",
+    "cofire:earth",
+    "cofire:water",
+    "cofire:fire"
+  ]
+}

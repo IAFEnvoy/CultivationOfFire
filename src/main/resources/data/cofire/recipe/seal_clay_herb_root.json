@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["cofire:rough_0", "cofire:herb_root"],
+  "result": {"id": "cofire:seal_clay"}
+}

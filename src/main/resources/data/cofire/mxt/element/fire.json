@@ -1,0 +1,9 @@
+{
+  "color": "#FF7D56",
+  "overcomes": [
+    {
+      "elements": "cofire:metal",
+      "multiplier": 1.12
+    }
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "parent": "cofire:guide/seven_flames",
+  "criteria": {
+    "rain": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:rain"
+      }
+    },
+    "tide": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:tide"
+      }
+    },
+    "brook_3": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_3"
+      }
+    },
+    "brook_4": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_4"
+      }
+    },
+    "brook_5": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_5"
+      }
+    },
+    "brook_6": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_6"
+      }
+    },
+    "brook_7": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_7"
+      }
+    },
+    "brook_8": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_8"
+      }
+    },
+    "brook_9": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_9"
+      }
+    },
+    "brook_10": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_10"
+      }
+    },
+    "brook_11": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_11"
+      }
+    },
+    "brook_12": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_12"
+      }
+    },
+    "brook_13": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_13"
+      }
+    },
+    "brook_14": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_14"
+      }
+    },
+    "brook_15": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_15"
+      }
+    },
+    "brook_16": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_16"
+      }
+    },
+    "brook_17": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_17"
+      }
+    },
+    "brook_18": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_18"
+      }
+    },
+    "brook_19": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_19"
+      }
+    },
+    "brook_20": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:brook_20"
+      }
+    },
+    "cicada": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:cicada"
+      }
+    },
+    "marrow": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:marrow"
+      }
+    },
+    "ridge_3": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_3"
+      }
+    },
+    "ridge_4": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_4"
+      }
+    },
+    "ridge_5": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_5"
+      }
+    },
+    "ridge_6": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_6"
+      }
+    },
+    "ridge_7": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_7"
+      }
+    },
+    "ridge_8": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_8"
+      }
+    },
+    "ridge_9": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_9"
+      }
+    },
+    "ridge_10": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_10"
+      }
+    },
+    "ridge_11": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_11"
+      }
+    },
+    "ridge_12": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_12"
+      }
+    },
+    "ridge_13": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_13"
+      }
+    },
+    "ridge_14": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_14"
+      }
+    },
+    "ridge_15": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_15"
+      }
+    },
+    "ridge_16": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_16"
+      }
+    },
+    "ridge_17": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_17"
+      }
+    },
+    "ridge_18": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_18"
+      }
+    },
+    "ridge_19": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_19"
+      }
+    },
+    "ridge_20": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ridge_20"
+      }
+    },
+    "frost_marrow": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:frost_marrow"
+      }
+    },
+    "abyss_2": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_2"
+      }
+    },
+    "abyss_3": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_3"
+      }
+    },
+    "abyss_4": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_4"
+      }
+    },
+    "abyss_5": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_5"
+      }
+    },
+    "abyss_6": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_6"
+      }
+    },
+    "abyss_7": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_7"
+      }
+    },
+    "abyss_8": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_8"
+      }
+    },
+    "abyss_9": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_9"
+      }
+    },
+    "abyss_10": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_10"
+      }
+    },
+    "abyss_11": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_11"
+      }
+    },
+    "abyss_12": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_12"
+      }
+    },
+    "abyss_13": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_13"
+      }
+    },
+    "abyss_14": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_14"
+      }
+    },
+    "abyss_15": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_15"
+      }
+    },
+    "abyss_16": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_16"
+      }
+    },
+    "abyss_17": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_17"
+      }
+    },
+    "abyss_18": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_18"
+      }
+    },
+    "abyss_19": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_19"
+      }
+    },
+    "abyss_20": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:abyss_20"
+      }
+    },
+    "ember_lotus": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ember_lotus"
+      }
+    },
+    "star_sand": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:star_sand"
+      }
+    },
+    "astral_3": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_3"
+      }
+    },
+    "astral_4": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_4"
+      }
+    },
+    "astral_5": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_5"
+      }
+    },
+    "astral_6": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_6"
+      }
+    },
+    "astral_7": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_7"
+      }
+    },
+    "astral_8": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_8"
+      }
+    },
+    "astral_9": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_9"
+      }
+    },
+    "astral_10": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_10"
+      }
+    },
+    "astral_11": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_11"
+      }
+    },
+    "astral_12": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_12"
+      }
+    },
+    "astral_13": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_13"
+      }
+    },
+    "astral_14": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_14"
+      }
+    },
+    "astral_15": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_15"
+      }
+    },
+    "astral_16": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_16"
+      }
+    },
+    "astral_17": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_17"
+      }
+    },
+    "astral_18": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_18"
+      }
+    },
+    "astral_19": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_19"
+      }
+    },
+    "astral_20": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:astral_20"
+      }
+    },
+    "origin_1": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_1"
+      }
+    },
+    "origin_2": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_2"
+      }
+    },
+    "origin_3": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_3"
+      }
+    },
+    "origin_4": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_4"
+      }
+    },
+    "origin_5": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_5"
+      }
+    },
+    "origin_6": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_6"
+      }
+    },
+    "origin_7": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_7"
+      }
+    },
+    "origin_8": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_8"
+      }
+    },
+    "origin_9": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_9"
+      }
+    },
+    "origin_10": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_10"
+      }
+    },
+    "origin_11": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_11"
+      }
+    },
+    "origin_12": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_12"
+      }
+    },
+    "origin_13": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_13"
+      }
+    },
+    "origin_14": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_14"
+      }
+    },
+    "origin_15": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_15"
+      }
+    },
+    "origin_16": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_16"
+      }
+    },
+    "origin_17": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_17"
+      }
+    },
+    "origin_18": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_18"
+      }
+    },
+    "origin_19": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_19"
+      }
+    },
+    "origin_20": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:origin_20"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:rain_lamp"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.hundred_flames.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.hundred_flames.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": false
+  }
+}

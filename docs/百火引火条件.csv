@@ -1,0 +1,101 @@
+﻿阶位,中文名,英文名,ID,境界,已认可数,工艺,亲制次数,契合功法,契合后次数,基座,邻物,需湿气,风口,认主灵力,首次信物,能力
+1,渔灯微火,Fisherman's Lantern Flicker Flame,cofire:brook_10,cofire:lianqi,0,INSCRIPTION,0,烛照经,0,minecraft:bricks,minecraft:hay_block,否,东东西,3,minecraft:charcoal,近战减伤3%
+1,溪石微火,Streamstone Flicker Flame,cofire:brook_11,cofire:lianqi,0,ALCHEMY,0,听潮步,0,minecraft:calcite,minecraft:torch,否,东西东,3,minecraft:charcoal,每六秒回复0.4
+1,夕照微火,Evening Glow Flicker Flame,cofire:brook_12,cofire:lianqi,0,FORGING,0,剔芯指,0,minecraft:calcite,minecraft:lantern,否,东西西,3,minecraft:charcoal,击伤+0.4
+1,茶烟微火,Tea Smoke Flicker Flame,cofire:brook_13,cofire:lianqi,0,FORGING,0,试泥趾,0,minecraft:calcite,minecraft:glass,否,西东东,3,minecraft:charcoal,锻造容差4
+1,荷风微火,Lotus Breeze Flicker Flame,cofire:brook_14,cofire:lianqi,0,ALCHEMY,0,烛照经,0,minecraft:calcite,minecraft:water,否,西东西,3,minecraft:charcoal,凝丹守温4刻
+1,檐铃微火,Eaves Bell Flicker Flame,cofire:brook_15,cofire:lianqi,0,INSCRIPTION,0,烛照经,0,minecraft:calcite,minecraft:hay_block,否,西西东,3,minecraft:charcoal,近战减伤4%
+1,稻香微火,Rice Fragrance Flicker Flame,cofire:brook_16,cofire:lianqi,0,ALCHEMY,0,听潮步,0,minecraft:moss_block,minecraft:torch,否,西西西,3,minecraft:charcoal,每六秒回复0.5
+1,枫影微火,Maple Shadow Flicker Flame,cofire:brook_17,cofire:lianqi,0,FORGING,0,剔芯指,0,minecraft:moss_block,minecraft:lantern,否,东东东,3,minecraft:charcoal,击伤+0.5
+1,泉眼微火,Spring Eye Flicker Flame,cofire:brook_18,cofire:lianqi,0,FORGING,0,试泥趾,0,minecraft:moss_block,minecraft:glass,否,东东西,3,minecraft:charcoal,锻造容差5
+1,云雀微火,Skylark Flicker Flame,cofire:brook_19,cofire:lianqi,0,ALCHEMY,0,烛照经,0,minecraft:moss_block,minecraft:water,否,东西东,3,minecraft:charcoal,凝丹守温5刻
+1,霁月微火,Clear Moon Flicker Flame,cofire:brook_20,cofire:lianqi,0,INSCRIPTION,0,烛照经,0,minecraft:moss_block,minecraft:hay_block,否,东西西,3,minecraft:charcoal,近战减伤5%
+1,竹露微火,Bamboo Dew Flicker Flame,cofire:brook_3,cofire:lianqi,0,FORGING,0,试泥趾,0,minecraft:stone,minecraft:glass,否,东西东,3,minecraft:charcoal,锻造容差2
+1,草萤微火,Firefly Flicker Flame,cofire:brook_4,cofire:lianqi,0,ALCHEMY,0,烛照经,0,minecraft:stone,minecraft:water,否,东西西,3,minecraft:charcoal,凝丹守温2刻
+1,桃溪微火,Peach Brook Flicker Flame,cofire:brook_5,cofire:lianqi,0,INSCRIPTION,0,烛照经,0,minecraft:stone,minecraft:hay_block,否,西东东,3,minecraft:charcoal,近战减伤2%
+1,芦雪微火,Reed Snow Flicker Flame,cofire:brook_6,cofire:lianqi,0,ALCHEMY,0,听潮步,0,minecraft:bricks,minecraft:torch,否,西东西,3,minecraft:charcoal,每六秒回复0.3
+1,麦芒微火,Wheat Awn Flicker Flame,cofire:brook_7,cofire:lianqi,0,FORGING,0,剔芯指,0,minecraft:bricks,minecraft:lantern,否,西西东,3,minecraft:charcoal,击伤+0.3
+1,瓦霜微火,Roof Frost Flicker Flame,cofire:brook_8,cofire:lianqi,0,FORGING,0,试泥趾,0,minecraft:bricks,minecraft:glass,否,西西西,3,minecraft:charcoal,锻造容差3
+1,杏花微火,Apricot Blossom Flicker Flame,cofire:brook_9,cofire:lianqi,0,ALCHEMY,0,烛照经,0,minecraft:bricks,minecraft:water,否,东东东,3,minecraft:charcoal,凝丹守温3刻
+1,听雨火,Listening Rain Flame,cofire:rain,cofire:lianqi,0,ALCHEMY,0,听潮步,0,minecraft:blackstone,minecraft:lava,是,东西东,5,minecraft:charcoal,每六秒回复0.2
+1,分潮青焰,Tide-Splitting Azure Flame,cofire:tide,cofire:lianqi,0,FORGING,0,剔芯指,0,minecraft:magma_block,minecraft:water,否,西东西,5,minecraft:charcoal,击伤+0.2
+2,金蝉焰,Golden Cicada Flame,cofire:cicada,cofire:zhuji,3,ALCHEMY,2,听潮步,1,minecraft:amethyst_block,minecraft:bell,否,西东东,5,minecraft:gold_ingot,每六秒回复0.8
+2,赤髓火,Vermilion Marrow Flame,cofire:marrow,cofire:zhuji,3,FORGING,2,剔芯指,1,minecraft:basalt,minecraft:lava,否,东东西,5,minecraft:gold_ingot,击伤+0.8
+2,渔灯山焰,Fisherman's Lantern Mountain Flame,cofire:ridge_10,cofire:zhuji,3,INSCRIPTION,2,烛照经,1,minecraft:tuff,minecraft:emerald_block,否,西东西,6,minecraft:gold_ingot,近战减伤9%
+2,溪石山焰,Streamstone Mountain Flame,cofire:ridge_11,cofire:zhuji,3,ALCHEMY,2,听潮步,1,minecraft:polished_andesite,minecraft:redstone_block,否,西西东,6,minecraft:gold_ingot,每六秒回复0.9、击伤+1.0
+2,夕照山焰,Evening Glow Mountain Flame,cofire:ridge_12,cofire:zhuji,3,ALCHEMY,2,听潮步,1,minecraft:polished_andesite,minecraft:lightning_rod,否,西西西,6,minecraft:gold_ingot,每六秒回复0.9、锻造容差10
+2,茶烟山焰,Tea Smoke Mountain Flame,cofire:ridge_13,cofire:zhuji,3,ALCHEMY,2,听潮步,1,minecraft:polished_andesite,minecraft:bookshelf,否,东东东,6,minecraft:gold_ingot,每六秒回复0.9、凝丹守温10刻
+2,荷风山焰,Lotus Breeze Mountain Flame,cofire:ridge_14,cofire:zhuji,3,ALCHEMY,2,听潮步,1,minecraft:polished_andesite,minecraft:honeycomb_block,否,东东西,6,minecraft:gold_ingot,每六秒回复0.9、近战减伤10%
+2,檐铃山焰,Eaves Bell Mountain Flame,cofire:ridge_15,cofire:zhuji,3,FORGING,2,剔芯指,1,minecraft:polished_andesite,minecraft:emerald_block,否,东西东,6,minecraft:gold_ingot,击伤+0.9、锻造容差10
+2,稻香山焰,Rice Fragrance Mountain Flame,cofire:ridge_16,cofire:zhuji,3,FORGING,2,剔芯指,1,minecraft:terracotta,minecraft:redstone_block,否,东西西,6,minecraft:gold_ingot,击伤+0.9、凝丹守温10刻
+2,枫影山焰,Maple Shadow Mountain Flame,cofire:ridge_17,cofire:zhuji,3,FORGING,2,剔芯指,1,minecraft:terracotta,minecraft:lightning_rod,否,西东东,6,minecraft:gold_ingot,击伤+0.9、近战减伤10%
+2,泉眼山焰,Spring Eye Mountain Flame,cofire:ridge_18,cofire:zhuji,3,FORGING,2,试泥趾,1,minecraft:terracotta,minecraft:bookshelf,否,西东西,6,minecraft:gold_ingot,锻造容差9、凝丹守温10刻
+2,云雀山焰,Skylark Mountain Flame,cofire:ridge_19,cofire:zhuji,3,FORGING,2,试泥趾,1,minecraft:terracotta,minecraft:honeycomb_block,否,西西东,6,minecraft:gold_ingot,锻造容差9、近战减伤10%
+2,霁月山焰,Clear Moon Mountain Flame,cofire:ridge_20,cofire:zhuji,3,ALCHEMY,2,烛照经,1,minecraft:terracotta,minecraft:emerald_block,否,西西西,6,minecraft:gold_ingot,凝丹守温9刻、近战减伤10%
+2,竹露山焰,Bamboo Dew Mountain Flame,cofire:ridge_3,cofire:zhuji,3,FORGING,2,试泥趾,1,minecraft:copper_block,minecraft:bookshelf,否,西西东,6,minecraft:gold_ingot,锻造容差8
+2,草萤山焰,Firefly Mountain Flame,cofire:ridge_4,cofire:zhuji,3,ALCHEMY,2,烛照经,1,minecraft:copper_block,minecraft:honeycomb_block,否,西西西,6,minecraft:gold_ingot,凝丹守温8刻
+2,桃溪山焰,Peach Brook Mountain Flame,cofire:ridge_5,cofire:zhuji,3,INSCRIPTION,2,烛照经,1,minecraft:copper_block,minecraft:emerald_block,否,东东东,6,minecraft:gold_ingot,近战减伤8%
+2,芦雪山焰,Reed Snow Mountain Flame,cofire:ridge_6,cofire:zhuji,3,ALCHEMY,2,听潮步,1,minecraft:tuff,minecraft:redstone_block,否,东东西,6,minecraft:gold_ingot,每六秒回复0.9
+2,麦芒山焰,Wheat Awn Mountain Flame,cofire:ridge_7,cofire:zhuji,3,FORGING,2,剔芯指,1,minecraft:tuff,minecraft:lightning_rod,否,东西东,6,minecraft:gold_ingot,击伤+0.9
+2,瓦霜山焰,Roof Frost Mountain Flame,cofire:ridge_8,cofire:zhuji,3,FORGING,2,试泥趾,1,minecraft:tuff,minecraft:bookshelf,否,东西西,6,minecraft:gold_ingot,锻造容差9
+2,杏花山焰,Apricot Blossom Mountain Flame,cofire:ridge_9,cofire:zhuji,3,ALCHEMY,2,烛照经,1,minecraft:tuff,minecraft:honeycomb_block,否,西东东,6,minecraft:gold_ingot,凝丹守温9刻
+3,渔灯渊火,Fisherman's Lantern Abyssal Flame,cofire:abyss_10,cofire:jindan,10,ALCHEMY,4,烛照经,2,minecraft:quartz_block,minecraft:enchanting_table,否,东东西,9,minecraft:diamond,凝丹守温14刻、近战减伤15%
+3,溪石渊火,Streamstone Abyssal Flame,cofire:abyss_11,cofire:jindan,10,ALCHEMY,4,听潮步,2,minecraft:prismarine,minecraft:glowstone,否,东西东,9,minecraft:diamond,每六秒回复1.5、击伤+1.6
+3,夕照渊火,Evening Glow Abyssal Flame,cofire:abyss_12,cofire:jindan,10,ALCHEMY,4,听潮步,2,minecraft:prismarine,minecraft:soul_lantern,否,东西西,9,minecraft:diamond,每六秒回复1.5、锻造容差16
+3,茶烟渊火,Tea Smoke Abyssal Flame,cofire:abyss_13,cofire:jindan,10,ALCHEMY,4,听潮步,2,minecraft:prismarine,minecraft:sculk,否,西东东,9,minecraft:diamond,每六秒回复1.5、凝丹守温16刻
+3,荷风渊火,Lotus Breeze Abyssal Flame,cofire:abyss_14,cofire:jindan,10,ALCHEMY,4,听潮步,2,minecraft:prismarine,minecraft:magma_block,否,西东西,9,minecraft:diamond,每六秒回复1.5、近战减伤16%
+3,檐铃渊火,Eaves Bell Abyssal Flame,cofire:abyss_15,cofire:jindan,10,FORGING,4,剔芯指,2,minecraft:prismarine,minecraft:enchanting_table,否,西西东,9,minecraft:diamond,击伤+1.5、锻造容差16
+3,稻香渊火,Rice Fragrance Abyssal Flame,cofire:abyss_16,cofire:jindan,10,FORGING,4,剔芯指,2,minecraft:dark_prismarine,minecraft:glowstone,否,西西西,9,minecraft:diamond,击伤+1.5、凝丹守温16刻
+3,枫影渊火,Maple Shadow Abyssal Flame,cofire:abyss_17,cofire:jindan,10,FORGING,4,剔芯指,2,minecraft:dark_prismarine,minecraft:soul_lantern,否,东东东,9,minecraft:diamond,击伤+1.5、近战减伤16%
+3,泉眼渊火,Spring Eye Abyssal Flame,cofire:abyss_18,cofire:jindan,10,FORGING,4,试泥趾,2,minecraft:dark_prismarine,minecraft:sculk,否,东东西,9,minecraft:diamond,锻造容差15、凝丹守温16刻
+3,云雀渊火,Skylark Abyssal Flame,cofire:abyss_19,cofire:jindan,10,FORGING,4,试泥趾,2,minecraft:dark_prismarine,minecraft:magma_block,否,东西东,9,minecraft:diamond,锻造容差15、近战减伤16%
+3,柳絮渊火,Willow Floss Abyssal Flame,cofire:abyss_2,cofire:jindan,10,ALCHEMY,4,听潮步,2,minecraft:deepslate,minecraft:soul_lantern,否,东东西,9,minecraft:diamond,每六秒回复1.4、锻造容差15
+3,霁月渊火,Clear Moon Abyssal Flame,cofire:abyss_20,cofire:jindan,10,ALCHEMY,4,烛照经,2,minecraft:dark_prismarine,minecraft:enchanting_table,否,东西西,9,minecraft:diamond,凝丹守温15刻、近战减伤16%
+3,竹露渊火,Bamboo Dew Abyssal Flame,cofire:abyss_3,cofire:jindan,10,ALCHEMY,4,听潮步,2,minecraft:deepslate,minecraft:sculk,否,东西东,9,minecraft:diamond,每六秒回复1.4、凝丹守温15刻
+3,草萤渊火,Firefly Abyssal Flame,cofire:abyss_4,cofire:jindan,10,ALCHEMY,4,听潮步,2,minecraft:deepslate,minecraft:magma_block,否,东西西,9,minecraft:diamond,每六秒回复1.4、近战减伤15%
+3,桃溪渊火,Peach Brook Abyssal Flame,cofire:abyss_5,cofire:jindan,10,FORGING,4,剔芯指,2,minecraft:deepslate,minecraft:enchanting_table,否,西东东,9,minecraft:diamond,击伤+1.4、锻造容差15
+3,芦雪渊火,Reed Snow Abyssal Flame,cofire:abyss_6,cofire:jindan,10,FORGING,4,剔芯指,2,minecraft:quartz_block,minecraft:glowstone,否,西东西,9,minecraft:diamond,击伤+1.4、凝丹守温15刻
+3,麦芒渊火,Wheat Awn Abyssal Flame,cofire:abyss_7,cofire:jindan,10,FORGING,4,剔芯指,2,minecraft:quartz_block,minecraft:soul_lantern,否,西西东,9,minecraft:diamond,击伤+1.4、近战减伤15%
+3,瓦霜渊火,Roof Frost Abyssal Flame,cofire:abyss_8,cofire:jindan,10,FORGING,4,试泥趾,2,minecraft:quartz_block,minecraft:sculk,否,西西西,9,minecraft:diamond,锻造容差14、凝丹守温15刻
+3,杏花渊火,Apricot Blossom Abyssal Flame,cofire:abyss_9,cofire:jindan,10,FORGING,4,试泥趾,2,minecraft:quartz_block,minecraft:magma_block,否,东东东,9,minecraft:diamond,锻造容差14、近战减伤15%
+3,寒髓霜焰,Frost Marrow Flame,cofire:frost_marrow,cofire:jindan,10,ALCHEMY,4,听潮步,2,minecraft:packed_ice,minecraft:soul_lantern,否,西东东,4,minecraft:diamond,每六秒回复1.4、击伤+1.5
+4,渔灯星焰,Fisherman's Lantern Starfire,cofire:astral_10,cofire:yuanying,24,ALCHEMY,8,烛照经,4,minecraft:gold_block,minecraft:shroomlight,否,西东西,12,minecraft:echo_shard,凝丹守温20刻、近战减伤21%
+4,溪石星焰,Streamstone Starfire,cofire:astral_11,cofire:yuanying,24,ALCHEMY,8,听潮步,4,minecraft:lapis_block,minecraft:sea_lantern,是,西西东,12,minecraft:echo_shard,每六秒回复2.1、击伤+2.2
+4,夕照星焰,Evening Glow Starfire,cofire:astral_12,cofire:yuanying,24,ALCHEMY,8,听潮步,4,minecraft:lapis_block,minecraft:end_rod,否,西西西,12,minecraft:echo_shard,每六秒回复2.1、锻造容差22
+4,茶烟星焰,Tea Smoke Starfire,cofire:astral_13,cofire:yuanying,24,ALCHEMY,8,听潮步,4,minecraft:lapis_block,minecraft:respawn_anchor,是,东东东,12,minecraft:echo_shard,每六秒回复2.1、凝丹守温22刻
+4,荷风星焰,Lotus Breeze Starfire,cofire:astral_14,cofire:yuanying,24,ALCHEMY,8,听潮步,4,minecraft:lapis_block,minecraft:lodestone,否,东东西,12,minecraft:echo_shard,每六秒回复2.1、近战减伤22%
+4,檐铃星焰,Eaves Bell Starfire,cofire:astral_15,cofire:yuanying,24,FORGING,8,剔芯指,4,minecraft:lapis_block,minecraft:shroomlight,是,东西东,12,minecraft:echo_shard,击伤+2.1、锻造容差22
+4,稻香星焰,Rice Fragrance Starfire,cofire:astral_16,cofire:yuanying,24,FORGING,8,剔芯指,4,minecraft:crying_obsidian,minecraft:sea_lantern,否,东西西,12,minecraft:echo_shard,击伤+2.1、凝丹守温22刻
+4,枫影星焰,Maple Shadow Starfire,cofire:astral_17,cofire:yuanying,24,FORGING,8,剔芯指,4,minecraft:crying_obsidian,minecraft:end_rod,是,西东东,12,minecraft:echo_shard,击伤+2.1、近战减伤22%
+4,泉眼星焰,Spring Eye Starfire,cofire:astral_18,cofire:yuanying,24,FORGING,8,试泥趾,4,minecraft:crying_obsidian,minecraft:respawn_anchor,否,西东西,12,minecraft:echo_shard,锻造容差21、凝丹守温22刻
+4,云雀星焰,Skylark Starfire,cofire:astral_19,cofire:yuanying,24,FORGING,8,试泥趾,4,minecraft:crying_obsidian,minecraft:lodestone,是,西西东,12,minecraft:echo_shard,锻造容差21、近战减伤22%
+4,霁月星焰,Clear Moon Starfire,cofire:astral_20,cofire:yuanying,24,ALCHEMY,8,烛照经,4,minecraft:crying_obsidian,minecraft:shroomlight,否,西西西,12,cofire:nature_sky,凝丹守温21刻、近战减伤22%
+4,竹露星焰,Bamboo Dew Starfire,cofire:astral_3,cofire:yuanying,24,ALCHEMY,8,听潮步,4,minecraft:obsidian,minecraft:respawn_anchor,是,西西东,12,minecraft:echo_shard,每六秒回复2.0、凝丹守温21刻
+4,草萤星焰,Firefly Starfire,cofire:astral_4,cofire:yuanying,24,ALCHEMY,8,听潮步,4,minecraft:obsidian,minecraft:lodestone,否,西西西,12,minecraft:echo_shard,每六秒回复2.0、近战减伤21%
+4,桃溪星焰,Peach Brook Starfire,cofire:astral_5,cofire:yuanying,24,FORGING,8,剔芯指,4,minecraft:obsidian,minecraft:shroomlight,是,东东东,12,minecraft:echo_shard,击伤+2.0、锻造容差21
+4,芦雪星焰,Reed Snow Starfire,cofire:astral_6,cofire:yuanying,24,FORGING,8,剔芯指,4,minecraft:gold_block,minecraft:sea_lantern,否,东东西,12,minecraft:echo_shard,击伤+2.0、凝丹守温21刻
+4,麦芒星焰,Wheat Awn Starfire,cofire:astral_7,cofire:yuanying,24,FORGING,8,剔芯指,4,minecraft:gold_block,minecraft:end_rod,是,东西东,12,minecraft:echo_shard,击伤+2.0、近战减伤21%
+4,瓦霜星焰,Roof Frost Starfire,cofire:astral_8,cofire:yuanying,24,FORGING,8,试泥趾,4,minecraft:gold_block,minecraft:respawn_anchor,否,东西西,12,minecraft:echo_shard,锻造容差20、凝丹守温21刻
+4,杏花星焰,Apricot Blossom Starfire,cofire:astral_9,cofire:yuanying,24,FORGING,8,试泥趾,4,minecraft:gold_block,minecraft:lodestone,是,西东东,12,minecraft:echo_shard,锻造容差20、近战减伤21%
+4,烬莲心火,Ember Lotus Heartfire,cofire:ember_lotus,cofire:yuanying,24,ALCHEMY,8,听潮步,4,minecraft:soul_soil,minecraft:soul_lantern,否,东西西,8,minecraft:echo_shard,每六秒回复2.0、击伤+2.1
+4,星砂琉焰,Star-Sand Glaze Flame,cofire:star_sand,cofire:yuanying,24,ALCHEMY,8,听潮步,4,minecraft:end_stone,minecraft:sea_lantern,否,东西东,3,minecraft:echo_shard,每六秒回复2.0、锻造容差21
+5,松烟道火,Pine Smoke Dao Flame,cofire:origin_1,cofire:huashen,45,ALCHEMY,12,听潮步,6,minecraft:purpur_block,minecraft:dragon_head,是,东东东,15,minecraft:netherite_ingot,每六秒回复2.6、击伤+2.7
+5,渔灯道火,Fisherman's Lantern Dao Flame,cofire:origin_10,cofire:huashen,45,ALCHEMY,12,烛照经,6,minecraft:end_stone_bricks,minecraft:ender_chest,否,东东西,15,minecraft:netherite_ingot,凝丹守温26刻、近战减伤27%
+5,溪石道火,Streamstone Dao Flame,cofire:origin_11,cofire:huashen,45,ALCHEMY,12,听潮步,6,minecraft:blue_ice,minecraft:dragon_head,是,东西东,15,minecraft:netherite_ingot,每六秒回复2.7、击伤+2.8
+5,夕照道火,Evening Glow Dao Flame,cofire:origin_12,cofire:huashen,45,ALCHEMY,12,听潮步,6,minecraft:blue_ice,minecraft:beacon,否,东西西,15,minecraft:netherite_ingot,每六秒回复2.7、锻造容差28
+5,茶烟道火,Tea Smoke Dao Flame,cofire:origin_13,cofire:huashen,45,ALCHEMY,12,听潮步,6,minecraft:blue_ice,minecraft:conduit,是,西东东,15,minecraft:netherite_ingot,每六秒回复2.7、凝丹守温28刻
+5,荷风道火,Lotus Breeze Dao Flame,cofire:origin_14,cofire:huashen,45,ALCHEMY,12,听潮步,6,minecraft:blue_ice,minecraft:netherite_block,否,西东西,15,minecraft:netherite_ingot,每六秒回复2.7、近战减伤28%
+5,檐铃道火,Eaves Bell Dao Flame,cofire:origin_15,cofire:huashen,45,FORGING,12,剔芯指,6,minecraft:blue_ice,minecraft:ender_chest,是,西西东,15,minecraft:netherite_ingot,击伤+2.7、锻造容差28
+5,稻香道火,Rice Fragrance Dao Flame,cofire:origin_16,cofire:huashen,45,FORGING,12,剔芯指,6,minecraft:diamond_block,minecraft:dragon_head,否,西西西,15,minecraft:netherite_ingot,击伤+2.7、凝丹守温28刻
+5,枫影道火,Maple Shadow Dao Flame,cofire:origin_17,cofire:huashen,45,FORGING,12,剔芯指,6,minecraft:diamond_block,minecraft:beacon,是,东东东,15,minecraft:netherite_ingot,击伤+2.7、近战减伤28%
+5,泉眼道火,Spring Eye Dao Flame,cofire:origin_18,cofire:huashen,45,FORGING,12,试泥趾,6,minecraft:diamond_block,minecraft:conduit,否,东东西,15,minecraft:netherite_ingot,锻造容差27、凝丹守温28刻
+5,云雀道火,Skylark Dao Flame,cofire:origin_19,cofire:huashen,45,FORGING,12,试泥趾,6,minecraft:diamond_block,minecraft:netherite_block,是,东西东,15,minecraft:netherite_ingot,锻造容差27、近战减伤28%
+5,柳絮道火,Willow Floss Dao Flame,cofire:origin_2,cofire:huashen,45,ALCHEMY,12,听潮步,6,minecraft:purpur_block,minecraft:beacon,否,东东西,15,minecraft:netherite_ingot,每六秒回复2.6、锻造容差27
+5,霁月道火,Clear Moon Dao Flame,cofire:origin_20,cofire:huashen,45,ALCHEMY,12,烛照经,6,minecraft:diamond_block,minecraft:ender_chest,否,东西西,15,minecraft:netherite_ingot,凝丹守温27刻、近战减伤28%
+5,竹露道火,Bamboo Dew Dao Flame,cofire:origin_3,cofire:huashen,45,ALCHEMY,12,听潮步,6,minecraft:purpur_block,minecraft:conduit,是,东西东,15,minecraft:netherite_ingot,每六秒回复2.6、凝丹守温27刻
+5,草萤道火,Firefly Dao Flame,cofire:origin_4,cofire:huashen,45,ALCHEMY,12,听潮步,6,minecraft:purpur_block,minecraft:netherite_block,否,东西西,15,minecraft:netherite_ingot,每六秒回复2.6、近战减伤27%
+5,桃溪道火,Peach Brook Dao Flame,cofire:origin_5,cofire:huashen,45,FORGING,12,剔芯指,6,minecraft:purpur_block,minecraft:ender_chest,是,西东东,15,minecraft:netherite_ingot,击伤+2.6、锻造容差27
+5,芦雪道火,Reed Snow Dao Flame,cofire:origin_6,cofire:huashen,45,FORGING,12,剔芯指,6,minecraft:end_stone_bricks,minecraft:dragon_head,否,西东西,15,minecraft:netherite_ingot,击伤+2.6、凝丹守温27刻
+5,麦芒道火,Wheat Awn Dao Flame,cofire:origin_7,cofire:huashen,45,FORGING,12,剔芯指,6,minecraft:end_stone_bricks,minecraft:beacon,是,西西东,15,minecraft:netherite_ingot,击伤+2.6、近战减伤27%
+5,瓦霜道火,Roof Frost Dao Flame,cofire:origin_8,cofire:huashen,45,FORGING,12,试泥趾,6,minecraft:end_stone_bricks,minecraft:conduit,否,西西西,15,minecraft:netherite_ingot,锻造容差26、凝丹守温27刻
+5,杏花道火,Apricot Blossom Dao Flame,cofire:origin_9,cofire:huashen,45,FORGING,12,试泥趾,6,minecraft:end_stone_bricks,minecraft:netherite_block,是,东东东,15,minecraft:netherite_ingot,锻造容差26、近战减伤27%

@@ -1,0 +1,7 @@
+{
+  "animal": "minecraft:polar_bear",
+  "result": "cofire:beast_bear_a",
+  "group": "cofire:bear",
+  "site": "snow",
+  "alternate": "cofire:beast_bear_b"
+}

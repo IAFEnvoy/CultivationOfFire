@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:sand", "minecraft:kelp"],
+  "result": {"id":"cofire:glass_sedge","count":1}
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:glow_berries"
+  ],
+  "result": {
+    "id": "cofire:herb_rift",
+    "count": 1
+  }
+}

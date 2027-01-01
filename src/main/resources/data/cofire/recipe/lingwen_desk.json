@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:script_desk",
+    "cofire:ore_root",
+    "cofire:timber"
+  ],
+  "result": {
+    "id": "cofire:lingwen_desk",
+    "count": 1
+  }
+}

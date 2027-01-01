@@ -1,0 +1,35 @@
+{
+  "blocks": [
+    "cofire:rbc/crop_herb_mica"
+  ],
+  "growth": {
+    "mature_age": 3,
+    "max_age": 9,
+    "growth_rate": 0.0002777777777777778,
+    "condition": {
+      "type": "cofire:plant_site",
+      "region": "cave",
+      "soil": "rock",
+      "substrate": [
+        "minecraft:moss_block",
+        "minecraft:mud",
+        "minecraft:stone",
+        "minecraft:dripstone_block",
+        "minecraft:deepslate",
+        "minecraft:tuff"
+      ],
+      "water": 1
+    },
+    "wild_age": 3,
+    "drops": [
+      "cofire:herb_mica"
+    ]
+  },
+  "thermal_bias": 0,
+  "auxiliary_effects": {
+    "cofire:rbc/essence/herb_mica": 1
+  },
+  "main_effects": {
+    "cofire:rbc/essence/herb_mica": 1
+  }
+}

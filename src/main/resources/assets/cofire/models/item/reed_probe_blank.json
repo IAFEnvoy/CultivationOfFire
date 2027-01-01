@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cofire:item/echo_reed",
+    "layer1": "cofire:item/coil"
+  }
+}

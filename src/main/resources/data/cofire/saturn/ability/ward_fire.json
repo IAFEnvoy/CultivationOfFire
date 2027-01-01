@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:magma_cream"
+  },
+  "cooldown": 600,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "condition": {
+    "type": "cofire:workshop_ready",
+    "move": 21
+  },
+  "entity_action": {
+    "type": "cofire:workshop_art",
+    "move": 21
+  }
+}

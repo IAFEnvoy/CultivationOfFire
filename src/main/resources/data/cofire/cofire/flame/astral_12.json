@@ -1,0 +1,41 @@
+{
+  "name": "夕照星焰",
+  "foundation": "minecraft:lapis_block",
+  "neighbor": "minecraft:end_rod",
+  "moisture": false,
+  "vents": "WWW",
+  "temperature": 790,
+  "rate": 6,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 12735138,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "gift": {
+    "tier": 4,
+    "required": 24,
+    "offering": "minecraft:echo_shard",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 21
+      },
+      {
+        "kind": "temper",
+        "strength": 22
+      }
+    ],
+    "study": {
+      "realm": "cofire:yuanying",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 8
+    }
+  }
+}

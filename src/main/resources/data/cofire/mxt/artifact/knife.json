@@ -1,0 +1,12 @@
+{
+  "items": "cofire:knife",
+  "spirit_capacity": {
+    "cofire:hearth": 16
+  },
+  "abilities": [
+    "cofire:surf"
+  ],
+  "hold_ticks": 30,
+  "require_owner": false,
+  "element": "cofire:metal"
+}

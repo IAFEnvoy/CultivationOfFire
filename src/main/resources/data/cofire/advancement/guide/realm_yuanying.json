@@ -1,0 +1,23 @@
+{
+  "parent": "cofire:guide/realm_jindan",
+  "criteria": {
+    "breakthrough": {
+      "trigger": "mxt:breakthrough",
+      "conditions": {
+        "definition": "cofire:yuanying"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_pearl"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.realm_yuanying.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.realm_yuanying.description"
+    },
+    "announce_to_chat": false
+  }
+}

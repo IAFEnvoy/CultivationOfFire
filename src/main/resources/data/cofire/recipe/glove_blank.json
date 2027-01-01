@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:lining_hide",
+    "cofire:rough_13",
+    "cofire:rough_12",
+    "cofire:peg"
+  ],
+  "result": {
+    "id": "cofire:glove_blank"
+  }
+}

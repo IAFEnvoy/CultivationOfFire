@@ -1,0 +1,23 @@
+{
+  "aura": "cofire:hearth",
+  "cultivate_condition": {
+    "type": "cofire:hearth_method"
+  },
+  "minor_stages": 9,
+  "breakthrough_exp": 480,
+  "max_experience": 480,
+  "costs": [
+    {
+      "type": "saturn:item",
+      "items": "minecraft:ender_pearl",
+      "amount": 1
+    },
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 45
+    }
+  ],
+  "next_realm": "cofire:huashen",
+  "tribulation": "cofire:ember_thunder"
+}

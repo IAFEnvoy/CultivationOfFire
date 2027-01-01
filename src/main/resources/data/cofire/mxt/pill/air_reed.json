@@ -1,0 +1,22 @@
+{
+  "color": "#68AD66",
+  "conditions": [
+    {
+      "type": "saturn:submerged_in",
+      "fluid": "minecraft:water"
+    }
+  ],
+  "on_consume": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:water_breathing",
+    "duration_ticks": 60
+  },
+  "toxicity_gain": 5,
+  "toxicity_threshold": 20,
+  "toxicity_after_overdose": 15,
+  "on_overdose": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:weakness",
+    "duration_ticks": 60
+  }
+}

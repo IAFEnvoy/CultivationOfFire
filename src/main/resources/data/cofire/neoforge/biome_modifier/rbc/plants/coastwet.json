@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cofire:rbc/plant_coastwet",
+  "features": [
+    "cofire:rbc/plants/herb_anchor",
+    "cofire:rbc/plants/herb_coral"
+  ],
+  "step": "vegetal_decoration"
+}

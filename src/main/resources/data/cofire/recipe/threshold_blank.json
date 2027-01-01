@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:ringing_iron",
+    "cofire:coil",
+    "cofire:timber"
+  ],
+  "result": {
+    "id": "cofire:threshold_blank"
+  }
+}

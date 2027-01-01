@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:lining_hide",
+    "cofire:scale_cord",
+    "cofire:coil"
+  ],
+  "result": {
+    "id": "cofire:quiver_blank"
+  }
+}

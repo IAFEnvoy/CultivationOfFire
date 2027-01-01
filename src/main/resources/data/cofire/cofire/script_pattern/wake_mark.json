@@ -1,0 +1,28 @@
+{
+  "strokes": "6:12 22 32 42 / 24 33 43 54",
+  "inscription": "cofire:wake_mark",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 5
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 80,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:lianqi",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.wake_mark",
+  "pigment": "cinnabar",
+  "binder": "cofire:ebb_reed"
+}

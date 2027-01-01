@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:ringing_iron",
+    "cofire:ringing_iron",
+    "#cofire:charcoal",
+    "#cofire:charcoal",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "cofire:billet",
+    "count": 1
+  }
+}

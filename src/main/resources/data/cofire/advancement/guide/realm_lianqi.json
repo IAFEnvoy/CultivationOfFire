@@ -1,0 +1,23 @@
+{
+  "parent": "cofire:guide/meditate",
+  "criteria": {
+    "breakthrough": {
+      "trigger": "mxt:breakthrough",
+      "conditions": {
+        "definition": "cofire:lianqi"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.realm_lianqi.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.realm_lianqi.description"
+    },
+    "announce_to_chat": false
+  }
+}

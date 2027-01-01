@@ -1,0 +1,37 @@
+{
+  "main": "cofire:stone_crust",
+  "auxiliary": "cofire:dry_rush",
+  "catalyst": "cofire:binding_gum",
+  "nature": "cofire:restore",
+  "result": "cofire:march_food",
+  "hint": "石衣粉 → 枯蒲 → 合丸胶 · 开炉9灵",
+  "min_heat": 340,
+  "max_heat": 480,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 60,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 120,
+      "high": 270
+    },
+    "catalyst": {
+      "low": 220,
+      "high": 340
+    }
+  }
+}

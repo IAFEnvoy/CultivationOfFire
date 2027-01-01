@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "cofire:herb_rift"
+  ],
+  "growth": {
+    "mature_age": 1,
+    "max_age": 3,
+    "growth_rate": 0.005,
+    "wild_age": 1,
+    "drops": [
+      "cofire:herb_rift"
+    ]
+  },
+  "main_effects": {
+    "cofire:sight": "herb_age"
+  },
+  "quality_by_age": [
+    {
+      "min_age": 1,
+      "quality": "cofire:low"
+    },
+    {
+      "min_age": 2,
+      "quality": "cofire:middle"
+    },
+    {
+      "min_age": 3,
+      "quality": "cofire:high"
+    }
+  ],
+  "auxiliary_effects": {
+    "cofire:sight": "herb_age"
+  }
+}

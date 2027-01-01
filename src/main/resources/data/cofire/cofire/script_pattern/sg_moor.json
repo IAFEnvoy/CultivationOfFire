@@ -1,0 +1,28 @@
+{
+  "strokes": "9:33 44 53 63 / 26 36 46 56 / 47 56 65 74",
+  "inscription": "cofire:sg_moor",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 16
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 140,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:huashen",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.sg_moor",
+  "substrate": "cofire:ink_silk",
+  "pigment": "sig_ink"
+}

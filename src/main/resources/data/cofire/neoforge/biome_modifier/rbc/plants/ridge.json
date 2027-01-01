@@ -1,0 +1,23 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cofire:rbc/plant_ridge",
+  "features": [
+    "cofire:rbc/plants/clot_seed",
+    "cofire:rbc/plants/herb_veil",
+    "cofire:rbc/plants/herb_bean",
+    "cofire:rbc/plants/herb_horn",
+    "cofire:rbc/plants/herb_scab",
+    "cofire:rbc/plants/herb_root",
+    "cofire:rbc/plants/herb_bark",
+    "cofire:rbc/plants/herb_nest",
+    "cofire:rbc/plants/herb_lime",
+    "cofire:rbc/plants/herb_vent",
+    "cofire:rbc/plants/herb_owl",
+    "cofire:rbc/plants/herb_mirror",
+    "cofire:rbc/plants/herb_rift",
+    "cofire:rbc/plants/herb_wind",
+    "cofire:rbc/plants/herb_wake",
+    "cofire:rbc/plants/herb_breath"
+  ],
+  "step": "vegetal_decoration"
+}

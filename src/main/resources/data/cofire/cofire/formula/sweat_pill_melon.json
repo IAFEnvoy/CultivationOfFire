@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:melon_slice",
+  "auxiliary": "cofire:tidal_sprout",
+  "catalyst": "cofire:cool_powder",
+  "nature": "cofire:sight",
+  "result": "cofire:sweat_pill",
+  "hint": "西瓜片 → 潮芽 → 清心粉 · 开炉12灵",
+  "min_heat": 370,
+  "max_heat": 450,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 90,
+      "high": 150
+    },
+    "auxiliary": {
+      "low": 180,
+      "high": 255
+    },
+    "catalyst": {
+      "low": 285,
+      "high": 350
+    }
+  }
+}

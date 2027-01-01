@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:feather",
+    "minecraft:string",
+    "minecraft:bamboo"
+  ],
+  "result": {
+    "id": "cofire:brush",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "aura": "cofire:hearth",
+  "cultivate_condition": {
+    "type": "cofire:hearth_method"
+  },
+  "minor_stages": 9,
+  "breakthrough_exp": 240,
+  "max_experience": 240,
+  "costs": [
+    {
+      "type": "saturn:item",
+      "items": "minecraft:gold_block",
+      "amount": 1
+    },
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 35
+    }
+  ],
+  "next_realm": "cofire:yuanying"
+}

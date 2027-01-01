@@ -1,0 +1,21 @@
+{
+  "family": "hinge",
+  "seconds": 85,
+  "left": 4,
+  "right": 2,
+  "product": "cofire:g_swallow",
+  "scrap": "cofire:peg",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 8
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ]
+}

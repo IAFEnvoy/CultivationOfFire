@@ -1,0 +1,52 @@
+{
+  "primary_color": "#BE6D26",
+  "secondary_color": "#EBD894",
+  "learn_time": 60,
+  "learn_condition": {
+    "type": "mxt:realm",
+    "realm": "cofire:jindan",
+    "comparison": ">="
+  },
+  "default_level": "cofire:practice_1",
+  "mastery_resource": "cofire:practice_school_alchemy",
+  "configuration": {
+    "cofire:practice_1": {
+      "condition": {
+        "type": "mxt:realm",
+        "realm": "cofire:jindan",
+        "comparison": ">="
+      },
+      "ability": "cofire:alchemy_read"
+    },
+    "cofire:practice_2": {
+      "condition": {
+        "type": "mxt:realm",
+        "realm": "cofire:jindan",
+        "comparison": ">="
+      },
+      "ability": "cofire:alchemy_hold"
+    },
+    "cofire:practice_3": {
+      "condition": {
+        "type": "mxt:realm",
+        "realm": "cofire:jindan",
+        "comparison": ">="
+      }
+    },
+    "cofire:practice_4": {
+      "condition": {
+        "type": "mxt:realm",
+        "realm": "cofire:jindan",
+        "comparison": ">="
+      }
+    },
+    "cofire:practice_5": {
+      "condition": {
+        "type": "mxt:realm",
+        "realm": "cofire:jindan",
+        "comparison": ">="
+      },
+      "ability": "cofire:alchemy_refeed"
+    }
+  }
+}

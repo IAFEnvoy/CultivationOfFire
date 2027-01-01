@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:glass_pane",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "cofire:optic_blank",
+    "components": {
+      "cofire:plan": "cofire:shadeglass",
+      "minecraft:item_name": {
+        "text": "斜照镜坯"
+      }
+    }
+  }
+}

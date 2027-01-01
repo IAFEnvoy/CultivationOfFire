@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cofire:rbc/plant_deep",
+  "features": [
+    "cofire:rbc/plants/herb_star"
+  ],
+  "step": "vegetal_decoration"
+}

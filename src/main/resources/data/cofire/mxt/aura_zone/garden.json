@@ -1,0 +1,12 @@
+{
+  "priority": -200,
+  "aura": {
+    "cofire:hearth": {
+      "amount": 160,
+      "regen_per_tick": 0.1
+    }
+  },
+  "rules": {
+    "spirit_plant_bonus": 1.0
+  }
+}

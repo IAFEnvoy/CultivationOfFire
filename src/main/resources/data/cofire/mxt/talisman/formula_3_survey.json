@@ -1,0 +1,6 @@
+{
+  "type": "cofire:wall_echo",
+  "range": 4,
+  "depth": 6,
+  "kiln": true
+}

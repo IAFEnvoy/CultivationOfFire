@@ -1,0 +1,41 @@
+{
+  "name": "荷风山焰",
+  "foundation": "minecraft:polished_andesite",
+  "neighbor": "minecraft:honeycomb_block",
+  "moisture": false,
+  "vents": "EEW",
+  "temperature": 740,
+  "rate": 6,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 3930754,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "gift": {
+    "tier": 2,
+    "required": 3,
+    "offering": "minecraft:gold_ingot",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 9
+      },
+      {
+        "kind": "shelter",
+        "strength": 10
+      }
+    ],
+    "study": {
+      "realm": "cofire:zhuji",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 2
+    }
+  }
+}

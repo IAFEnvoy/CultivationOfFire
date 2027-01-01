@@ -1,0 +1,28 @@
+{
+  "strokes": "6:21 22 33 34 / 42 33 34 45",
+  "inscription": "cofire:last_call",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 120,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:jindan",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.last_call",
+  "pigment": "cinnabar",
+  "binder": "cofire:echo_shuttle"
+}

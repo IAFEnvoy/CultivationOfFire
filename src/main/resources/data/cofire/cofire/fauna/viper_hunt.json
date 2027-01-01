@@ -1,0 +1,7 @@
+{
+  "animal": "minecraft:cave_spider",
+  "result": "cofire:beast_viper_a",
+  "group": "cofire:viper",
+  "site": "wet",
+  "alternate": "cofire:beast_viper_b"
+}

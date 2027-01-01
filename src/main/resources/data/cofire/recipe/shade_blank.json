@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:timber",
+    "cofire:cord",
+    "cofire:moon_silk"
+  ],
+  "result": {
+    "id": "cofire:shade_blank"
+  }
+}

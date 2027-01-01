@@ -1,0 +1,14 @@
+{
+  "seconds": 85,
+  "tension": 3,
+  "beam": -1,
+  "product": "cofire:g_keel",
+  "frame": "cofire:keel_frame",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 8
+    }
+  ]
+}

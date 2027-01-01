@@ -1,0 +1,8 @@
+{
+  "pill": "cofire:brook_qi",
+  "items": {
+    "type": "cofire:pill",
+    "pill": "cofire:brook_qi"
+  },
+  "cooldown": 24000
+}

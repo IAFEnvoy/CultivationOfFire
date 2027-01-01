@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cofire:rbc/plant_field",
+  "features": [
+    "cofire:rbc/plants/bell",
+    "cofire:rbc/plants/herb_stitch",
+    "cofire:rbc/plants/herb_pepper",
+    "cofire:rbc/plants/herb_straw",
+    "cofire:rbc/plants/herb_eye"
+  ],
+  "step": "vegetal_decoration"
+}

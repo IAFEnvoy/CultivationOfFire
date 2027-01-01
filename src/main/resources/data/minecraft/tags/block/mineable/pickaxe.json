@@ -1,0 +1,19 @@
+{
+  "values": [
+    "cofire:ringing_ore",
+    "cofire:inkstone",
+    "cofire:rbc_vein/slag",
+    "cofire:rbc_vein/shell",
+    "cofire:rbc_vein/red",
+    "cofire:rbc_vein/wood",
+    "cofire:rbc_vein/iron",
+    "cofire:rbc_vein/blue",
+    "cofire:rbc_vein/fault",
+    "cofire:rbc_vein/ring",
+    "cofire:rbc_vein/join",
+    "cofire:lotus_furnace",
+    "cofire:berry_still",
+    "cofire:great_furnace",
+    "cofire:great_still"
+  ]
+}

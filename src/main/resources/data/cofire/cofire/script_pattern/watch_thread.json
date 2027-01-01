@@ -1,0 +1,28 @@
+{
+  "strokes": "6:12 23 24 35 / 23 34 35 25",
+  "inscription": "cofire:watch_thread",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 8
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 120,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:jindan",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.watch_thread",
+  "pigment": "cinnabar",
+  "binder": "cofire:pulse_ribbon"
+}

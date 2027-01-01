@@ -1,0 +1,8 @@
+{
+  "pill": "cofire:formula_2_rest",
+  "items": {
+    "type": "cofire:pill",
+    "pill": "cofire:formula_2_rest"
+  },
+  "cooldown": 24000
+}

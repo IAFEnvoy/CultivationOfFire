@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:rough_0",
+    "cofire:resin"
+  ],
+  "result": {
+    "id": "cofire:seal_clay",
+    "count": 1
+  }
+}

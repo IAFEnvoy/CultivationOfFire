@@ -1,0 +1,23 @@
+{
+  "parent": "cofire:guide/realm_lianqi",
+  "criteria": {
+    "breakthrough": {
+      "trigger": "mxt:breakthrough",
+      "conditions": {
+        "definition": "cofire:zhuji"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:ringing_iron"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.realm_zhuji.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.realm_zhuji.description"
+    },
+    "announce_to_chat": false
+  }
+}

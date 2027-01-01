@@ -1,0 +1,5 @@
+{
+  "plastic_min":120,"plastic_max":320,"heat_step":100,"practice":true,
+  "products":["cofire:scrap","cofire:scrap","cofire:scrap","cofire:scrap","cofire:scrap"],
+  "grades":["cofire:low","cofire:middle","cofire:high"]
+}

@@ -1,0 +1,44 @@
+{
+  "parent": "cofire:guide/realm_jindan",
+  "criteria": {
+    "lens": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:arr_eye"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:arr_eye"
+    },
+    "title": {
+      "translate": "cofire.blade.guide"
+    },
+    "description": {
+      "translate": "cofire.blade.layout"
+    },
+    "announce_to_chat": false,
+    "frame": "task"
+  },
+  "rewards": {
+    "recipes": [
+      "cofire:peg",
+      "cofire:cord",
+      "cofire:dry_rush",
+      "cofire:resin",
+      "cofire:timber",
+      "cofire:moon_silk",
+      "cofire:coil",
+      "cofire:clay",
+      "cofire:arr_base",
+      "cofire:arr_plate",
+      "cofire:arr_flag",
+      "cofire:shard"
+    ]
+  }
+}

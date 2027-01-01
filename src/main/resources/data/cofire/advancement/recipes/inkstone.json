@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "held": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:sugar_cane",
+              "minecraft:redstone",
+              "minecraft:terracotta",
+              "cofire:ink_paper"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "cofire:inkstone",
+      "cofire:cinnabar",
+      "cofire:reed_paper",
+      "cofire:drying_rack"
+    ]
+  }
+}

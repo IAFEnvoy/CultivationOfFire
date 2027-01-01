@@ -1,0 +1,40 @@
+{
+  "criteria": {
+    "held": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:ringing_iron"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:ringing_iron"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.iron.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.iron.description"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "cofire:guide/start",
+  "rewards": {
+    "recipes": [
+      "cofire:billet",
+      "cofire:text_blueprint",
+      "cofire:arms_join_maul",
+      "cofire:forge_bench",
+      "cofire:plate_garden",
+      "cofire:plate_firewatch",
+      "cofire:plate_ward",
+      "cofire:proof_stand",
+      "cofire:practice"
+    ]
+  }
+}

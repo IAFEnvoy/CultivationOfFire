@@ -1,0 +1,12 @@
+{
+  "primary_color": "#C25C34",
+  "secondary_color": "#EFE3C2",
+  "learn_time": 40,
+  "granted_abilities": [
+    "cofire:wick"
+  ],
+  "exclusive_tags": [
+    "cofire:first_art"
+  ],
+  "cultivation_modifier": 1.05
+}

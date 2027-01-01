@@ -1,0 +1,22 @@
+{
+  "aura": "cofire:hearth",
+  "cultivate_condition": {
+    "type": "cofire:hearth_method"
+  },
+  "minor_stages": 9,
+  "breakthrough_exp": 840,
+  "max_experience": 840,
+  "costs": [
+    {
+      "type": "saturn:item",
+      "items": "minecraft:blaze_rod",
+      "amount": 1
+    },
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 55
+    }
+  ],
+  "next_realm": "cofire:heti"
+}

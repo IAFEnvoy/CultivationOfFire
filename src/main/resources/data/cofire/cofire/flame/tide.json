@@ -1,0 +1,38 @@
+{
+  "name": "分潮青焰",
+  "foundation": "minecraft:magma_block",
+  "neighbor": "minecraft:water",
+  "moisture": false,
+  "vents": "WEW",
+  "temperature": 360,
+  "rate": 2,
+  "boost": 0,
+  "steady": false,
+  "rescue": true,
+  "directional_drying": true,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 5
+    }
+  ],
+  "color": 3528610,
+  "gift": {
+    "tier": 1,
+    "required": 0,
+    "offering": "minecraft:charcoal",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 2
+      }
+    ],
+    "study": {
+      "realm": "cofire:lianqi",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 0
+    }
+  }
+}

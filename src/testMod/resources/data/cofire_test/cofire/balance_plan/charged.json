@@ -1,0 +1,5 @@
+{
+  "seconds": 5, "tension": 3, "beam": 2,
+  "product": "cofire:g_plumb", "frame": "cofire:pole_frame",
+  "costs": [{"type": "saturn:resource", "resource": "cofire:hearth", "amount": 4}]
+}

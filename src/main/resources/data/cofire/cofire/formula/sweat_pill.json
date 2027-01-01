@@ -1,0 +1,37 @@
+{
+  "main": "cofire:mirror_powder",
+  "auxiliary": "cofire:tidal_sprout",
+  "catalyst": "cofire:cool_powder",
+  "nature": "cofire:sight",
+  "result": "cofire:sweat_pill",
+  "hint": "镜豆粉 → 潮芽 → 清心粉 · 开炉10灵",
+  "min_heat": 350,
+  "max_heat": 490,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 10
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 60,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 120,
+      "high": 270
+    },
+    "catalyst": {
+      "low": 220,
+      "high": 340
+    }
+  }
+}

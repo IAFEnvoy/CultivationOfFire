@@ -1,0 +1,16 @@
+{
+  "color": "#A7C3FF",
+  "on_consume": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:night_vision",
+    "duration_ticks": 220
+  },
+  "toxicity_gain": 2,
+  "toxicity_threshold": 12,
+  "toxicity_after_overdose": 10,
+  "on_overdose": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:blindness",
+    "duration_ticks": 80
+  }
+}

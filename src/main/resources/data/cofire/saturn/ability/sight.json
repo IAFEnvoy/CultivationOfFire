@@ -1,0 +1,19 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:glow_ink_sac"
+  },
+  "cooldown": 240,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 10
+    }
+  ],
+  "entity_action": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:night_vision",
+    "duration_ticks": 600
+  }
+}

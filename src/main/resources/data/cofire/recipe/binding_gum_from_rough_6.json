@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:rough_6",
+    "minecraft:wheat"
+  ],
+  "result": {
+    "id": "cofire:binding_gum",
+    "count": 1
+  }
+}

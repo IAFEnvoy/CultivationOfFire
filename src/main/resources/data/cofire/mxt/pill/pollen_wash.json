@@ -1,0 +1,46 @@
+{
+  "color": "#58D1BA",
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:zhuji",
+      "comparison": ">="
+    },
+    {
+      "condition": {
+        "type": "saturn:mob_effect",
+        "effect": "minecraft:blindness"
+      },
+      "description": {
+        "translate": "condition.cofire.pill.blindness"
+      }
+    },
+    {
+      "condition": {
+        "type": "saturn:brightness",
+        "comparison": "<",
+        "compare_to": 0.8
+      },
+      "description": {
+        "translate": "condition.cofire.pill.dim"
+      }
+    },
+    {
+      "type": "mxt:pill_toxicity",
+      "comparison": "<",
+      "compare_to": 20
+    }
+  ],
+  "on_consume": {
+    "type": "saturn:remove_effect",
+    "effect": "minecraft:blindness"
+  },
+  "toxicity_gain": 5,
+  "toxicity_threshold": 20,
+  "toxicity_after_overdose": 17,
+  "on_overdose": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:weakness",
+    "duration_ticks": 80
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "main": "cofire:mirror_kernel",
+  "auxiliary": [
+    "cofire:tidal_sprout",
+    "minecraft:spruce_leaves"
+  ],
+  "catalyst": "cofire:clear_dew",
+  "nature": "cofire:sight",
+  "result": "cofire:pollen_wash",
+  "hint": "剥壳镜豆 → 潮芽或云杉树叶 → 澄露 · 开炉12灵",
+  "min_heat": 330,
+  "max_heat": 460,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 60,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 120,
+      "high": 270
+    },
+    "catalyst": {
+      "low": 220,
+      "high": 340
+    }
+  }
+}

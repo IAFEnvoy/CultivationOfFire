@@ -1,0 +1,37 @@
+{
+  "main": "cofire:red_joint",
+  "auxiliary": "cofire:salt",
+  "catalyst": "minecraft:sugar",
+  "nature": "cofire:restore",
+  "result": "cofire:warm_breath",
+  "hint": "赤节片 → 盐花 → 糖 · 开炉8灵",
+  "min_heat": 370,
+  "max_heat": 450,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 8
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 90,
+      "high": 150
+    },
+    "auxiliary": {
+      "low": 180,
+      "high": 255
+    },
+    "catalyst": {
+      "low": 285,
+      "high": 350
+    }
+  }
+}

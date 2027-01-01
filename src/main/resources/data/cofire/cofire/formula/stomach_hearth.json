@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:baked_potato",
+  "auxiliary": "cofire:red_joint",
+  "catalyst": "minecraft:charcoal",
+  "nature": "cofire:rbc/essence/ginger",
+  "result": "cofire:stomach",
+  "hint": "烤马铃薯 → 赤节片 → 木炭 · 开炉12灵",
+  "min_heat": 370,
+  "max_heat": 450,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 90,
+      "high": 150
+    },
+    "auxiliary": {
+      "low": 180,
+      "high": 255
+    },
+    "catalyst": {
+      "low": 285,
+      "high": 350
+    }
+  }
+}

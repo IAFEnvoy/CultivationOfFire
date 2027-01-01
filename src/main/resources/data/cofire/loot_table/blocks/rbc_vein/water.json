@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cofire:ore_water"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:wooden_shovel",
+              "minecraft:golden_shovel",
+              "minecraft:stone_shovel",
+              "minecraft:copper_shovel",
+              "minecraft:iron_shovel",
+              "minecraft:diamond_shovel",
+              "minecraft:netherite_shovel"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

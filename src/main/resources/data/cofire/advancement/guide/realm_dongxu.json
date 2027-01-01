@@ -1,0 +1,23 @@
+{
+  "parent": "cofire:guide/realm_heti",
+  "criteria": {
+    "breakthrough": {
+      "trigger": "mxt:breakthrough",
+      "conditions": {
+        "definition": "cofire:dongxu"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:echo_shard"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.realm_dongxu.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.realm_dongxu.description"
+    },
+    "announce_to_chat": false
+  }
+}

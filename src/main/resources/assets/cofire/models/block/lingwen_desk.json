@@ -1,0 +1,8 @@
+{
+  "parent": "cofire:block/desk_wing",
+  "textures": {
+    "trim": "cofire:block/still_jade",
+    "top": "cofire:block/lingwen_desk_top",
+    "wood": "cofire:block/desk_wood"
+  }
+}

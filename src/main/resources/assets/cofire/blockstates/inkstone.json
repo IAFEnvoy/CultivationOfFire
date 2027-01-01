@@ -1,0 +1,82 @@
+{
+  "variants": {
+    "ground=true,measures=0": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=0": {
+      "model": "cofire:block/inkstone_empty"
+    },
+    "ground=true,measures=1": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=1": {
+      "model": "cofire:block/inkstone_water"
+    },
+    "ground=true,measures=2": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=2": {
+      "model": "cofire:block/inkstone_water"
+    },
+    "ground=true,measures=3": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=3": {
+      "model": "cofire:block/inkstone_water"
+    },
+    "ground=true,measures=4": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=4": {
+      "model": "cofire:block/inkstone_water"
+    },
+    "ground=true,measures=5": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=5": {
+      "model": "cofire:block/inkstone_water"
+    },
+    "ground=true,measures=6": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=6": {
+      "model": "cofire:block/inkstone_water"
+    },
+    "ground=true,measures=7": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=7": {
+      "model": "cofire:block/inkstone_water"
+    },
+    "ground=true,measures=8": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=8": {
+      "model": "cofire:block/inkstone_water"
+    },
+    "ground=true,measures=9": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=9": {
+      "model": "cofire:block/inkstone_water"
+    },
+    "ground=true,measures=10": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=10": {
+      "model": "cofire:block/inkstone_water"
+    },
+    "ground=true,measures=11": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=11": {
+      "model": "cofire:block/inkstone_water"
+    },
+    "ground=true,measures=12": {
+      "model": "cofire:block/inkstone_red"
+    },
+    "ground=false,measures=12": {
+      "model": "cofire:block/inkstone_water"
+    }
+  }
+}

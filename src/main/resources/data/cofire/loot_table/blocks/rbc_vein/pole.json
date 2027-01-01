@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cofire:ore_pole"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:wooden_axe",
+              "minecraft:golden_axe",
+              "minecraft:stone_axe",
+              "minecraft:copper_axe",
+              "minecraft:iron_axe",
+              "minecraft:diamond_axe",
+              "minecraft:netherite_axe"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

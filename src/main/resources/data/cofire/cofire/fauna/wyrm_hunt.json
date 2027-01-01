@@ -1,0 +1,7 @@
+{
+  "animal": "minecraft:elder_guardian",
+  "result": "cofire:beast_wyrm_a",
+  "group": "cofire:wyrm",
+  "site": "sea_cave",
+  "alternate": "cofire:beast_wyrm_b"
+}

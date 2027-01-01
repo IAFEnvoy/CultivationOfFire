@@ -1,0 +1,41 @@
+{
+  "name": "枫影山焰",
+  "foundation": "minecraft:terracotta",
+  "neighbor": "minecraft:lightning_rod",
+  "moisture": false,
+  "vents": "WEE",
+  "temperature": 800,
+  "rate": 4,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 11795050,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "gift": {
+    "tier": 2,
+    "required": 3,
+    "offering": "minecraft:gold_ingot",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 9
+      },
+      {
+        "kind": "shelter",
+        "strength": 10
+      }
+    ],
+    "study": {
+      "realm": "cofire:zhuji",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 2
+    }
+  }
+}

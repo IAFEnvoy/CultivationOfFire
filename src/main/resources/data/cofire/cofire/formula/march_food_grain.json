@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:wheat",
+  "auxiliary": "cofire:dry_rush",
+  "catalyst": "cofire:binding_gum",
+  "nature": "cofire:restore",
+  "result": "cofire:march_food",
+  "hint": "小麦 → 枯蒲 → 合丸胶 · 开炉11灵",
+  "min_heat": 370,
+  "max_heat": 450,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 11
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 90,
+      "high": 150
+    },
+    "auxiliary": {
+      "low": 180,
+      "high": 255
+    },
+    "catalyst": {
+      "low": 285,
+      "high": 350
+    }
+  }
+}

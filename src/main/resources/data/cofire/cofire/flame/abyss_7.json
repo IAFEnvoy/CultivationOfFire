@@ -1,0 +1,41 @@
+{
+  "name": "麦芒渊火",
+  "foundation": "minecraft:quartz_block",
+  "neighbor": "minecraft:soul_lantern",
+  "moisture": false,
+  "vents": "WWE",
+  "temperature": 645,
+  "rate": 5,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 6217384,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "gift": {
+    "tier": 3,
+    "required": 10,
+    "offering": "minecraft:diamond",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 14
+      },
+      {
+        "kind": "shelter",
+        "strength": 15
+      }
+    ],
+    "study": {
+      "realm": "cofire:jindan",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 4
+    }
+  }
+}

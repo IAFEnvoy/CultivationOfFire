@@ -1,0 +1,41 @@
+{
+  "name": "麦芒星焰",
+  "foundation": "minecraft:gold_block",
+  "neighbor": "minecraft:end_rod",
+  "moisture": true,
+  "vents": "EWE",
+  "temperature": 690,
+  "rate": 6,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 13986554,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "gift": {
+    "tier": 4,
+    "required": 24,
+    "offering": "minecraft:echo_shard",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 20
+      },
+      {
+        "kind": "shelter",
+        "strength": 21
+      }
+    ],
+    "study": {
+      "realm": "cofire:yuanying",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 8
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "blocks": [
+    "cofire:snow_cup"
+  ],
+  "growth": {
+    "mature_age": 1,
+    "max_age": 3,
+    "growth_rate": 0.005,
+    "wild_age": 1,
+    "drops": [
+      "cofire:snow_cup"
+    ]
+  },
+  "main_effects": {
+    "cofire:purge": "herb_age"
+  },
+  "quality_by_age": [
+    {
+      "min_age": 1,
+      "quality": "cofire:low"
+    },
+    {
+      "min_age": 2,
+      "quality": "cofire:middle"
+    },
+    {
+      "min_age": 3,
+      "quality": "cofire:high"
+    }
+  ],
+  "auxiliary_effects": {
+    "cofire:purge": "herb_age",
+    "cofire:restore": 0.5,
+    "cofire:sight": 0.5
+  }
+}

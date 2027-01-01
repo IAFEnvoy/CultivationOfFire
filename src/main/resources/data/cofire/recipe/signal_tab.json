@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:leather", "minecraft:copper_nugget", "minecraft:paper"],
+  "result": {"id":"cofire:signal_tab","count":1}
+}

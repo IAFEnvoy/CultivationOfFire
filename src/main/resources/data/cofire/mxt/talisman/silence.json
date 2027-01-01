@@ -1,0 +1,9 @@
+{
+  "type": "mxt:self",
+  "max_use": 1,
+  "entity_action": {
+    "type": "saturn:apply_effect",
+    "effect": "cofire:quiet_step",
+    "duration_ticks": 120
+  }
+}

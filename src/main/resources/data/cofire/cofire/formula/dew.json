@@ -1,0 +1,50 @@
+{
+  "main": [
+    "#cofire:dew_main",
+    "cofire:bell"
+  ],
+  "auxiliary": [
+    "#cofire:dew_aux",
+    "cofire:bell",
+    "cofire:snow_cup",
+    "cofire:mirror_bean"
+  ],
+  "nature": "cofire:restore",
+  "result": "cofire:dew",
+  "hint": "蒲公英、滨菊、浸润药束或晨铃 → 甜浆果、发光浆果、晨铃、镜豆或雪盏 → 凝丹。晨铃同气，镜豆一龄、雪盏二龄起相冲，副手甜浆果点水锅调和。",
+  "min_heat": 300,
+  "max_heat": 510,
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 50,
+      "high": 150
+    },
+    "auxiliary": {
+      "low": 100,
+      "high": 240
+    },
+    "catalyst": {
+      "low": 200,
+      "high": 300
+    }
+  },
+  "conflict": {
+    "property": "cofire:purge",
+    "remedy": "minecraft:sweet_berries",
+    "hint": "镜豆一龄、雪盏二龄起相冲，副手甜浆果点水锅调和",
+    "additional": [
+      "cofire:sight"
+    ]
+  },
+  "power": {
+    "main_minimum": 1,
+    "bonus": 2.5,
+    "clash": 1.5
+  }
+}

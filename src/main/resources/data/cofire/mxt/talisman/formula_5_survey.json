@@ -1,0 +1,9 @@
+{
+  "type": "mxt:self",
+  "max_use": 1,
+  "entity_action": {
+    "type": "saturn:apply_effect",
+    "effect": "cofire:mud_edge",
+    "duration_ticks": 300
+  }
+}

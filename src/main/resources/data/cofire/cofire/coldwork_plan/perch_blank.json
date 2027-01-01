@@ -1,0 +1,21 @@
+{
+  "family": "hinge",
+  "seconds": 110,
+  "left": 3,
+  "right": 3,
+  "product": "cofire:g_perch",
+  "scrap": "cofire:peg",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ]
+}

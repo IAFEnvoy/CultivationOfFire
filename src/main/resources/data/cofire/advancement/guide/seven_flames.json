@@ -1,0 +1,83 @@
+{
+  "parent": "cofire:guide/flame",
+  "criteria": {
+    "cicada": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:cicada"
+      }
+    },
+    "ember_lotus": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:ember_lotus"
+      }
+    },
+    "frost_marrow": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:frost_marrow"
+      }
+    },
+    "marrow": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:marrow"
+      }
+    },
+    "rain": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:rain"
+      }
+    },
+    "star_sand": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:star_sand"
+      }
+    },
+    "tide": {
+      "trigger": "cofire:capture_flame",
+      "conditions": {
+        "definition": "cofire:tide"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cicada"
+    ],
+    [
+      "ember_lotus"
+    ],
+    [
+      "frost_marrow"
+    ],
+    [
+      "marrow"
+    ],
+    [
+      "rain"
+    ],
+    [
+      "star_sand"
+    ],
+    [
+      "tide"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "cofire:fire_vial"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.seven_flames.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.seven_flames.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": false
+  }
+}

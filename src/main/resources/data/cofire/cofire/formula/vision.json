@@ -1,0 +1,48 @@
+{
+  "main": [
+    "minecraft:carrot",
+    "cofire:mirror_bean"
+  ],
+  "auxiliary": [
+    "minecraft:brown_mushroom",
+    "cofire:mirror_bean",
+    "cofire:snow_cup",
+    "cofire:herb_rift"
+  ],
+  "catalyst": "minecraft:glowstone_dust",
+  "nature": "cofire:sight",
+  "result": "cofire:vision",
+  "hint": "胡萝卜或镜豆 → 棕蘑菇、镜豆、隙光麦或雪盏 → 荧石粉 → 凝丹。镜豆和隙光麦同气，雪盏二龄起相冲，副手胡萝卜点水锅调和。",
+  "min_heat": 380,
+  "max_heat": 550,
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 63,
+      "high": 190
+    },
+    "auxiliary": {
+      "low": 126,
+      "high": 304
+    },
+    "catalyst": {
+      "low": 253,
+      "high": 380
+    }
+  },
+  "conflict": {
+    "property": "cofire:purge",
+    "remedy": "minecraft:carrot",
+    "hint": "镜豆或隙光麦同气，雪盏二龄起相冲，副手胡萝卜点水锅调和"
+  },
+  "power": {
+    "main_minimum": 1,
+    "bonus": 2.5,
+    "clash": 1.5
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "cooldown": 100,
+  "costs": [],
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:lianqi",
+      "comparison": ">="
+    }
+  ]
+}

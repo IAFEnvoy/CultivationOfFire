@@ -1,0 +1,46 @@
+{
+  "color": "#8ED38C",
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:lianqi",
+      "comparison": ">="
+    },
+    {
+      "condition": {
+        "type": "saturn:on_fire"
+      },
+      "description": {
+        "translate": "condition.cofire.pill.burning"
+      }
+    },
+    {
+      "type": "mxt:pill_toxicity",
+      "comparison": "<",
+      "compare_to": 20
+    }
+  ],
+  "on_consume": [
+    {
+      "type": "saturn:extinguish"
+    },
+    {
+      "type": "mxt:attach_element",
+      "element": "cofire:fire",
+      "amount": -1
+    },
+    {
+      "type": "mxt:attach_element",
+      "element": "cofire:water",
+      "amount": 0.5
+    }
+  ],
+  "toxicity_gain": 5,
+  "toxicity_threshold": 20,
+  "toxicity_after_overdose": 17,
+  "on_overdose": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:weakness",
+    "duration_ticks": 80
+  }
+}

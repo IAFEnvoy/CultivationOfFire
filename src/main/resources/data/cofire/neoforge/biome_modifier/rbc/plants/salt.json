@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cofire:rbc/plant_salt",
+  "features": [
+    "cofire:rbc/plants/lens",
+    "cofire:rbc/plants/herb_saltb"
+  ],
+  "step": "vegetal_decoration"
+}

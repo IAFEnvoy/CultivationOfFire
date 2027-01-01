@@ -1,0 +1,21 @@
+{
+  "seconds": 60,
+  "tension": 2,
+  "beam": 0,
+  "product": "cofire:g_buoy",
+  "frame": "cofire:buoy_frame",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 4
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "perfect_durability_percent": 10
+}

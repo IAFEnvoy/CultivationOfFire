@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "open=false,part=0": {
+      "model": "cofire:block/lotus_furnace_0"
+    },
+    "open=false,part=1": {
+      "model": "cofire:block/lotus_furnace_1"
+    },
+    "open=true,part=0": {
+      "model": "cofire:block/lotus_furnace_0_open"
+    },
+    "open=true,part=1": {
+      "model": "cofire:block/lotus_furnace_1_open"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    "cofire:rbc/crop_herb_seal"
+  ],
+  "growth": {
+    "mature_age": 6,
+    "max_age": 18,
+    "growth_rate": 0.0002777777777777778,
+    "condition": {
+      "type": "cofire:plant_site",
+      "region": "ruin",
+      "soil": "rock",
+      "substrate": [
+        "minecraft:grass_block",
+        "minecraft:dirt",
+        "minecraft:coarse_dirt",
+        "minecraft:gravel",
+        "minecraft:stone",
+        "minecraft:moss_block",
+        "minecraft:mud"
+      ],
+      "water": 0
+    },
+    "wild_age": 6,
+    "drops": [
+      "cofire:herb_seal"
+    ]
+  },
+  "thermal_bias": 0,
+  "main_effects": {
+    "cofire:rbc/essence/herb_seal": 1
+  }
+}

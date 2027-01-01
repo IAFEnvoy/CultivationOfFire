@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:clay_ball",
+  "auxiliary": "minecraft:iron_ingot",
+  "catalyst": "minecraft:redstone",
+  "nature": "cofire:restore",
+  "result": "cofire:stone_skin",
+  "hint": "黏土球 → 铁锭 → 红石粉 → 凝丹",
+  "min_heat": 340,
+  "max_heat": 500,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 56,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 113,
+      "high": 272
+    },
+    "catalyst": {
+      "low": 226,
+      "high": 340
+    }
+  }
+}

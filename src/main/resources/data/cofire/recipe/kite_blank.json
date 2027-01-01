@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:alloy",
+    "cofire:scale_cord",
+    "cofire:moon_silk"
+  ],
+  "result": {
+    "id": "cofire:kite_blank"
+  }
+}

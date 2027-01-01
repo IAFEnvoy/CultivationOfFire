@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:ringing_iron",
+    "cofire:ringing_iron",
+    "minecraft:iron_ingot",
+    "minecraft:stick",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "cofire:arms_join_maul"
+  }
+}

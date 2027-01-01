@@ -1,0 +1,233 @@
+from pathlib import Path
+import json
+from PIL import Image
+root=Path('src/main/resources')
+d=root/'data/cofire'
+a=root/'assets/cofire'
+def save(p,v):p.write_text(json.dumps(v,indent=2,ensure_ascii=False)+'\n')
+names={'lining_hide':('衬皮','Padded Hide'),'keel_blank':('压舷石坯','Keel Blank'),'keel_frame':('折损舷架','Bent Keel Frame'),'g_keel':('压舷石','Keel Stone'),'g_buoy':('分汊漂','Fork Marker'),'buoy_blank':('分汊漂坯','Marker Blank'),'buoy_frame':('残漂架','Marker Frame'),'g_plumb':('直井坠','Well Plummet'),'plumb_blank':('直井坠坯','Plummet Blank'),'peg':('阵钉','Anchor Peg'),'cord':('藤线','Vine Cord'),'pole_blank':('探滩篙坯','Sounding Pole Blank'),'pole_frame':('倾覆篙架','Salvaged Pole Frame'),'g_pole':('探滩篙','Sounding Pole')}
+for i,lang in enumerate(['zh_cn','en_us']):
+ p=a/f'lang/{lang}.json'
+ save(p,{**json.loads(p.read_text()),**{'item.cofire.'+k:v[i] for k,v in names.items()}})
+for k in names:
+ save(a/f'items/{k}.json',{'model':dict(type='minecraft:model',model='cofire:item/'+k)})
+ save(a/f'models/item/{k}.json',{'parent':'minecraft:item/'+('handheld' if k=='g_pole' else 'generated'),'textures':{'layer0':'cofire:item/'+k}})
+for k,out,num,inputs in [('lining_hide','lining_hide',1,['minecraft:leather','cofire:cord']),('keel_blank','keel_blank',1,['cofire:ringing_iron','cofire:lining_hide','cofire:peg']),('rebind_keel','keel_blank',1,['cofire:keel_frame','cofire:lining_hide','cofire:peg']),('buoy_blank','buoy_blank',1,['cofire:reed_paper','cofire:cinnabar','cofire:cord']),('rebind_buoy','buoy_blank',1,['cofire:reed_paper','cofire:cord','cofire:buoy_frame']),('plumb_blank','plumb_blank',1,['cofire:cord','cofire:peg']),('rebind_plumb','plumb_blank',1,['cofire:cord','cofire:pole_frame']),('peg','peg',1,['minecraft:iron_nugget','minecraft:stick']),('cord','cord',2,['minecraft:string','minecraft:kelp']),('pole_blank','pole_blank',1,['cofire:cord','cofire:cord','cofire:peg']),('rebind_pole','pole_blank',1,['cofire:cord','cofire:cord','cofire:pole_frame'])]:
+ save(d/f'recipe/{k}.json',dict(type='minecraft:crafting_shapeless',ingredients=inputs,result=dict(id='cofire:'+out,count=num)))
+ save(d/f'advancement/recipes/{k}.json',dict(criteria={'found':dict(trigger='minecraft:inventory_changed',conditions=dict(items=[dict(items=inputs[-1])]))},rewards=dict(recipes=['cofire:'+k])))
+pal=['00000000','322635','704535','bc7641','ffd782','234d46','489078','a4e5a0','e5faf0','7c95a1']
+def draw(k,rows,x=0,y=0):
+ im=Image.new('RGBA',(16,16))
+ for j,row in enumerate(rows.split()):
+  for i,c in enumerate(row):
+   if c!='.':im.putpixel((x+i,y+j),tuple(bytes.fromhex(pal[int(c,16)]+ 'ff')))
+ im.save(a/f'textures/item/{k}.png')
+draw('cord','''
+.....55555
+...55777765
+..5766655765
+.57655..55765
+.565..555.565
+5765.57765565
+565.576557655
+565.565.56565
+.565.55565565
+.57655565765
+..57666765565
+...555555..565
+...........575
+............5''',1,1)
+draw('peg','''
+.......11
+......1881
+.......1991
+......143191
+.....14321191
+....14321..1
+...14321
+..14321
+.18921
+.9911
+191
+11''',1,2)
+draw('g_pole','''
+.............11
+............1881
+...........1791
+..........16351
+.........14765
+........14351
+.......14321.55
+......14321.575
+.....15621556
+....17565565
+...143751
+..14321
+.18921
+18991
+1911
+11''')
+draw('pole_blank','''
+..........11
+.........1431
+........1432155
+.......14321765
+......14321565
+.....14321565
+....17561565
+...17567565
+..14356565
+.14321555
+18921565
+191.565
+11.575
+...55''',1,1)
+draw('pole_frame','''
+...........11
+..........1321
+.........1331
+........1321
+.......1321
+......1321
+.....1321
+....1321
+...1321
+..1331
+.1991
+1991
+191
+11''',1,1)
+draw('plumb_blank','''
+....55555
+...5777765
+..576555565
+..565..5765
+..576557565
+...56776565
+....555.565
+..111...565
+.184311.575
+.19932155
+..1199321
+....11991
+......11''',1,1)
+draw('g_plumb','''
+...11111
+..1843431
+...15551
+...57665
+..575.565
+..565.575
+...56665
+....175
+...14531
+..1899911
+.189999991
+.199999911
+..1999911
+...19911
+....111
+.....1''',2,0)
+
+pal+=['a33229','f26439']
+def marker(k,rows):
+ draw(k,rows.replace('R','A').replace('r','B'),0,0)
+marker('buoy_frame','''
+.......11
+......1431
+.......31
+.......31
+.....113111
+....14333221
+...132131.121
+..132..31..121
+..12...31...21
+..12...31...21
+...121.31..21
+....12231221
+.....112111
+.......31
+......121
+.......1''')
+marker('buoy_blank','''
+.......11
+......1431
+.......31
+.......31
+.....113111
+....14888891
+...1488rr8991
+..1488rRRr8991
+..1888rRRr8991
+..19988rr89991
+...1998889991
+....19999991
+.....112111
+.......31
+......121
+.......1''')
+marker('g_buoy','''
+.......11
+......1431RRR
+.......3RrrrR1
+.......3RRR11
+.....113111
+....14888891
+...1488rr8991
+..1488rrrr8991
+..188rrRRrr991
+..19988RR89991
+.55777777766555
+..566655556665
+.....112111.565
+.......31...575
+......121..565
+.......1...55''')
+draw('lining_hide','''
+..111.....111
+.133211111321
+1334322223321
+.12333333321
+..123434321
+..123333321
+..123434321
+.12333333321
+1322222222321
+.12111111121
+..1.......1''',1,2)
+draw('keel_blank','''
+.....1111
+....198891
+...19955991
+..1995555591
+.199551155591
+12333344333321
+12222233222221
+.155551155551
+..1555555551
+...11111111''',1,3)
+draw('keel_frame','''
+.1111.....111
+.1981....1981
+.15991..15951
+..1551..1551
+..1591.15951
+.1591..155591
+15951115515591
+155599951.1551
+.1111111...11''',1,3)
+draw('g_keel','''
+......1111
+.....134431
+.....131131
+....15333351
+...1576556751
+..157554455751
+.15755433455751
+1575543773455751
+1555543773455551
+.15555433455551
+.12333344333321
+..122223322221
+...1555665551
+....11111111''',0,1)

@@ -1,0 +1,42 @@
+{
+  "name": "寒髓霜焰",
+  "foundation": "minecraft:packed_ice",
+  "neighbor": "minecraft:soul_lantern",
+  "moisture": false,
+  "vents": "WEE",
+  "temperature": 240,
+  "rate": 1,
+  "boost": 0,
+  "steady": true,
+  "rescue": true,
+  "reveal": false,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 4
+    }
+  ],
+  "color": 13100543,
+  "gift": {
+    "tier": 3,
+    "required": 10,
+    "offering": "minecraft:diamond",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 14
+      },
+      {
+        "kind": "strike",
+        "strength": 15
+      }
+    ],
+    "study": {
+      "realm": "cofire:jindan",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 4
+    }
+  }
+}

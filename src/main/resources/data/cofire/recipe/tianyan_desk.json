@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:lingwen_desk",
+    "cofire:ore_axis",
+    "minecraft:gold_ingot"
+  ],
+  "result": {
+    "id": "cofire:tianyan_desk",
+    "count": 1
+  }
+}

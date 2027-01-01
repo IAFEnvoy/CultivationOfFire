@@ -1,0 +1,44 @@
+{
+  "parent": "cofire:guide/realm_yuanying",
+  "criteria": {
+    "beast_spider_b": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:beast_spider_b"
+          }
+        ]
+      }
+    },
+    "ore_spring": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:ore_spring"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:beast_spider_b"
+    },
+    "title": {
+      "translate": "cofire.guide.bow_stock"
+    },
+    "description": {
+      "translate": "cofire.guide.bow_stock_hint"
+    },
+    "announce_to_chat": false,
+    "frame": "task"
+  },
+  "rewards": {
+    "recipes": [
+      "cofire:resin",
+      "cofire:timber"
+    ]
+  }
+}

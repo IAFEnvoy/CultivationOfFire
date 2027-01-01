@@ -1,0 +1,37 @@
+{
+  "name": "瓦霜山焰",
+  "foundation": "minecraft:tuff",
+  "neighbor": "minecraft:bookshelf",
+  "moisture": false,
+  "vents": "EWW",
+  "temperature": 620,
+  "rate": 5,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 6771450,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "gift": {
+    "tier": 2,
+    "required": 3,
+    "offering": "minecraft:gold_ingot",
+    "powers": [
+      {
+        "kind": "temper",
+        "strength": 9
+      }
+    ],
+    "study": {
+      "realm": "cofire:zhuji",
+      "affinity": "cofire:mud",
+      "craft": "FORGING",
+      "practice": 2
+    }
+  }
+}

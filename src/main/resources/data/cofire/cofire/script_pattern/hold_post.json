@@ -1,0 +1,28 @@
+{
+  "strokes": "9:23 33 43 53 / 26 36 46 56 / 47 56 65 74",
+  "inscription": "cofire:hold_post",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 11
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 140,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:huashen",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.hold_post",
+  "pigment": "cinnabar",
+  "binder": "cofire:rift_foil"
+}

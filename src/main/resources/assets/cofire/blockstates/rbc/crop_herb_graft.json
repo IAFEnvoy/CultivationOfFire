@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "cofire:block/rbc/plants/herb_graft_0"
+    },
+    "age=1": {
+      "model": "cofire:block/rbc/plants/herb_graft_1"
+    },
+    "age=2": {
+      "model": "cofire:block/rbc/plants/herb_graft_2"
+    },
+    "age=3": {
+      "model": "cofire:block/rbc/plants/herb_graft_3"
+    }
+  }
+}

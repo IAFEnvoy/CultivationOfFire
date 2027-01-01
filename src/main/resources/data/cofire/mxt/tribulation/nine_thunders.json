@@ -1,0 +1,196 @@
+{
+  "success_action": {
+    "type": "cofire:nine_complete"
+  },
+  "windup": 100,
+  "darken_sky": true,
+  "storm_cloud": {
+    "cloud_color": "#FF28233E",
+    "lightning_color": "#FFDCF5FF",
+    "thickness": 10.0,
+    "radius": 72.0,
+    "y": 180
+  },
+  "timeline": [
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "mxt:spawn_lightning",
+        "visual_only": true,
+        "thickness": 1.0
+      }
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "saturn:damage",
+        "damage_type": "minecraft:lightning_bolt",
+        "amount": 2
+      }
+    },
+    {
+      "type": "saturn:idle",
+      "duration": 45
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "mxt:spawn_lightning",
+        "visual_only": true,
+        "thickness": 1.0
+      }
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "saturn:damage",
+        "damage_type": "minecraft:lightning_bolt",
+        "amount": 2
+      }
+    },
+    {
+      "type": "saturn:idle",
+      "duration": 45
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "mxt:spawn_lightning",
+        "visual_only": true,
+        "thickness": 1.0
+      }
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "saturn:damage",
+        "damage_type": "minecraft:lightning_bolt",
+        "amount": 2
+      }
+    },
+    {
+      "type": "saturn:idle",
+      "duration": 101
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "mxt:spawn_lightning",
+        "visual_only": true,
+        "thickness": 1.5
+      }
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "saturn:damage",
+        "damage_type": "minecraft:lightning_bolt",
+        "amount": 3
+      }
+    },
+    {
+      "type": "saturn:idle",
+      "duration": 35
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "mxt:spawn_lightning",
+        "visual_only": true,
+        "thickness": 1.5
+      }
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "saturn:damage",
+        "damage_type": "minecraft:lightning_bolt",
+        "amount": 3
+      }
+    },
+    {
+      "type": "saturn:idle",
+      "duration": 35
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "mxt:spawn_lightning",
+        "visual_only": true,
+        "thickness": 1.5
+      }
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "saturn:damage",
+        "damage_type": "minecraft:lightning_bolt",
+        "amount": 3
+      }
+    },
+    {
+      "type": "saturn:idle",
+      "duration": 101
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "mxt:spawn_lightning",
+        "visual_only": true,
+        "thickness": 2.0
+      }
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "saturn:damage",
+        "damage_type": "minecraft:lightning_bolt",
+        "amount": 4
+      }
+    },
+    {
+      "type": "saturn:idle",
+      "duration": 25
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "mxt:spawn_lightning",
+        "visual_only": true,
+        "thickness": 2.0
+      }
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "saturn:damage",
+        "damage_type": "minecraft:lightning_bolt",
+        "amount": 4
+      }
+    },
+    {
+      "type": "saturn:idle",
+      "duration": 25
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "mxt:spawn_lightning",
+        "visual_only": true,
+        "thickness": 2.0
+      }
+    },
+    {
+      "type": "saturn:action",
+      "action": {
+        "type": "saturn:damage",
+        "damage_type": "minecraft:lightning_bolt",
+        "amount": 4
+      }
+    },
+    {
+      "type": "saturn:idle",
+      "duration": 25
+    }
+  ]
+}

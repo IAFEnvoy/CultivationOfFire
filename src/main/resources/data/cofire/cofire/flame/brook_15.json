@@ -1,0 +1,37 @@
+{
+  "name": "檐铃微火",
+  "foundation": "minecraft:calcite",
+  "neighbor": "minecraft:hay_block",
+  "moisture": false,
+  "vents": "WWE",
+  "temperature": 715,
+  "rate": 6,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 1780162,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 3
+    }
+  ],
+  "gift": {
+    "tier": 1,
+    "required": 0,
+    "offering": "minecraft:charcoal",
+    "powers": [
+      {
+        "kind": "shelter",
+        "strength": 4
+      }
+    ],
+    "study": {
+      "realm": "cofire:lianqi",
+      "affinity": "cofire:sight",
+      "craft": "INSCRIPTION",
+      "practice": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "primary_color": "#56AA91",
+  "secondary_color": "#EFE3C2",
+  "learn_time": 40,
+  "granted_abilities": [
+    "cofire:sight"
+  ],
+  "exclusive_tags": [
+    "cofire:first_art"
+  ],
+  "cultivation_modifier": 1.05
+}

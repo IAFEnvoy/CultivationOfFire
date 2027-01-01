@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:alloy",
+    "cofire:ringing_iron",
+    "cofire:timber"
+  ],
+  "result": {
+    "id": "cofire:hammer_blank"
+  }
+}

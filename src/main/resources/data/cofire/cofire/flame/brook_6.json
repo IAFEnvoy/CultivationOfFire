@@ -1,0 +1,37 @@
+{
+  "name": "芦雪微火",
+  "foundation": "minecraft:bricks",
+  "neighbor": "minecraft:torch",
+  "moisture": false,
+  "vents": "WEW",
+  "temperature": 535,
+  "rate": 2,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 12752741,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 3
+    }
+  ],
+  "gift": {
+    "tier": 1,
+    "required": 0,
+    "offering": "minecraft:charcoal",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 3
+      }
+    ],
+    "study": {
+      "realm": "cofire:lianqi",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 0
+    }
+  }
+}

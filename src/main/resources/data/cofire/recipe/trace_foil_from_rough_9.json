@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:paper",
+    "cofire:rough_9"
+  ],
+  "result": {
+    "id": "cofire:trace_foil",
+    "count": 1
+  }
+}

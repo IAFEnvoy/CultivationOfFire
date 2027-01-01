@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:cord",
+    "cofire:cord",
+    "cofire:peg"
+  ],
+  "result": {
+    "id": "cofire:pole_blank",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:glass_pane",
+    "cofire:ringing_iron",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "cofire:optic_blank",
+    "components": {
+      "cofire:plan": "cofire:sonar",
+      "minecraft:item_name": {
+        "text": "听空珠坯"
+      }
+    }
+  }
+}

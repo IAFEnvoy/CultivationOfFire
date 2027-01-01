@@ -1,0 +1,8 @@
+{
+  "animal": "minecraft:mooshroom",
+  "tool": "cofire:poultice_0",
+  "result": "cofire:beast_deer_b",
+  "group": "cofire:deer",
+  "site": "forest",
+  "heal": 4
+}

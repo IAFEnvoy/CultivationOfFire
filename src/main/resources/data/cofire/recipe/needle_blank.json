@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:ringing_iron",
+    "cofire:ringing_iron",
+    "#cofire:charcoal",
+    "#cofire:charcoal",
+    "cofire:cord"
+  ],
+  "result": {
+    "id": "cofire:needle_blank"
+  }
+}

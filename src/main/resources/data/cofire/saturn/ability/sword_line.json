@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:diamond_sword"
+  },
+  "cooldown": 240,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 22
+    }
+  ],
+  "condition": {
+    "type": "cofire:workshop_ready",
+    "move": 11
+  },
+  "entity_action": {
+    "type": "cofire:workshop_art",
+    "move": 11
+  }
+}

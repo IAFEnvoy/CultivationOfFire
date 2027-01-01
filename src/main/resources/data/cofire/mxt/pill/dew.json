@@ -1,0 +1,8 @@
+{
+  "color":"#69BBA7",
+  "on_consume":{"type":"saturn:apply_effect","effect":"minecraft:regeneration","duration_ticks":160},
+  "toxicity_gain":3,
+  "toxicity_threshold":12,
+  "toxicity_after_overdose":8,
+  "on_overdose":{"type":"saturn:apply_effect","effect":"minecraft:nausea","duration_ticks":200}
+}

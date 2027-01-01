@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:moon_silk",
+    "cofire:rough_10",
+    "cofire:rough_11"
+  ],
+  "result": {
+    "id": "cofire:cape_blank"
+  }
+}

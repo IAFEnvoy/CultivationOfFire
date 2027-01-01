@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:timber",
+    "cofire:rough_10",
+    "cofire:rough_12"
+  ],
+  "result": {
+    "id": "cofire:scrollcase_blank"
+  }
+}

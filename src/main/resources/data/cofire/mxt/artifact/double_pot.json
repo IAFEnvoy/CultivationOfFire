@@ -1,0 +1,12 @@
+{
+  "items": "cofire:double_pot",
+  "spirit_capacity": {
+    "cofire:hearth": 36
+  },
+  "abilities": [
+    "cofire:wick"
+  ],
+  "hold_ticks": 30,
+  "require_owner": false,
+  "element": "cofire:fire"
+}

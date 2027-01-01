@@ -1,0 +1,41 @@
+{
+  "name": "桃溪星焰",
+  "foundation": "minecraft:obsidian",
+  "neighbor": "minecraft:shroomlight",
+  "moisture": true,
+  "vents": "EEE",
+  "temperature": 650,
+  "rate": 9,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 2072798,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "gift": {
+    "tier": 4,
+    "required": 24,
+    "offering": "minecraft:echo_shard",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 20
+      },
+      {
+        "kind": "temper",
+        "strength": 21
+      }
+    ],
+    "study": {
+      "realm": "cofire:yuanying",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 8
+    }
+  }
+}

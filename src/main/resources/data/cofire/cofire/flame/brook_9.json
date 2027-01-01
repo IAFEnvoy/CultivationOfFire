@@ -1,0 +1,37 @@
+{
+  "name": "杏花微火",
+  "foundation": "minecraft:bricks",
+  "neighbor": "minecraft:water",
+  "moisture": false,
+  "vents": "EEE",
+  "temperature": 595,
+  "rate": 5,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 12725855,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 3
+    }
+  ],
+  "gift": {
+    "tier": 1,
+    "required": 0,
+    "offering": "minecraft:charcoal",
+    "powers": [
+      {
+        "kind": "simmer",
+        "strength": 3
+      }
+    ],
+    "study": {
+      "realm": "cofire:lianqi",
+      "affinity": "cofire:sight",
+      "craft": "ALCHEMY",
+      "practice": 0
+    }
+  }
+}

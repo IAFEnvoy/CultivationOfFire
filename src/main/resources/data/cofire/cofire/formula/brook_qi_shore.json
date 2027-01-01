@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:dried_kelp",
+  "auxiliary": "cofire:echo_reed",
+  "catalyst": "cofire:clear_dew",
+  "nature": "cofire:restore",
+  "result": "cofire:brook_qi",
+  "hint": "干海带 → 回声芦 → 澄露 · 开炉12灵",
+  "min_heat": 360,
+  "max_heat": 450,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 80,
+      "high": 145
+    },
+    "auxiliary": {
+      "low": 160,
+      "high": 245
+    },
+    "catalyst": {
+      "low": 270,
+      "high": 345
+    }
+  }
+}

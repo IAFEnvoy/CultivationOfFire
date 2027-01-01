@@ -1,0 +1,26 @@
+{
+  "strokes": "1254785",
+  "inscription": "cofire:lamp",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 88,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:lianqi",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.lamp"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:feather"
+  },
+  "cooldown": 100,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 3
+    }
+  ],
+  "condition": {
+    "type": "cofire:workshop_ready",
+    "move": 6
+  },
+  "entity_action": {
+    "type": "cofire:workshop_art",
+    "move": 6
+  }
+}

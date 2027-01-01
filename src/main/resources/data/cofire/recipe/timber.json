@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:oak_log",
+    "cofire:resin"
+  ],
+  "result": {
+    "id": "cofire:timber",
+    "count": 1
+  }
+}

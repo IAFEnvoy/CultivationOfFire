@@ -1,0 +1,17 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cofire:rbc/plant_cave",
+  "features": [
+    "cofire:rbc/plants/ginger",
+    "cofire:rbc/plants/herb_seam",
+    "cofire:rbc/plants/herb_crater",
+    "cofire:rbc/plants/herb_shade",
+    "cofire:rbc/plants/herb_scale",
+    "cofire:rbc/plants/herb_coal",
+    "cofire:rbc/plants/herb_kiln",
+    "cofire:rbc/plants/herb_dream",
+    "cofire:rbc/plants/herb_glow",
+    "cofire:rbc/plants/herb_mica"
+  ],
+  "step": "vegetal_decoration"
+}

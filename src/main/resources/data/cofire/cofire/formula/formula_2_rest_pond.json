@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:lily_pad",
+  "auxiliary": "cofire:tidal_sprout",
+  "catalyst": "cofire:binding_gum",
+  "nature": "cofire:purge",
+  "result": "cofire:formula_2_rest",
+  "hint": "睡莲 → 潮芽 → 合丸胶 · 开炉14灵",
+  "min_heat": 380,
+  "max_heat": 430,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 14
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 90,
+      "high": 155
+    },
+    "auxiliary": {
+      "low": 180,
+      "high": 260
+    },
+    "catalyst": {
+      "low": 280,
+      "high": 355
+    }
+  }
+}

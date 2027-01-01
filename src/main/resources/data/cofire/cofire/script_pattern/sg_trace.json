@@ -1,0 +1,27 @@
+{
+  "strokes": "741596",
+  "inscription": "cofire:sg_trace",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 8
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 500,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:zhuji",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.sg_trace",
+  "pigment": "sig_ink"
+}

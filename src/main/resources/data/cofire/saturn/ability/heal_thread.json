@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:string"
+  },
+  "cooldown": 180,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 10
+    }
+  ],
+  "condition": {
+    "type": "cofire:workshop_ready",
+    "move": 16
+  },
+  "entity_action": {
+    "type": "cofire:workshop_art",
+    "move": 16
+  }
+}

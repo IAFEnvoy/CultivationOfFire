@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": "cofire:cinnabar_ore",
+  "result": {"id": "cofire:cinnabar"},
+  "experience": 0.7,
+  "cookingtime": 100
+}

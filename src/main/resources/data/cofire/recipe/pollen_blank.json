@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:timber",
+    "cofire:rough_12",
+    "cofire:rough_11"
+  ],
+  "result": {
+    "id": "cofire:pollen_blank"
+  }
+}

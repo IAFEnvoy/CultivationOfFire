@@ -1,0 +1,17 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "cofire:item/flame_egg",
+    "tints": [
+      {
+        "type": "minecraft:custom_model_data",
+        "default": 16742185,
+        "index": 0
+      },
+      {
+        "type": "minecraft:constant",
+        "value": 16776144
+      }
+    ]
+  }
+}

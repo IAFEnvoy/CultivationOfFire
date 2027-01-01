@@ -1,0 +1,41 @@
+{
+  "name": "杏花星焰",
+  "foundation": "minecraft:gold_block",
+  "neighbor": "minecraft:lodestone",
+  "moisture": true,
+  "vents": "WEE",
+  "temperature": 730,
+  "rate": 8,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 12731694,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "gift": {
+    "tier": 4,
+    "required": 24,
+    "offering": "minecraft:echo_shard",
+    "powers": [
+      {
+        "kind": "temper",
+        "strength": 20
+      },
+      {
+        "kind": "shelter",
+        "strength": 21
+      }
+    ],
+    "study": {
+      "realm": "cofire:yuanying",
+      "affinity": "cofire:mud",
+      "craft": "FORGING",
+      "practice": 8
+    }
+  }
+}

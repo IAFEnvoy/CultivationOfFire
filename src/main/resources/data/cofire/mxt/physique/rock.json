@@ -1,0 +1,13 @@
+{
+  "exclusive_tags": [
+    "cofire:bone"
+  ],
+  "attribute_modifiers": [
+    {
+      "attribute": "minecraft:knockback_resistance",
+      "operation": "add_value",
+      "amount": 0.3,
+      "id": "cofire:body/rock"
+    }
+  ]
+}

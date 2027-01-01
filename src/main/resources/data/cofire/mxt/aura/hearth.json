@@ -1,0 +1,741 @@
+{
+  "resource": "cofire:hearth",
+  "first_realm": "cofire:lianqi",
+  "regen": {
+    "type": "saturn:sum",
+    "summands": [
+      {
+        "type": "saturn:conditional",
+        "branches": [
+          {
+            "condition": {
+              "type": "cofire:using_free_flight"
+            },
+            "value": 0
+          },
+          {
+            "condition": {
+              "type": "saturn:and",
+              "conditions": [
+                {
+                  "type": "mxt:has_realm",
+                  "aura": "cofire:hearth"
+                },
+                {
+                  "type": "mxt:realm",
+                  "realm": "cofire:lianqi"
+                }
+              ]
+            },
+            "value": {
+              "type": "saturn:conditional",
+              "branches": [
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:lianqi",
+                    "min_minor_stage": 8
+                  },
+                  "value": 0.2
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:lianqi",
+                    "min_minor_stage": 7
+                  },
+                  "value": 0.1875
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:lianqi",
+                    "min_minor_stage": 6
+                  },
+                  "value": 0.175
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:lianqi",
+                    "min_minor_stage": 5
+                  },
+                  "value": 0.1625
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:lianqi",
+                    "min_minor_stage": 4
+                  },
+                  "value": 0.15
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:lianqi",
+                    "min_minor_stage": 3
+                  },
+                  "value": 0.1375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:lianqi",
+                    "min_minor_stage": 2
+                  },
+                  "value": 0.125
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:lianqi",
+                    "min_minor_stage": 1
+                  },
+                  "value": 0.1125
+                }
+              ],
+              "fallback": 0.1
+            }
+          },
+          {
+            "condition": {
+              "type": "mxt:realm",
+              "realm": "cofire:zhuji"
+            },
+            "value": {
+              "type": "saturn:conditional",
+              "branches": [
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:zhuji",
+                    "min_minor_stage": 8
+                  },
+                  "value": 0.2625
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:zhuji",
+                    "min_minor_stage": 7
+                  },
+                  "value": 0.25625
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:zhuji",
+                    "min_minor_stage": 6
+                  },
+                  "value": 0.25
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:zhuji",
+                    "min_minor_stage": 5
+                  },
+                  "value": 0.24375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:zhuji",
+                    "min_minor_stage": 4
+                  },
+                  "value": 0.2375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:zhuji",
+                    "min_minor_stage": 3
+                  },
+                  "value": 0.23125
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:zhuji",
+                    "min_minor_stage": 2
+                  },
+                  "value": 0.225
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:zhuji",
+                    "min_minor_stage": 1
+                  },
+                  "value": 0.21875
+                }
+              ],
+              "fallback": 0.2125
+            }
+          },
+          {
+            "condition": {
+              "type": "mxt:realm",
+              "realm": "cofire:jindan"
+            },
+            "value": {
+              "type": "saturn:conditional",
+              "branches": [
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:jindan",
+                    "min_minor_stage": 8
+                  },
+                  "value": 0.325
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:jindan",
+                    "min_minor_stage": 7
+                  },
+                  "value": 0.31875
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:jindan",
+                    "min_minor_stage": 6
+                  },
+                  "value": 0.3125
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:jindan",
+                    "min_minor_stage": 5
+                  },
+                  "value": 0.30625
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:jindan",
+                    "min_minor_stage": 4
+                  },
+                  "value": 0.3
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:jindan",
+                    "min_minor_stage": 3
+                  },
+                  "value": 0.29375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:jindan",
+                    "min_minor_stage": 2
+                  },
+                  "value": 0.2875
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:jindan",
+                    "min_minor_stage": 1
+                  },
+                  "value": 0.28125
+                }
+              ],
+              "fallback": 0.275
+            }
+          },
+          {
+            "condition": {
+              "type": "mxt:realm",
+              "realm": "cofire:yuanying"
+            },
+            "value": {
+              "type": "saturn:conditional",
+              "branches": [
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:yuanying",
+                    "min_minor_stage": 8
+                  },
+                  "value": 0.3875
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:yuanying",
+                    "min_minor_stage": 7
+                  },
+                  "value": 0.38125
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:yuanying",
+                    "min_minor_stage": 6
+                  },
+                  "value": 0.375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:yuanying",
+                    "min_minor_stage": 5
+                  },
+                  "value": 0.36875
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:yuanying",
+                    "min_minor_stage": 4
+                  },
+                  "value": 0.3625
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:yuanying",
+                    "min_minor_stage": 3
+                  },
+                  "value": 0.35625
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:yuanying",
+                    "min_minor_stage": 2
+                  },
+                  "value": 0.35
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:yuanying",
+                    "min_minor_stage": 1
+                  },
+                  "value": 0.34375
+                }
+              ],
+              "fallback": 0.3375
+            }
+          },
+          {
+            "condition": {
+              "type": "mxt:realm",
+              "realm": "cofire:huashen"
+            },
+            "value": {
+              "type": "saturn:conditional",
+              "branches": [
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:huashen",
+                    "min_minor_stage": 8
+                  },
+                  "value": 0.45
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:huashen",
+                    "min_minor_stage": 7
+                  },
+                  "value": 0.44375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:huashen",
+                    "min_minor_stage": 6
+                  },
+                  "value": 0.4375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:huashen",
+                    "min_minor_stage": 5
+                  },
+                  "value": 0.43125
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:huashen",
+                    "min_minor_stage": 4
+                  },
+                  "value": 0.425
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:huashen",
+                    "min_minor_stage": 3
+                  },
+                  "value": 0.41875
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:huashen",
+                    "min_minor_stage": 2
+                  },
+                  "value": 0.4125
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:huashen",
+                    "min_minor_stage": 1
+                  },
+                  "value": 0.40625
+                }
+              ],
+              "fallback": 0.4
+            }
+          },
+          {
+            "condition": {
+              "type": "mxt:realm",
+              "realm": "cofire:heti"
+            },
+            "value": {
+              "type": "saturn:conditional",
+              "branches": [
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:heti",
+                    "min_minor_stage": 8
+                  },
+                  "value": 0.5125
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:heti",
+                    "min_minor_stage": 7
+                  },
+                  "value": 0.50625
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:heti",
+                    "min_minor_stage": 6
+                  },
+                  "value": 0.5
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:heti",
+                    "min_minor_stage": 5
+                  },
+                  "value": 0.49375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:heti",
+                    "min_minor_stage": 4
+                  },
+                  "value": 0.4875
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:heti",
+                    "min_minor_stage": 3
+                  },
+                  "value": 0.48125
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:heti",
+                    "min_minor_stage": 2
+                  },
+                  "value": 0.475
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:heti",
+                    "min_minor_stage": 1
+                  },
+                  "value": 0.46875
+                }
+              ],
+              "fallback": 0.4625
+            }
+          },
+          {
+            "condition": {
+              "type": "mxt:realm",
+              "realm": "cofire:dongxu"
+            },
+            "value": {
+              "type": "saturn:conditional",
+              "branches": [
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dongxu",
+                    "min_minor_stage": 8
+                  },
+                  "value": 0.575
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dongxu",
+                    "min_minor_stage": 7
+                  },
+                  "value": 0.56875
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dongxu",
+                    "min_minor_stage": 6
+                  },
+                  "value": 0.5625
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dongxu",
+                    "min_minor_stage": 5
+                  },
+                  "value": 0.55625
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dongxu",
+                    "min_minor_stage": 4
+                  },
+                  "value": 0.55
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dongxu",
+                    "min_minor_stage": 3
+                  },
+                  "value": 0.54375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dongxu",
+                    "min_minor_stage": 2
+                  },
+                  "value": 0.5375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dongxu",
+                    "min_minor_stage": 1
+                  },
+                  "value": 0.53125
+                }
+              ],
+              "fallback": 0.525
+            }
+          },
+          {
+            "condition": {
+              "type": "mxt:realm",
+              "realm": "cofire:hedao"
+            },
+            "value": {
+              "type": "saturn:conditional",
+              "branches": [
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:hedao",
+                    "min_minor_stage": 8
+                  },
+                  "value": 0.6375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:hedao",
+                    "min_minor_stage": 7
+                  },
+                  "value": 0.63125
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:hedao",
+                    "min_minor_stage": 6
+                  },
+                  "value": 0.625
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:hedao",
+                    "min_minor_stage": 5
+                  },
+                  "value": 0.61875
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:hedao",
+                    "min_minor_stage": 4
+                  },
+                  "value": 0.6125
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:hedao",
+                    "min_minor_stage": 3
+                  },
+                  "value": 0.60625
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:hedao",
+                    "min_minor_stage": 2
+                  },
+                  "value": 0.6
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:hedao",
+                    "min_minor_stage": 1
+                  },
+                  "value": 0.59375
+                }
+              ],
+              "fallback": 0.5875
+            }
+          },
+          {
+            "condition": {
+              "type": "mxt:realm",
+              "realm": "cofire:dujie"
+            },
+            "value": {
+              "type": "saturn:conditional",
+              "branches": [
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dujie",
+                    "min_minor_stage": 8
+                  },
+                  "value": 0.75
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dujie",
+                    "min_minor_stage": 7
+                  },
+                  "value": 0.7375
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dujie",
+                    "min_minor_stage": 6
+                  },
+                  "value": 0.725
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dujie",
+                    "min_minor_stage": 5
+                  },
+                  "value": 0.7125
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dujie",
+                    "min_minor_stage": 4
+                  },
+                  "value": 0.7
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dujie",
+                    "min_minor_stage": 3
+                  },
+                  "value": 0.6875
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dujie",
+                    "min_minor_stage": 2
+                  },
+                  "value": 0.675
+                },
+                {
+                  "condition": {
+                    "type": "mxt:realm",
+                    "realm": "cofire:dujie",
+                    "min_minor_stage": 1
+                  },
+                  "value": 0.6625
+                }
+              ],
+              "fallback": 0.65
+            }
+          }
+        ],
+        "fallback": 0.1
+      },
+      {
+        "type": "saturn:conditional",
+        "branches": [
+          {
+            "condition": {
+              "type": "cofire:using_free_flight"
+            },
+            "value": 0
+          },
+          {
+            "condition": {
+              "type": "mxt:has_physique",
+              "physique": "cofire:pulse"
+            },
+            "value": 0.05
+          }
+        ],
+        "fallback": 0
+      }
+    ]
+  },
+  "resource_to_cultivation": {
+    "multiplier": 1,
+    "max_per_tick": 0.05
+  },
+  "cultivation_to_resource": {
+    "multiplier": 0,
+    "max_per_tick": 0
+  }
+}

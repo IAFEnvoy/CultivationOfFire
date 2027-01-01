@@ -1,0 +1,41 @@
+{
+  "name": "稻香星焰",
+  "foundation": "minecraft:crying_obsidian",
+  "neighbor": "minecraft:sea_lantern",
+  "moisture": false,
+  "vents": "EWW",
+  "temperature": 870,
+  "rate": 5,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 8583824,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "gift": {
+    "tier": 4,
+    "required": 24,
+    "offering": "minecraft:echo_shard",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 21
+      },
+      {
+        "kind": "simmer",
+        "strength": 22
+      }
+    ],
+    "study": {
+      "realm": "cofire:yuanying",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 8
+    }
+  }
+}

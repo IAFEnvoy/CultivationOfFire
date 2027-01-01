@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:echo_reed",
+    "cofire:coil",
+    "cofire:rough_12"
+  ],
+  "result": {
+    "id": "cofire:reed_probe_blank"
+  }
+}

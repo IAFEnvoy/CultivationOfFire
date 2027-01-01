@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:lining_hide",
+    "cofire:char",
+    "cofire:salt"
+  ],
+  "result": {
+    "id": "cofire:mask_blank"
+  }
+}

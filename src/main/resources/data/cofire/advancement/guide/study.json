@@ -1,0 +1,27 @@
+{
+  "parent": "cofire:guide/realm_lianqi",
+  "criteria": {
+    "carpet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:wool_carpets"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:white_carpet"
+    },
+    "title": {
+      "translate": "cofire.study.title"
+    },
+    "description": {
+      "translate": "cofire.study.guide"
+    },
+    "announce_to_chat": false
+  }
+}

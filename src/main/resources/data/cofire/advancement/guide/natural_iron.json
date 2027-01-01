@@ -1,0 +1,33 @@
+{
+  "parent": "cofire:guide/natural_furnace",
+  "criteria": {
+    "iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:iron_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_ingot"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.natural_iron.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.natural_iron.description"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "rewards": {
+    "recipes": [
+      "cofire:ringing_iron"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "cooldown": 320,
+  "lifetime": 120,
+  "radius": 5,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 8
+    }
+  ]
+}

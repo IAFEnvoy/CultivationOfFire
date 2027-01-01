@@ -1,0 +1,37 @@
+{
+  "parent": "cofire:guide/natural_iron",
+  "criteria": {
+    "iron_pickaxe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:iron_pickaxe"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_pickaxe"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.natural_iron_pickaxe.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.natural_iron_pickaxe.description"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "rewards": {
+    "recipes": [
+      "cofire:forge_bench",
+      "cofire:plate_firewatch",
+      "cofire:plate_garden",
+      "cofire:plate_ward",
+      "cofire:proof_stand"
+    ]
+  }
+}

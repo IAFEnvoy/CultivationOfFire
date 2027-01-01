@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:scale_frame",
+    "cofire:cord",
+    "cofire:reed_paper"
+  ],
+  "result": {
+    "id": "cofire:scale_blank"
+  }
+}

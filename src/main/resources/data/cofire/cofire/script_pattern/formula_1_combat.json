@@ -1,0 +1,27 @@
+{
+  "strokes": "1478541258",
+  "inscription": "cofire:formula_1_combat",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 5
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 600,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:lianqi",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.formula_1_combat",
+  "binder": "cofire:rough_0"
+}

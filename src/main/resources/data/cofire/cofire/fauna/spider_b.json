@@ -1,0 +1,7 @@
+{
+  "animal": "minecraft:spider",
+  "tool": "minecraft:shears",
+  "result": "cofire:beast_spider_b",
+  "group": "cofire:spider",
+  "site": "deep"
+}

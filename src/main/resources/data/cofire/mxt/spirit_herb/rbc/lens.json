@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "cofire:rbc/crop_lens"
+  ],
+  "growth": {
+    "mature_age": 1,
+    "max_age": 3,
+    "growth_rate": 0.0002777777777777778,
+    "condition": {
+      "type": "cofire:plant_site",
+      "region": "salt",
+      "soil": "shore",
+      "substrate": [
+        "minecraft:sand",
+        "minecraft:red_sand",
+        "minecraft:gravel",
+        "minecraft:sandstone",
+        "minecraft:stone"
+      ],
+      "water": -1
+    },
+    "wild_age": 1,
+    "drops": [
+      "cofire:lens"
+    ]
+  },
+  "thermal_bias": 0,
+  "auxiliary_effects": {
+    "cofire:rbc/essence/lens": 1
+  },
+  "main_effects": {
+    "cofire:rbc/essence/lens": 1
+  }
+}

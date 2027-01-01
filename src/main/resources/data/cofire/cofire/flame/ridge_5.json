@@ -1,0 +1,37 @@
+{
+  "name": "桃溪山焰",
+  "foundation": "minecraft:copper_block",
+  "neighbor": "minecraft:emerald_block",
+  "moisture": false,
+  "vents": "EEE",
+  "temperature": 560,
+  "rate": 7,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 16327674,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "gift": {
+    "tier": 2,
+    "required": 3,
+    "offering": "minecraft:gold_ingot",
+    "powers": [
+      {
+        "kind": "shelter",
+        "strength": 8
+      }
+    ],
+    "study": {
+      "realm": "cofire:zhuji",
+      "affinity": "cofire:sight",
+      "craft": "INSCRIPTION",
+      "practice": 2
+    }
+  }
+}

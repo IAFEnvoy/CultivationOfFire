@@ -1,0 +1,37 @@
+{
+  "name": "竹露微火",
+  "foundation": "minecraft:stone",
+  "neighbor": "minecraft:glass",
+  "moisture": false,
+  "vents": "EWE",
+  "temperature": 475,
+  "rate": 4,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 9224768,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 3
+    }
+  ],
+  "gift": {
+    "tier": 1,
+    "required": 0,
+    "offering": "minecraft:charcoal",
+    "powers": [
+      {
+        "kind": "temper",
+        "strength": 2
+      }
+    ],
+    "study": {
+      "realm": "cofire:lianqi",
+      "affinity": "cofire:mud",
+      "craft": "FORGING",
+      "practice": 0
+    }
+  }
+}

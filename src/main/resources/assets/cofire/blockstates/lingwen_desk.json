@@ -1,0 +1,25 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "cofire:block/lingwen_desk"
+      }
+    },
+    {
+      "when": {
+        "paper": "true"
+      },
+      "apply": {
+        "model": "cofire:block/desk_roll"
+      }
+    },
+    {
+      "when": {
+        "pen": "true"
+      },
+      "apply": {
+        "model": "cofire:block/desk_stylus"
+      }
+    }
+  ]
+}

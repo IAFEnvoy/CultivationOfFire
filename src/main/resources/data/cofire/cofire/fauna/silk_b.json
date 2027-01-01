@@ -1,0 +1,7 @@
+{
+  "animal": "minecraft:silverfish",
+  "tool": "minecraft:brush",
+  "result": "cofire:beast_silk_b",
+  "group": "cofire:silk",
+  "site": "snow"
+}

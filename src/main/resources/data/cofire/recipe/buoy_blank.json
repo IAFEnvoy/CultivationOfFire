@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:reed_paper",
+    "cofire:cinnabar",
+    "cofire:cord"
+  ],
+  "result": {
+    "id": "cofire:buoy_blank",
+    "count": 1
+  }
+}

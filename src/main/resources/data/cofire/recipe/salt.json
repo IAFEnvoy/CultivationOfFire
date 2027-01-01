@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "cofire:nature_brine",
+  "result": {
+    "id": "cofire:salt",
+    "count": 1
+  },
+  "experience": 0,
+  "cookingtime": 200
+}

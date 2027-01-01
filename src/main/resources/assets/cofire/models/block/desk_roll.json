@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "cofire:block/desk_wood",
+    "paper": "cofire:block/desk_paper",
+    "tie": "cofire:block/desk_brush"
+  },
+  "elements": [
+    {"from":[4,9.5,1],"to":[7,11,2.5],"faces":{"north":{"texture":"#paper"},"south":{"texture":"#paper"},"west":{"texture":"#paper"},"east":{"texture":"#paper"},"up":{"texture":"#paper"},"down":{"texture":"#paper"}}},
+    {"from":[8,9.5,1],"to":[12,11,2.5],"faces":{"north":{"texture":"#paper"},"south":{"texture":"#paper"},"west":{"texture":"#paper"},"east":{"texture":"#paper"},"up":{"texture":"#paper"},"down":{"texture":"#paper"}}},
+    {"from":[7,9.5,1],"to":[8,11,2.5],"faces":{"north":{"texture":"#tie"},"south":{"texture":"#tie"},"west":{"texture":"#tie"},"east":{"texture":"#tie"},"up":{"texture":"#tie"},"down":{"texture":"#tie"}}}
+  ]
+}

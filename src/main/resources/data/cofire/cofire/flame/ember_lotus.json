@@ -1,0 +1,42 @@
+{
+  "name": "烬莲心火",
+  "foundation": "minecraft:soul_soil",
+  "neighbor": "minecraft:soul_lantern",
+  "moisture": false,
+  "vents": "EWW",
+  "temperature": 920,
+  "rate": 8,
+  "boost": 30,
+  "steady": false,
+  "rescue": false,
+  "reveal": true,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 8
+    }
+  ],
+  "color": 16733334,
+  "gift": {
+    "tier": 4,
+    "required": 24,
+    "offering": "minecraft:echo_shard",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 20
+      },
+      {
+        "kind": "strike",
+        "strength": 21
+      }
+    ],
+    "study": {
+      "realm": "cofire:yuanying",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 8
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "cofire:block/inkstone_empty",
+    "side": "cofire:block/inkstone_side",
+    "bottom": "cofire:block/bench_bottom"
+  }
+}

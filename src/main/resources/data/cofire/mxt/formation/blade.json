@@ -1,0 +1,47 @@
+{
+  "radius": 4,
+  "structure": [
+    {
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "state": "minecraft:chiseled_stone_bricks"
+    },
+    {
+      "offset": [
+        -2,
+        1,
+        0
+      ],
+      "state": "minecraft:white_banner"
+    },
+    {
+      "offset": [
+        2,
+        1,
+        0
+      ],
+      "state": "minecraft:white_banner"
+    },
+    {
+      "offset": [
+        0,
+        1,
+        2
+      ],
+      "state": "minecraft:white_banner"
+    },
+    {
+      "offset": [
+        0,
+        1,
+        -2
+      ],
+      "state": "minecraft:white_banner"
+    }
+  ],
+  "spare_friends": true,
+  "lifetime_ticks": 121
+}

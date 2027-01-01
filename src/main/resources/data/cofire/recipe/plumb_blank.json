@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:cord",
+    "cofire:peg"
+  ],
+  "result": {
+    "id": "cofire:plumb_blank",
+    "count": 1
+  }
+}

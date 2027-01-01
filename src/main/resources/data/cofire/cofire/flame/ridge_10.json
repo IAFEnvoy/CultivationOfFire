@@ -1,0 +1,37 @@
+{
+  "name": "渔灯山焰",
+  "foundation": "minecraft:tuff",
+  "neighbor": "minecraft:emerald_block",
+  "moisture": false,
+  "vents": "WEW",
+  "temperature": 660,
+  "rate": 7,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 12721000,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "gift": {
+    "tier": 2,
+    "required": 3,
+    "offering": "minecraft:gold_ingot",
+    "powers": [
+      {
+        "kind": "shelter",
+        "strength": 9
+      }
+    ],
+    "study": {
+      "realm": "cofire:zhuji",
+      "affinity": "cofire:sight",
+      "craft": "INSCRIPTION",
+      "practice": 2
+    }
+  }
+}

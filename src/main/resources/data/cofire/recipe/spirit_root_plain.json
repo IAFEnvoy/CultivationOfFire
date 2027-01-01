@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:amethyst_shard",
+    "minecraft:emerald",
+    "minecraft:clay_ball",
+    "minecraft:kelp",
+    "minecraft:oak_sapling"
+  ],
+  "result": {
+    "id": "mxt:spirit_root",
+    "components": {
+      "mxt:spirit_root": "cofire:plain"
+    }
+  }
+}

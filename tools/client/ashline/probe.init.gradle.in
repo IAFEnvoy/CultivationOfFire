@@ -1,0 +1,16 @@
+allprojects {
+    afterEvaluate {
+        if (project == rootProject) {
+            layout.buildDirectory = file('@WORK@/gradle-build')
+            sourceSets.testMod.compileClasspath += fileTree("libs") { include "ApricityUI*.jar" }
+            sourceSets.testMod.java.srcDir(file('@WORK@/src'))
+            neoForge.runs.client {
+                gameDirectory = file('@WORK@/run')
+                systemProperty 'codex.clientSmoke', 'true'
+                systemProperty 'codex.scenario', '@SCENARIO@'
+                programArguments.addAll '--width', '1280', '--height', '800'
+                programArguments.addAll '--quickPlaySingleplayer', 'AshLine'
+            }
+        }
+    }
+}

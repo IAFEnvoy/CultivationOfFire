@@ -1,0 +1,33 @@
+{
+  "parent": "cofire:cinnabar",
+  "criteria": {
+    "held": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:ink_paper"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:ink_paper"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.survey.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.survey.description"
+    },
+    "announce_to_chat": false
+  },
+  "rewards": {
+    "recipes": [
+      "cofire:brush",
+      "cofire:glass_sedge"
+    ]
+  }
+}

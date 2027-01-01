@@ -1,0 +1,21 @@
+{
+  "family": "hinge",
+  "seconds": 130,
+  "left": 3,
+  "right": 2,
+  "product": "cofire:needle",
+  "scrap": "cofire:needle_frame",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 18
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ]
+}

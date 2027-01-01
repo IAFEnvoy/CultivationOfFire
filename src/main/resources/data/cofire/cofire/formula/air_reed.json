@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:sugar_cane",
+  "auxiliary": "minecraft:dried_kelp",
+  "catalyst": "minecraft:slime_ball",
+  "nature": "cofire:purge",
+  "result": "cofire:air_reed",
+  "hint": "含芦丸 · 甘蔗 → 干海带 → 黏液球 → 380–460 凝丹，开炉六灵",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "min_heat": 380,
+  "max_heat": 460,
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 60,
+      "high": 160
+    },
+    "auxiliary": {
+      "low": 140,
+      "high": 280
+    },
+    "catalyst": {
+      "low": 250,
+      "high": 400
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "渔灯星焰",
+  "foundation": "minecraft:gold_block",
+  "neighbor": "minecraft:shroomlight",
+  "moisture": false,
+  "vents": "WEW",
+  "temperature": 750,
+  "rate": 9,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 2310394,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "gift": {
+    "tier": 4,
+    "required": 24,
+    "offering": "minecraft:echo_shard",
+    "powers": [
+      {
+        "kind": "simmer",
+        "strength": 20
+      },
+      {
+        "kind": "shelter",
+        "strength": 21
+      }
+    ],
+    "study": {
+      "realm": "cofire:yuanying",
+      "affinity": "cofire:sight",
+      "craft": "ALCHEMY",
+      "practice": 8
+    }
+  }
+}

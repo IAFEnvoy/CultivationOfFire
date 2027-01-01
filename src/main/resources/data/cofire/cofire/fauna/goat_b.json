@@ -1,0 +1,9 @@
+{
+  "animal": "minecraft:goat",
+  "tool": "minecraft:shears",
+  "result": "cofire:beast_goat_b",
+  "group": "cofire:goat",
+  "site": "ridge",
+  "named": true,
+  "adult": true
+}

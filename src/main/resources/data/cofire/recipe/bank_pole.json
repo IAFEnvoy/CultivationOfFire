@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:peg",
+    "cofire:cord",
+    "cofire:herb_bank"
+  ],
+  "result": {
+    "id": "cofire:pole_blank",
+    "components": {
+      "cofire:balance_plan": "cofire:bank_pole",
+      "minecraft:item_name": {
+        "translate": "cofire.balance.bank_pole"
+      }
+    }
+  }
+}

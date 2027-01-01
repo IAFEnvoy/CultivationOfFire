@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:poppy",
+  "auxiliary": "cofire:tidal_sprout",
+  "catalyst": "cofire:clear_dew",
+  "nature": "cofire:sight",
+  "result": "cofire:pollen_wash",
+  "hint": "虞美人 → 潮芽 → 澄露 · 开炉14灵",
+  "min_heat": 370,
+  "max_heat": 450,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 14
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 90,
+      "high": 150
+    },
+    "auxiliary": {
+      "low": 180,
+      "high": 255
+    },
+    "catalyst": {
+      "low": 285,
+      "high": 350
+    }
+  }
+}

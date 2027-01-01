@@ -1,0 +1,41 @@
+{
+  "name": "云雀星焰",
+  "foundation": "minecraft:crying_obsidian",
+  "neighbor": "minecraft:lodestone",
+  "moisture": true,
+  "vents": "WWE",
+  "temperature": 930,
+  "rate": 8,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 13433403,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "gift": {
+    "tier": 4,
+    "required": 24,
+    "offering": "minecraft:echo_shard",
+    "powers": [
+      {
+        "kind": "temper",
+        "strength": 21
+      },
+      {
+        "kind": "shelter",
+        "strength": 22
+      }
+    ],
+    "study": {
+      "realm": "cofire:yuanying",
+      "affinity": "cofire:mud",
+      "craft": "FORGING",
+      "practice": 8
+    }
+  }
+}

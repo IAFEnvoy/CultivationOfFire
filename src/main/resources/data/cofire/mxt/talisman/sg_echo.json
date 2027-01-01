@@ -1,0 +1,5 @@
+{
+  "type": "cofire:wall_echo",
+  "depth": 4,
+  "range": 6
+}

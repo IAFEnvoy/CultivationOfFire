@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:amethyst_shard",
+    "minecraft:prismarine_shard"
+  ],
+  "result": {
+    "id": "mxt:technique_book",
+    "components": {
+      "mxt:technique": "cofire:surf"
+    }
+  }
+}

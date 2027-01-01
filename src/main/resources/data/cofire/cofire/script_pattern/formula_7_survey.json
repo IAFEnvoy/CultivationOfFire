@@ -1,0 +1,28 @@
+{
+  "strokes": "9:23 34 35 46 / 53 44 45 56 / 47 56 65 74",
+  "inscription": "cofire:formula_7_survey",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 11
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 140,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:huashen",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.formula_7_survey",
+  "pigment": "cinnabar",
+  "binder": "cofire:trace_foil"
+}

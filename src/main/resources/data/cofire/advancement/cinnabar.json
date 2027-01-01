@@ -1,0 +1,34 @@
+{
+  "parent": "cofire:guide/start",
+  "criteria": {
+    "held": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:cinnabar"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:cinnabar"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.cinnabar.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.cinnabar.description"
+    },
+    "announce_to_chat": false
+  },
+  "rewards": {
+    "recipes": [
+      "cofire:inkstone",
+      "cofire:reed_paper",
+      "cofire:drying_rack"
+    ]
+  }
+}

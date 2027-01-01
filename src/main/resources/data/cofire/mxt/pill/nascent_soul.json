@@ -1,0 +1,38 @@
+{
+  "color": "#5DDBBB",
+  "on_consume": {
+    "type": "saturn:sequence",
+    "actions": [
+      {
+        "type": "mxt:attempt_breakthrough",
+        "aura": "cofire:hearth"
+      },
+      {
+        "type": "saturn:if_else",
+        "condition": {
+          "type": "mxt:realm",
+          "realm": "cofire:yuanying"
+        },
+        "if_action": {
+          "type": "saturn:add_resource",
+          "resource": "cofire:hearth",
+          "amount": 24
+        }
+      }
+    ]
+  },
+  "toxicity_gain": 6,
+  "toxicity_threshold": 16,
+  "toxicity_after_overdose": 10,
+  "on_overdose": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:nausea",
+    "duration_ticks": 200
+  },
+  "conditions": [
+    {
+      "type": "cofire:ready_to_advance",
+      "target": "cofire:yuanying"
+    }
+  ]
+}

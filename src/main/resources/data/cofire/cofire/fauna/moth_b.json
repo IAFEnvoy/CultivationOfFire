@@ -1,0 +1,7 @@
+{
+  "animal": "minecraft:bat",
+  "tool": "minecraft:string",
+  "result": "cofire:beast_moth_b",
+  "group": "cofire:moth",
+  "site": "cave_light"
+}

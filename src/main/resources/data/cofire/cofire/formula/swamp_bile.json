@@ -1,0 +1,40 @@
+{
+  "main": "cofire:dry_rush",
+  "auxiliary": [
+    "cofire:echo_reed",
+    "cofire:snow_cup"
+  ],
+  "catalyst": "cofire:cool_powder",
+  "nature": "cofire:purge",
+  "result": "cofire:swamp_bile",
+  "hint": "枯蒲 → 回声芦或雪盏 → 清心粉 · 开炉9灵",
+  "min_heat": 340,
+  "max_heat": 480,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 60,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 120,
+      "high": 270
+    },
+    "catalyst": {
+      "low": 220,
+      "high": 340
+    }
+  }
+}

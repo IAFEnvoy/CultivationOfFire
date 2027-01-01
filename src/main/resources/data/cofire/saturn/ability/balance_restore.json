@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:glistering_melon_slice"
+  },
+  "cooldown": 600,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 24
+    }
+  ],
+  "condition": {
+    "type": "cofire:workshop_ready",
+    "move": 20
+  },
+  "entity_action": {
+    "type": "cofire:workshop_art",
+    "move": 20
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "金蝉焰",
+  "foundation": "minecraft:amethyst_block",
+  "neighbor": "minecraft:bell",
+  "moisture": false,
+  "vents": "WEE",
+  "temperature": 500,
+  "rate": 4,
+  "boost": 10,
+  "steady": true,
+  "rescue": false,
+  "reveal": true,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 5
+    }
+  ],
+  "color": 16766033,
+  "gift": {
+    "tier": 2,
+    "required": 3,
+    "offering": "minecraft:gold_ingot",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 8
+      }
+    ],
+    "study": {
+      "realm": "cofire:zhuji",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 2
+    }
+  }
+}

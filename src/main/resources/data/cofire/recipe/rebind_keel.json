@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:keel_frame",
+    "cofire:lining_hide",
+    "cofire:peg"
+  ],
+  "result": {
+    "id": "cofire:keel_blank",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:scale_cord",
+    "cofire:timber"
+  ],
+  "result": {
+    "id": "cofire:net_blank"
+  }
+}

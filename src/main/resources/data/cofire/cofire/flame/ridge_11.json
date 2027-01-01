@@ -1,0 +1,41 @@
+{
+  "name": "溪石山焰",
+  "foundation": "minecraft:polished_andesite",
+  "neighbor": "minecraft:redstone_block",
+  "moisture": false,
+  "vents": "WWE",
+  "temperature": 680,
+  "rate": 3,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 8576250,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "gift": {
+    "tier": 2,
+    "required": 3,
+    "offering": "minecraft:gold_ingot",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 9
+      },
+      {
+        "kind": "strike",
+        "strength": 10
+      }
+    ],
+    "study": {
+      "realm": "cofire:zhuji",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 2
+    }
+  }
+}

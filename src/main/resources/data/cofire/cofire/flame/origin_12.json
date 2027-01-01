@@ -1,0 +1,41 @@
+{
+  "name": "夕照道火",
+  "foundation": "minecraft:blue_ice",
+  "neighbor": "minecraft:beacon",
+  "moisture": false,
+  "vents": "EWW",
+  "temperature": 835,
+  "rate": 7,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 10870366,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 15
+    }
+  ],
+  "gift": {
+    "tier": 5,
+    "required": 45,
+    "offering": "minecraft:netherite_ingot",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 27
+      },
+      {
+        "kind": "temper",
+        "strength": 28
+      }
+    ],
+    "study": {
+      "realm": "cofire:huashen",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 12
+    }
+  }
+}

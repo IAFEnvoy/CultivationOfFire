@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cofire:item/cord",
+    "layer1": "cofire:item/lining_hide"
+  }
+}

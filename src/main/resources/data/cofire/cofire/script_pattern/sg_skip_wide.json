@@ -1,0 +1,26 @@
+{
+  "strokes": "6:13 23 33 43 53 54 44 34 24 14",
+  "inscription": "cofire:sg_skip",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 80,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:lianqi",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.sg_skip"
+}

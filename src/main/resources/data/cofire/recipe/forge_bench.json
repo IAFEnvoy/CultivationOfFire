@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:smithing_table",
+    "minecraft:anvil",
+    "cofire:ringing_iron"
+  ],
+  "result": {
+    "id": "cofire:forge_bench",
+    "count": 1
+  }
+}

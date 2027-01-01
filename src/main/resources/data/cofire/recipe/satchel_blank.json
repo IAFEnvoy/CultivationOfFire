@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:lining_hide",
+    "cofire:lining_hide",
+    "cofire:cord"
+  ],
+  "result": {
+    "id": "cofire:satchel_blank"
+  }
+}

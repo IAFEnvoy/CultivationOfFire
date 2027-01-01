@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:sunflower",
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "cofire:quench_oil",
+    "count": 1
+  }
+}

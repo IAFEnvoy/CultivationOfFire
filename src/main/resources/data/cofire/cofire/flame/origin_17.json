@@ -1,0 +1,41 @@
+{
+  "name": "枫影道火",
+  "foundation": "minecraft:diamond_block",
+  "neighbor": "minecraft:beacon",
+  "moisture": true,
+  "vents": "EEE",
+  "temperature": 935,
+  "rate": 7,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 7141994,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 15
+    }
+  ],
+  "gift": {
+    "tier": 5,
+    "required": 45,
+    "offering": "minecraft:netherite_ingot",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 27
+      },
+      {
+        "kind": "shelter",
+        "strength": 28
+      }
+    ],
+    "study": {
+      "realm": "cofire:huashen",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 12
+    }
+  }
+}

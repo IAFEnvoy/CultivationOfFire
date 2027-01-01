@@ -1,0 +1,16 @@
+{
+  "color": "#BCA58A",
+  "on_consume": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:resistance",
+    "duration_ticks": 180
+  },
+  "toxicity_gain": 4,
+  "toxicity_threshold": 12,
+  "toxicity_after_overdose": 10,
+  "on_overdose": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:weakness",
+    "duration_ticks": 80
+  }
+}

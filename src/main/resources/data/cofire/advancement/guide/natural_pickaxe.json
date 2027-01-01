@@ -1,0 +1,28 @@
+{
+  "parent": "cofire:guide/natural_wood",
+  "criteria": {
+    "pickaxe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:wooden_pickaxe"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:wooden_pickaxe"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.natural_pickaxe.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.natural_pickaxe.description"
+    },
+    "announce_to_chat": false,
+    "frame": "task"
+  }
+}

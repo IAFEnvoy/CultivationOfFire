@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "cofire:rbc/crop_tidal"
+  ],
+  "growth": {
+    "mature_age": 1,
+    "max_age": 3,
+    "growth_rate": 0.0002777777777777778,
+    "condition": {
+      "type": "cofire:plant_site",
+      "region": "river",
+      "soil": "shore",
+      "substrate": [
+        "minecraft:mud",
+        "minecraft:clay",
+        "minecraft:dirt",
+        "minecraft:grass_block",
+        "minecraft:gravel"
+      ],
+      "water": 1
+    },
+    "wild_age": 1,
+    "drops": [
+      "cofire:tidal"
+    ]
+  },
+  "thermal_bias": -0.35,
+  "auxiliary_effects": {
+    "cofire:rbc/essence/tidal": 1
+  },
+  "main_effects": {
+    "cofire:rbc/essence/tidal": 1
+  }
+}

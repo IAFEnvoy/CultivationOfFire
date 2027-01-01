@@ -1,0 +1,28 @@
+{
+  "strokes": "9:22 33 44 55 / 26 36 46 56 / 47 56 65 74",
+  "inscription": "cofire:sg_vow",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 18
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 160,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:heti",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.sg_vow",
+  "substrate": "cofire:ink_silk",
+  "pigment": "sig_ink"
+}

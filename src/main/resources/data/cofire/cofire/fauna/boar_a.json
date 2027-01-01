@@ -1,0 +1,7 @@
+{
+  "animal": "minecraft:pig",
+  "tool": "minecraft:brush",
+  "result": "cofire:beast_boar_a",
+  "group": "cofire:boar",
+  "site": "forest"
+}

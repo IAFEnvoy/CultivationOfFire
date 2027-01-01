@@ -1,0 +1,16 @@
+{
+  "handbook.reader.failed": "无法打开手记，请检查资源包中的 Markdown 文件和阅读器资源。",
+  "handbook.reader.search": "搜索全文",
+  "handbook.reader.close": "合卷 ×",
+  "handbook.reader.prev": "‹ 上一卷",
+  "handbook.reader.next": "下一卷 ›",
+  "handbook.reader.empty": "未找到条目",
+  "handbook.reader.retry": "换个词试试，或清空搜索查看全部卷目。",
+  "handbook.reader.hits": "共 %s 条",
+  "handbook.reader.seal": "卷",
+  "handbook.reader.contents": "卷目",
+  "handbook.reader.cover": "封面",
+  "handbook.reader.hard": "硬封面",
+  "handbook.reader.soft": "软封面",
+  "handbook.reader.bookmark": "卷目"
+}

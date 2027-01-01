@@ -1,0 +1,8 @@
+{
+  "pill": "cofire:stomach",
+  "items": {
+    "type": "cofire:pill",
+    "pill": "cofire:stomach"
+  },
+  "cooldown": 24000
+}

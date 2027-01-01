@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "cofire:glass_chip",
+  "result": {
+    "id": "minecraft:glass_pane"
+  },
+  "experience": 0,
+  "cookingtime": 200
+}

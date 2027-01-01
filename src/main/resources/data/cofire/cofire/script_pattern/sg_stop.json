@@ -1,0 +1,28 @@
+{
+  "strokes": "6:22 33 44 / 24 33 42 / 23 33 43",
+  "inscription": "cofire:sg_stop",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 14
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 160,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:huashen",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.sg_stop",
+  "substrate": "cofire:ink_silk",
+  "pigment": "sig_ink"
+}

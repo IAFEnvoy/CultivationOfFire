@@ -1,0 +1,29 @@
+{
+  "parent": "cofire:guide/natural_iron_pickaxe",
+  "criteria": {
+    "nether": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "minecraft:the_nether"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:netherrack"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.natural_nether.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.natural_nether.description"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "rewards": {
+    "recipes": [
+      "cofire:rain_lamp"
+    ]
+  }
+}

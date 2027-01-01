@@ -1,0 +1,27 @@
+{
+  "strokes": "9:17 26 36 45 55 66 76 85 74 64 53 43",
+  "inscription": "cofire:formula_5_survey",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 100,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:huashen",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.formula_5_survey",
+  "binder": "cofire:herb_sun"
+}

@@ -1,0 +1,11 @@
+{
+  "cooldown": 240,
+  "costs": [],
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:yuanying",
+      "comparison": ">="
+    }
+  ]
+}

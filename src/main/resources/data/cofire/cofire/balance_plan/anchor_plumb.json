@@ -1,0 +1,7 @@
+{
+  "seconds": 20,
+  "tension": 2,
+  "beam": -1,
+  "product": "cofire:g_plumb",
+  "frame": "cofire:pole_frame"
+}

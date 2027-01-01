@@ -1,0 +1,42 @@
+{
+  "color": "#44BDA6",
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:zhuji",
+      "comparison": ">="
+    },
+    {
+      "condition": {
+        "type": "cofire:can_dose_course",
+        "stationary": false
+      },
+      "description": {
+        "translate": "condition.cofire.pill.healing"
+      }
+    },
+    {
+      "type": "mxt:pill_toxicity",
+      "comparison": "<",
+      "compare_to": 20
+    }
+  ],
+  "on_consume": {
+    "type": "cofire:dose_course",
+    "stationary": false,
+    "interval": 80,
+    "pulses": 3,
+    "pulse": {
+      "type": "saturn:heal",
+      "amount": 1
+    }
+  },
+  "toxicity_gain": 5,
+  "toxicity_threshold": 20,
+  "toxicity_after_overdose": 17,
+  "on_overdose": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:weakness",
+    "duration_ticks": 80
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "main": "cofire:tidal_sprout",
+  "auxiliary": "cofire:bell",
+  "catalyst": "cofire:clear_dew",
+  "nature": "cofire:restore",
+  "result": "cofire:brook_qi",
+  "hint": "潮芽 → 晨铃 → 澄露 · 开炉9灵",
+  "min_heat": 340,
+  "max_heat": 480,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 60,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 120,
+      "high": 270
+    },
+    "catalyst": {
+      "low": 220,
+      "high": 340
+    }
+  }
+}

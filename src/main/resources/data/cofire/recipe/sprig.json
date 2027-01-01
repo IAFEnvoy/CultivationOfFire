@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:short_grass"
+  ],
+  "result": {
+    "id": "cofire:sprig",
+    "count": 1
+  }
+}

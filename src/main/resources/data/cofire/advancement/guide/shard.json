@@ -1,0 +1,61 @@
+{
+  "parent": "cofire:guide/natural_furnace",
+  "criteria": {
+    "ore": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mxt:spirit_stone_ore"
+          }
+        ]
+      }
+    },
+    "stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mxt:spirit_stone"
+          }
+        ]
+      }
+    },
+    "shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:shard"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:shard"
+    },
+    "title": {
+      "translate": "cofire.cell.title"
+    },
+    "description": {
+      "translate": "cofire.cell.guide"
+    },
+    "announce_to_chat": false,
+    "frame": "task"
+  },
+  "rewards": {
+    "recipes": [
+      "cofire:shard",
+      "cofire:clay"
+    ]
+  },
+  "requirements": [
+    [
+      "ore",
+      "stone",
+      "shard"
+    ]
+  ]
+}

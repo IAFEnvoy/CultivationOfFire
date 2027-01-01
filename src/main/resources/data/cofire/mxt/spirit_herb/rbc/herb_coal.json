@@ -1,0 +1,36 @@
+{
+  "blocks": [
+    "cofire:rbc/crop_herb_coal"
+  ],
+  "growth": {
+    "mature_age": 3,
+    "max_age": 9,
+    "growth_rate": 0.0002777777777777778,
+    "condition": {
+      "type": "cofire:plant_site",
+      "region": "cave",
+      "soil": "rock",
+      "substrate": [
+        "minecraft:stone",
+        "minecraft:andesite",
+        "minecraft:tuff",
+        "minecraft:gravel",
+        "minecraft:calcite",
+        "minecraft:granite",
+        "minecraft:deepslate"
+      ],
+      "water": -1
+    },
+    "wild_age": 3,
+    "drops": [
+      "cofire:herb_coal"
+    ]
+  },
+  "thermal_bias": 0,
+  "auxiliary_effects": {
+    "cofire:rbc/essence/herb_coal": 1
+  },
+  "main_effects": {
+    "cofire:rbc/essence/herb_coal": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cofire:rbc/plant_coast",
+  "features": [
+    "cofire:rbc/plants/herb_frost"
+  ],
+  "step": "vegetal_decoration"
+}

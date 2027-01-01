@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:coil",
+    "cofire:clear_lens",
+    "cofire:rough_3"
+  ],
+  "result": {
+    "id": "cofire:dew_probe_blank"
+  }
+}

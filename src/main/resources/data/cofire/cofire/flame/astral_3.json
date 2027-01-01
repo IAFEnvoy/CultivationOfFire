@@ -1,0 +1,41 @@
+{
+  "name": "竹露星焰",
+  "foundation": "minecraft:obsidian",
+  "neighbor": "minecraft:respawn_anchor",
+  "moisture": true,
+  "vents": "WWE",
+  "temperature": 610,
+  "rate": 7,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 5030464,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "gift": {
+    "tier": 4,
+    "required": 24,
+    "offering": "minecraft:echo_shard",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 20
+      },
+      {
+        "kind": "simmer",
+        "strength": 21
+      }
+    ],
+    "study": {
+      "realm": "cofire:yuanying",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 8
+    }
+  }
+}

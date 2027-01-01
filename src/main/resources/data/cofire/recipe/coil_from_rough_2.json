@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:copper_ingot",
+    "cofire:rough_2"
+  ],
+  "result": {
+    "id": "cofire:coil",
+    "count": 1
+  }
+}

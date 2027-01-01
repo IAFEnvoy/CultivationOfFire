@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "cofire:ringing_iron",
+    "minecraft:charcoal",
+    "minecraft:flint"
+  ],
+  "result": {
+    "id": "mxt:technique_book",
+    "components": {
+      "mxt:technique": "cofire:torch"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "held": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:double_pot"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:double_pot"
+    },
+    "title": {
+      "translate": "advancement.cofire.brew.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.brew.description"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "cofire:guide/forge"
+}

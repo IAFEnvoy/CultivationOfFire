@@ -1,0 +1,12 @@
+{
+  "values": [
+    "minecraft:paper",
+    "minecraft:written_book",
+    "minecraft:writable_book",
+    "minecraft:map",
+    "minecraft:filled_map",
+    "cofire:paper",
+    "cofire:reed_paper",
+    "cofire:ink_paper"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "cooldown": 60,
+  "costs": [],
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:jindan",
+      "comparison": ">="
+    }
+  ]
+}

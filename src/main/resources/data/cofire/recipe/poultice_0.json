@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bowl",
+    "#cofire:poultice_herbs"
+  ],
+  "result": {
+    "id": "cofire:poultice_0",
+    "count": 1
+  }
+}

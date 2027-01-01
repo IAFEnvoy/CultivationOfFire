@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "cofire:block/desk_wood",
+    "brush": "cofire:block/desk_brush",
+    "metal": "cofire:block/still_bronze",
+    "tip": "cofire:block/still_iron"
+  },
+  "elements": [
+    {"from":[4,8.5,1],"to":[10,9.25,2],"faces":{"north":{"texture":"#brush"},"south":{"texture":"#brush"},"west":{"texture":"#brush"},"east":{"texture":"#brush"},"up":{"texture":"#brush"},"down":{"texture":"#brush"}}},
+    {"from":[10,8.5,1],"to":[11,9.25,2],"faces":{"north":{"texture":"#metal"},"south":{"texture":"#metal"},"west":{"texture":"#metal"},"east":{"texture":"#metal"},"up":{"texture":"#metal"},"down":{"texture":"#metal"}}},
+    {"from":[11,8.625,1],"to":[12,9.125,2],"faces":{"north":{"texture":"#tip"},"south":{"texture":"#tip"},"west":{"texture":"#tip"},"east":{"texture":"#tip"},"up":{"texture":"#tip"},"down":{"texture":"#tip"}}}
+  ]
+}

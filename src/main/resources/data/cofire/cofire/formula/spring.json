@@ -1,0 +1,33 @@
+{
+  "main": "minecraft:cornflower",
+  "auxiliary": [
+    "minecraft:apple",
+    "minecraft:melon_slice"
+  ],
+  "catalyst": "minecraft:sugar",
+  "nature": "cofire:restore",
+  "result": "cofire:dew",
+  "hint": "矢车菊 → 苹果或西瓜片 → 糖 → 凝丹",
+  "min_heat": 300,
+  "max_heat": 510,
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 50,
+      "high": 150
+    },
+    "auxiliary": {
+      "low": 100,
+      "high": 240
+    },
+    "catalyst": {
+      "low": 200,
+      "high": 300
+    }
+  }
+}

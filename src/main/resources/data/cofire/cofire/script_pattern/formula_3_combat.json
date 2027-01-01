@@ -1,0 +1,27 @@
+{
+  "strokes": "6:12 23 34 45 55 64 53 43 34 35 36",
+  "inscription": "cofire:formula_3_combat",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 7
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 100,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:jindan",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.formula_3_combat",
+  "binder": "cofire:herb_sand"
+}

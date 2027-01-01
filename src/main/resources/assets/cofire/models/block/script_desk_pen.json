@@ -1,0 +1,150 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "cofire:block/desk_paper",
+    "1": "cofire:block/desk_wood",
+    "2": "cofire:block/desk_brush",
+    "3": "cofire:block/still_jade",
+    "4": "cofire:block/still_bronze",
+    "5": "cofire:block/still_iron",
+    "particle": "cofire:block/desk_wood"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        15,
+        14
+      ],
+      "to": [
+        12,
+        15.6,
+        14.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#2",
+          "uv": [
+            3,
+            0.4,
+            12,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#2",
+          "uv": [
+            14,
+            0.4,
+            14.6,
+            1
+          ]
+        },
+        "south": {
+          "texture": "#2",
+          "uv": [
+            3,
+            0.4,
+            12,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#2",
+          "uv": [
+            14,
+            0.4,
+            14.6,
+            1
+          ]
+        },
+        "up": {
+          "texture": "#2",
+          "uv": [
+            3,
+            14,
+            12,
+            14.6
+          ]
+        },
+        "down": {
+          "texture": "#2",
+          "uv": [
+            3,
+            14,
+            12,
+            14.6
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        15,
+        14
+      ],
+      "to": [
+        14,
+        15.6,
+        14.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#5",
+          "uv": [
+            12,
+            0.4,
+            14,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#5",
+          "uv": [
+            14,
+            0.4,
+            14.6,
+            1
+          ]
+        },
+        "south": {
+          "texture": "#5",
+          "uv": [
+            12,
+            0.4,
+            14,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#5",
+          "uv": [
+            14,
+            0.4,
+            14.6,
+            1
+          ]
+        },
+        "up": {
+          "texture": "#5",
+          "uv": [
+            12,
+            14,
+            14,
+            14.6
+          ]
+        },
+        "down": {
+          "texture": "#5",
+          "uv": [
+            12,
+            14,
+            14,
+            14.6
+          ]
+        }
+      }
+    }
+  ]
+}

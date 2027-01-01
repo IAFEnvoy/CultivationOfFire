@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cofire:item/moon_silk",
+    "layer1": "cofire:item/rough_11"
+  }
+}

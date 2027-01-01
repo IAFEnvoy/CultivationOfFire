@@ -1,0 +1,23 @@
+{
+  "parent": "cofire:guide/realm_yuanying",
+  "criteria": {
+    "breakthrough": {
+      "trigger": "mxt:breakthrough",
+      "conditions": {
+        "definition": "cofire:huashen"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:blaze_rod"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.realm_huashen.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.realm_huashen.description"
+    },
+    "announce_to_chat": false
+  }
+}

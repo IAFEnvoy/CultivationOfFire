@@ -1,0 +1,48 @@
+{
+  "main": [
+    "minecraft:snowball",
+    "cofire:snow_cup"
+  ],
+  "auxiliary": [
+    "minecraft:kelp",
+    "cofire:snow_cup",
+    "cofire:bell"
+  ],
+  "catalyst": "minecraft:sugar",
+  "nature": "cofire:purge",
+  "result": "cofire:clear",
+  "hint": "雪球或雪盏 → 水锅冷浸 → 海带、雪盏或晨铃 → 糖 → 凝丹。雪盏同气，晨铃二龄起相冲，副手干海带点水锅调和。",
+  "cool_first": true,
+  "min_heat": 300,
+  "max_heat": 440,
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 0,
+      "high": 90
+    },
+    "auxiliary": {
+      "low": 50,
+      "high": 190
+    },
+    "catalyst": {
+      "low": 150,
+      "high": 300
+    }
+  },
+  "conflict": {
+    "property": "cofire:restore",
+    "remedy": "minecraft:dried_kelp",
+    "hint": "雪盏同气，晨铃二龄起相冲，副手干海带点水锅调和"
+  },
+  "power": {
+    "main_minimum": 1,
+    "bonus": 2.5,
+    "clash": 1.5
+  }
+}

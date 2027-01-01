@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "mxt:spirit_stone_ore",
+  "result": {
+    "id": "cofire:shard"
+  },
+  "experience": 0.5,
+  "cookingtime": 200
+}

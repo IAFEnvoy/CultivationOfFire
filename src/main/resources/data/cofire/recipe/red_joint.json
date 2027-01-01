@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:beetroot",
+    "minecraft:nether_wart"
+  ],
+  "result": {
+    "id": "cofire:red_joint",
+    "count": 2
+  }
+}

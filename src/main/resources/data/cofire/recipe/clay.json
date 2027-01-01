@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:herb_clay",
+    "minecraft:clay_ball"
+  ],
+  "result": {
+    "id": "cofire:clay",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "entity_types": [
+    "minecraft:player"
+  ],
+  "condition": {
+    "type": "mxt:realm",
+    "realm": "cofire:hedao"
+  },
+  "abilities": [
+    "cofire:flight/hedao"
+  ]
+}

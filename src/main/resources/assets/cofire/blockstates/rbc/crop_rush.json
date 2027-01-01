@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "cofire:block/rbc/plants/rush_0"
+    },
+    "age=1": {
+      "model": "cofire:block/rbc/plants/rush_1"
+    },
+    "age=2": {
+      "model": "cofire:block/rbc/plants/rush_2"
+    },
+    "age=3": {
+      "model": "cofire:block/rbc/plants/rush_3"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cofire:item/timber",
+    "layer1": "cofire:item/scale_cord"
+  }
+}

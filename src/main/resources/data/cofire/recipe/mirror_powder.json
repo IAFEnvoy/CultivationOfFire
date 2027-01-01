@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:mirror_bean",
+    "minecraft:flint"
+  ],
+  "result": {
+    "id": "cofire:mirror_powder",
+    "count": 1
+  }
+}

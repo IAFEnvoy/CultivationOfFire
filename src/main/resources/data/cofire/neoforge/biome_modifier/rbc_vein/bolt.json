@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:beach",
+  "features": "cofire:rbc_vein/bolt",
+  "step": "underground_ores"
+}

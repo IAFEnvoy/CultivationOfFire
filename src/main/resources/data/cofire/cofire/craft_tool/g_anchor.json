@@ -1,0 +1,11 @@
+{
+  "cooldown": 300,
+  "costs": [],
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:dongxu",
+      "comparison": ">="
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:snow_cup",
+    "minecraft:quartz"
+  ],
+  "result": {
+    "id": "cofire:cool_powder",
+    "count": 2
+  }
+}

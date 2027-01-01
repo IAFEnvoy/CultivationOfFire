@@ -1,0 +1,21 @@
+{
+  "family": "hinge",
+  "seconds": 140,
+  "left": 4,
+  "right": 3,
+  "product": "cofire:g_heart",
+  "scrap": "cofire:scale_cord",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 16
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#cofire:rough/13"
+  ],
+  "result": {
+    "id": "cofire:rough_13",
+    "count": 1
+  }
+}

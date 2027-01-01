@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:moon_silk",
+    "cofire:cord",
+    "cofire:lining_hide"
+  ],
+  "result": {
+    "id": "cofire:mat_blank"
+  }
+}

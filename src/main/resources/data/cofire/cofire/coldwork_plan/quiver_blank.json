@@ -1,0 +1,21 @@
+{
+  "family": "hinge",
+  "seconds": 110,
+  "left": 2,
+  "right": 3,
+  "product": "cofire:g_quiver",
+  "scrap": "cofire:coil",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ]
+}

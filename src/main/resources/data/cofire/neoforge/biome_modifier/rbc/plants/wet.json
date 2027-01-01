@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cofire:rbc/plant_wet",
+  "features": [
+    "cofire:rbc/plants/rush",
+    "cofire:rbc/plants/orchid",
+    "cofire:rbc/plants/herb_lotus",
+    "cofire:rbc/plants/herb_cool",
+    "cofire:rbc/plants/herb_tear",
+    "cofire:rbc/plants/herb_shell",
+    "cofire:rbc/plants/herb_twin",
+    "cofire:rbc/plants/herb_clay"
+  ],
+  "step": "vegetal_decoration"
+}

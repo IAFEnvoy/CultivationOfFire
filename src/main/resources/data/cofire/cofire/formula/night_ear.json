@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:echo_shard",
+  "auxiliary": "minecraft:spider_eye",
+  "catalyst": "minecraft:sugar",
+  "nature": "cofire:sight",
+  "result": "cofire:night_ear",
+  "hint": "回响碎片 → 蜘蛛眼 → 糖 → 凝丹",
+  "min_heat": 340,
+  "max_heat": 500,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 56,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 113,
+      "high": 272
+    },
+    "catalyst": {
+      "low": 226,
+      "high": 340
+    }
+  }
+}

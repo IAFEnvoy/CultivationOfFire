@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:amethyst_shard",
+    "minecraft:emerald",
+    "minecraft:blaze_powder",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "mxt:spirit_root",
+    "components": {
+      "mxt:spirit_root": "cofire:furnace_sand"
+    }
+  }
+}

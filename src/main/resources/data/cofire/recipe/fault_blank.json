@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:clear_lens",
+    "cofire:clear_lens",
+    "cofire:cell",
+    "cofire:ringing_iron"
+  ],
+  "result": {
+    "id": "cofire:fault_blank"
+  }
+}

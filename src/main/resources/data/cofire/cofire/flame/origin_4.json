@@ -1,0 +1,41 @@
+{
+  "name": "草萤道火",
+  "foundation": "minecraft:purpur_block",
+  "neighbor": "minecraft:netherite_block",
+  "moisture": false,
+  "vents": "EWW",
+  "temperature": 675,
+  "rate": 9,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 5161518,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 15
+    }
+  ],
+  "gift": {
+    "tier": 5,
+    "required": 45,
+    "offering": "minecraft:netherite_ingot",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 26
+      },
+      {
+        "kind": "shelter",
+        "strength": 27
+      }
+    ],
+    "study": {
+      "realm": "cofire:huashen",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 12
+    }
+  }
+}

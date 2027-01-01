@@ -1,0 +1,4 @@
+{
+ "type":"mxt:self",
+ "entity_action":{"type":"saturn:apply_effect","effect":"cofire:feather","duration_ticks":120}
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:snowball",
+    "minecraft:wheat_seeds",
+    "minecraft:amethyst_shard"
+  ],
+  "result": {
+    "id": "cofire:snow_cup",
+    "count": 2
+  }
+}

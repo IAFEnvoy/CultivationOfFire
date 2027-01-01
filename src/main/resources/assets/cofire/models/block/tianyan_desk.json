@@ -1,0 +1,8 @@
+{
+  "parent": "cofire:block/desk_wing",
+  "textures": {
+    "trim": "cofire:block/still_bronze",
+    "top": "cofire:block/tianyan_desk_top",
+    "wood": "minecraft:block/dark_oak_planks"
+  }
+}

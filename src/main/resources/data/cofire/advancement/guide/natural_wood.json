@@ -1,0 +1,28 @@
+{
+  "parent": "cofire:guide/start",
+  "criteria": {
+    "wood": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:logs"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_log"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.natural_wood.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.natural_wood.description"
+    },
+    "announce_to_chat": false,
+    "frame": "task"
+  }
+}

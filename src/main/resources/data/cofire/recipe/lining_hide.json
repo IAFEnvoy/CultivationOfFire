@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:leather",
+    "cofire:cord"
+  ],
+  "result": {
+    "id": "cofire:lining_hide",
+    "count": 1
+  }
+}

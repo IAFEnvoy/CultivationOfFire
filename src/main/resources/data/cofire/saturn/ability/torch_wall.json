@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:blaze_powder"
+  },
+  "cooldown": 320,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 24
+    }
+  ],
+  "condition": {
+    "type": "cofire:torch_target",
+    "recall": true
+  },
+  "entity_action": {
+    "type": "cofire:torch",
+    "recall": true
+  }
+}

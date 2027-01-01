@@ -1,0 +1,19 @@
+{
+  "enclosure": true,
+  "strokes": "5214789632^",
+  "inscription": "cofire:preserve",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 5
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 80
+}

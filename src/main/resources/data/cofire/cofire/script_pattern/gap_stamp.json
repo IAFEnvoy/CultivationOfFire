@@ -1,0 +1,28 @@
+{
+  "strokes": "9:24 34 43 54 / 26 36 46 56 / 47 56 65 74",
+  "inscription": "cofire:gap_stamp",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 160,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:heti",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.gap_stamp",
+  "pigment": "cinnabar",
+  "binder": "cofire:oath_wax"
+}

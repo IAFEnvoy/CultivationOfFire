@@ -1,0 +1,64 @@
+{
+  "radius": 5,
+  "structure": [
+    {
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "state": "minecraft:chiseled_stone_bricks"
+    },
+    {
+      "offset": [
+        2,
+        0,
+        0
+      ],
+      "state": "minecraft:polished_andesite"
+    },
+    {
+      "offset": [
+        -2,
+        0,
+        0
+      ],
+      "state": "minecraft:polished_andesite"
+    },
+    {
+      "offset": [
+        0,
+        0,
+        2
+      ],
+      "state": "minecraft:polished_andesite"
+    },
+    {
+      "offset": [
+        0,
+        0,
+        -2
+      ],
+      "state": "minecraft:polished_andesite"
+    }
+  ],
+  "actions": [
+    {
+      "type": "mxt:protection",
+      "block_break": false,
+      "block_place": false,
+      "block_interact": true,
+      "entity_interact": false,
+      "attack_entity": true,
+      "item_use": true
+    }
+  ],
+  "lifetime_ticks": 6000,
+  "activation_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 18
+    }
+  ]
+}

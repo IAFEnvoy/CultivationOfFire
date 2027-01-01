@@ -1,0 +1,41 @@
+{
+  "name": "檐铃渊火",
+  "foundation": "minecraft:prismarine",
+  "neighbor": "minecraft:enchanting_table",
+  "moisture": false,
+  "vents": "WWE",
+  "temperature": 805,
+  "rate": 8,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 2357847,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "gift": {
+    "tier": 3,
+    "required": 10,
+    "offering": "minecraft:diamond",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 15
+      },
+      {
+        "kind": "temper",
+        "strength": 16
+      }
+    ],
+    "study": {
+      "realm": "cofire:jindan",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 4
+    }
+  }
+}

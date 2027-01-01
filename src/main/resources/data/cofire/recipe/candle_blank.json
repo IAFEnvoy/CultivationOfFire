@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A  ",
+    " B ",
+    "  C"
+  ],
+  "key": {
+    "A": "cofire:reed_paper",
+    "B": "cofire:char",
+    "C": "cofire:cord"
+  },
+  "result": {
+    "id": "cofire:candle_blank"
+  }
+}

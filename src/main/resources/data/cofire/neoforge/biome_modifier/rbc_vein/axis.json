@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_river",
+  "features": "cofire:rbc_vein/axis",
+  "step": "underground_ores"
+}

@@ -1,0 +1,22 @@
+{
+  "aura": "cofire:hearth",
+  "cultivate_condition": {
+    "type": "cofire:hearth_method"
+  },
+  "minor_stages": 9,
+  "breakthrough_exp": 1800,
+  "max_experience": 1800,
+  "costs": [
+    {
+      "type": "saturn:item",
+      "items": "minecraft:dragon_breath",
+      "amount": 1
+    },
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 80
+    }
+  ],
+  "next_realm": "cofire:dujie"
+}

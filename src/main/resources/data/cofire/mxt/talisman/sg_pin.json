@@ -1,0 +1,6 @@
+{
+  "type": "cofire:pin",
+  "range": 8,
+  "duration": 60,
+  "reduction": 0.4
+}

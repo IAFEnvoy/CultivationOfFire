@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:deep_dark",
+  "features": [
+    "cofire:rbc/plants/moss_deep"
+  ],
+  "step": "vegetal_decoration"
+}

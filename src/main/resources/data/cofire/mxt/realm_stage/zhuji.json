@@ -1,0 +1,22 @@
+{
+  "aura": "cofire:hearth",
+  "cultivate_condition": {
+    "type": "cofire:hearth_method"
+  },
+  "minor_stages": 9,
+  "breakthrough_exp": 120,
+  "max_experience": 120,
+  "costs": [
+    {
+      "type": "saturn:item",
+      "items": "cofire:ringing_iron",
+      "amount": 1
+    },
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 20
+    }
+  ],
+  "next_realm": "cofire:jindan"
+}

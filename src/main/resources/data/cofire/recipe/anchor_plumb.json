@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:cord",
+    "cofire:herb_anchor"
+  ],
+  "result": {
+    "id": "cofire:plumb_blank",
+    "components": {
+      "cofire:balance_plan": "cofire:anchor_plumb",
+      "minecraft:item_name": {
+        "translate": "cofire.balance.anchor_plumb"
+      }
+    }
+  }
+}

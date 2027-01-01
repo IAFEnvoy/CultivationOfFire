@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:needle_frame",
+    "#cofire:charcoal",
+    "cofire:cord"
+  ],
+  "result": {
+    "id": "cofire:needle_blank"
+  }
+}

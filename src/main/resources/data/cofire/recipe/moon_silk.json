@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:string",
+    "minecraft:string",
+    "cofire:dry_rush"
+  ],
+  "result": {
+    "id": "cofire:moon_silk",
+    "count": 1
+  }
+}

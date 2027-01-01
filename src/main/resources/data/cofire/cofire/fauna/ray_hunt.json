@@ -1,0 +1,7 @@
+{
+  "animal": "minecraft:guardian",
+  "result": "cofire:beast_ray_a",
+  "group": "cofire:ray",
+  "site": "coast",
+  "alternate": "cofire:beast_ray_b"
+}

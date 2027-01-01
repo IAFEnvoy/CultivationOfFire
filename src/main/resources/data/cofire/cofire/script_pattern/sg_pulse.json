@@ -1,0 +1,28 @@
+{
+  "strokes": "6:12 22 32 42 / 42 33 34 45",
+  "inscription": "cofire:sg_pulse",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 120,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:jindan",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.sg_pulse",
+  "substrate": "cofire:ink_silk",
+  "pigment": "sig_ink"
+}

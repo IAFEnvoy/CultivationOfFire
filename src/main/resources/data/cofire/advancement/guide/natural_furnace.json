@@ -1,0 +1,34 @@
+{
+  "parent": "cofire:guide/natural_pickaxe",
+  "criteria": {
+    "furnace": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:furnace"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:furnace"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.natural_furnace.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.natural_furnace.description"
+    },
+    "announce_to_chat": false,
+    "frame": "task"
+  },
+  "rewards": {
+    "recipes": [
+      "cofire:manual",
+      "cofire:practice"
+    ]
+  }
+}

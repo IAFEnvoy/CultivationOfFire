@@ -1,0 +1,15 @@
+{
+  "family": "string",
+  "seconds": 195,
+  "left": 3,
+  "right": 2,
+  "product": "cofire:g_sail",
+  "scrap": "cofire:moon_silk",
+  "costs": [],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ]
+}

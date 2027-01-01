@@ -1,0 +1,23 @@
+{
+  "parent": "cofire:guide/realm_huashen",
+  "criteria": {
+    "breakthrough": {
+      "trigger": "mxt:breakthrough",
+      "conditions": {
+        "definition": "cofire:heti"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:ghast_tear"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.realm_heti.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.realm_heti.description"
+    },
+    "announce_to_chat": false
+  }
+}

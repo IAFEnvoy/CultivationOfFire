@@ -1,0 +1,29 @@
+{
+  "strokes": "9:32 42 52 63 / 26 36 46 56 / 47 56 65 74",
+  "inscription": "cofire:formula_9_survey",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 13
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 160,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:heti",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.formula_9_survey",
+  "pigment": "cinnabar",
+  "binder": "cofire:thunder_sand",
+  "sample": "cofire:ward_silk"
+}

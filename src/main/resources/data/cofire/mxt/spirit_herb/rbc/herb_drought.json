@@ -1,0 +1,31 @@
+{
+  "blocks": [
+    "cofire:rbc/crop_herb_drought"
+  ],
+  "growth": {
+    "mature_age": 6,
+    "max_age": 18,
+    "growth_rate": 0.0002777777777777778,
+    "condition": {
+      "type": "cofire:plant_site",
+      "region": "dryroot",
+      "soil": "shore",
+      "substrate": [
+        "minecraft:sand",
+        "minecraft:red_sand",
+        "minecraft:gravel",
+        "minecraft:sandstone",
+        "minecraft:stone"
+      ],
+      "water": -1
+    },
+    "wild_age": 6,
+    "drops": [
+      "cofire:herb_drought"
+    ]
+  },
+  "thermal_bias": 0,
+  "main_effects": {
+    "cofire:rbc/essence/herb_drought": 1
+  }
+}

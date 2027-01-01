@@ -1,0 +1,16 @@
+{
+  "color": "#A9E58B",
+  "on_consume": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:speed",
+    "duration_ticks": 240
+  },
+  "toxicity_gain": 3,
+  "toxicity_threshold": 12,
+  "toxicity_after_overdose": 10,
+  "on_overdose": {
+    "type": "saturn:apply_effect",
+    "effect": "minecraft:slowness",
+    "duration_ticks": 80
+  }
+}

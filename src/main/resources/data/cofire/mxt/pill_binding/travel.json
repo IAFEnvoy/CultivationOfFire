@@ -1,0 +1,8 @@
+{
+  "pill": "cofire:travel",
+  "items": {
+    "type": "cofire:pill",
+    "pill": "cofire:travel"
+  },
+  "cooldown": 24000
+}

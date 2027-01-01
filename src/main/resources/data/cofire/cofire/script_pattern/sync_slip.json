@@ -1,0 +1,28 @@
+{
+  "strokes": "9:22 33 44 55 / 53 44 45 56 / 47 56 65 74",
+  "inscription": "cofire:sync_slip",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 10
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 140,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:huashen",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.sync_slip",
+  "pigment": "cinnabar",
+  "binder": "cofire:stride_core"
+}

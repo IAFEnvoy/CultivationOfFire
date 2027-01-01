@@ -1,0 +1,23 @@
+{
+  "parent": "cofire:guide/realm_hedao",
+  "criteria": {
+    "breakthrough": {
+      "trigger": "mxt:breakthrough",
+      "conditions": {
+        "definition": "cofire:dujie"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.realm_dujie.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.realm_dujie.description"
+    },
+    "announce_to_chat": false
+  }
+}

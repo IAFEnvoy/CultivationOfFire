@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:reed_paper",
+    "cofire:reed_paper",
+    "cofire:reed_paper",
+    "cofire:cloth"
+  ],
+  "result": {
+    "id": "cofire:sig_silk",
+    "count": 3
+  }
+}

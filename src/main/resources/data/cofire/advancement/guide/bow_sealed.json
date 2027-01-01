@@ -1,0 +1,28 @@
+{
+  "parent": "cofire:guide/bow_stock",
+  "criteria": {
+    "arms_spider_bow": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:arms_spider_bow"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:arms_spider_bow"
+    },
+    "title": {
+      "translate": "cofire.guide.bow_sealed"
+    },
+    "description": {
+      "translate": "cofire.guide.bow_sealed_hint"
+    },
+    "announce_to_chat": false,
+    "frame": "task"
+  }
+}

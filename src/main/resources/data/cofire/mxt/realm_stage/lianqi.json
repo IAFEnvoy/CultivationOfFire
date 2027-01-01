@@ -1,0 +1,17 @@
+{
+  "aura": "cofire:hearth",
+  "cultivate_condition": {
+    "type": "cofire:hearth_method"
+  },
+  "minor_stages": 9,
+  "breakthrough_exp": 10,
+  "max_experience": 10,
+  "costs": [
+    {
+      "type": "saturn:item",
+      "items": "minecraft:amethyst_shard",
+      "amount": 1
+    }
+  ],
+  "next_realm": "cofire:zhuji"
+}

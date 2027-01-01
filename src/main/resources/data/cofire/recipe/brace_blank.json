@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:ringing_iron",
+    "cofire:lining_hide",
+    "cofire:peg",
+    "cofire:cord"
+  ],
+  "result": {
+    "id": "cofire:brace_blank"
+  }
+}

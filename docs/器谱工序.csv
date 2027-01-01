@@ -1,0 +1,158 @@
+﻿成品ID,中文名,独立版工序核对,获取路径或待查内容,旧器谱用料（非现行配方）,旧料对应的新料建议（待验证）
+cofire:arms_anchor_boots,沉步战靴,已记录路径,九格砧装靴坯、压簧、抬趾（BootFitting）,stride_core×1、hide×1、ore_ring×1,
+cofire:arms_arc_mail,避弧鳞甲,待查工序,核对专属交互及材料来源,thunder_sand×1、scale_cord×1、beast_turtle_a×1,
+cofire:arms_bank_hook,岸钩刀,已记录路径,九格砧锻制岸钩刀（BankHookForging）,iron×1、timber×1、hide×1,
+cofire:arms_beat_axes,错拍鸳鸯钺,待查工序,核对专属交互及材料来源,stride_core×1、ore_spring×1、iron×1,iron → ringing_iron
+cofire:arms_bone_helm,听骨战盔,待查工序,核对专属交互及材料来源,beast_whale_a×1、pulse_ribbon×1、iron×1,iron → ringing_iron
+cofire:arms_brink_parasol,临渊宝伞,待查工序,核对专属交互及材料来源,thunder_sand×1、ward_silk×1、ore_spring×1,
+cofire:arms_canal_mantle,双渠肩铠,待查工序,核对专属交互及材料来源,ore_ring×1、hide×1、ore_spring×1,hide → lining_hide
+cofire:arms_char_gloves,焦痕护手,待查工序,核对专属交互及材料来源,thunder_sand×1、beast_bear_b×1、coil×1,
+cofire:arms_cinder_ding,留烬鼎,待查工序,核对专属交互及材料来源,ember_bead×1、ore_ember×1、iron×1,iron → ringing_iron
+cofire:arms_cloud_glaive,开云陌刀,待查工序,核对专属交互及材料来源,thunder_sand×1、ore_join×1、iron×1,iron → ringing_iron
+cofire:arms_coil_blade,两仪软剑,待查工序,核对专属交互及材料来源,stride_core×1、ore_spring×1、scale_cord×1,
+cofire:arms_echo_orb,返照宝珠,待查工序,核对专属交互及材料来源,ore_void×1、clear_lens×1、rift_foil×1,
+cofire:arms_flash_whip,逐电金鞭,待查工序,核对专属交互及材料来源,thunder_sand×1、beast_wyrm_b×1、coil×1,
+cofire:arms_float_cloak,浮金披风,待查工序,核对专属交互及材料来源,ore_night×1、cloth×1、beast_spider_b×1,
+cofire:arms_ford_banner,迷津幡,待查工序,核对专属交互及材料来源,rift_foil×1、cloth×1、timber×1,
+cofire:arms_frost_hat,霜檐斗笠,待查工序,核对专属交互及材料来源,salt_glaze×1、timber×1、cloth×1,
+cofire:arms_heel_seal,镇步印,待查工序,核对专属交互及材料来源,stride_core×1、ore_ring×1、alloy×1,
+cofire:arms_hush_mask,藏息面甲,待查工序,核对专属交互及材料来源,ore_hollow×1、hide×1、cloth×1,hide → lining_hide
+cofire:arms_join_maul,合缝重锤,已记录路径,工作台无序合成 recipe/arms_join_maul,ore_join×1、iron×1、beast_wyrm_b×1,
+cofire:arms_kiln_axe,炉门斧,待查工序,核对专属交互及材料来源,ore_blue×1、iron×1、timber×1,iron → ringing_iron
+cofire:arms_kin_robe,同袍法衣,待查工序,核对专属交互及材料来源,ward_silk×1、beast_stag_b×1、pulse_ribbon×1,
+cofire:arms_mind_pagoda,收神宝塔,已记录路径,九格砧制作塔心坯，同列中、北、中定形（PagodaFitting）,stride_core×1、ore_hollow×1、ore_root×1,
+cofire:arms_moon_loop,抱月环,待查工序,核对专属交互及材料来源,coil×1、scale_cord×1、alloy×1,
+cofire:arms_oath_plate,守碑胸甲,待查工序,核对专属交互及材料来源,ore_join×1、beast_turtle_a×1、hide×1,hide → lining_hide
+cofire:arms_peak_chime,归山玉磬,已记录路径,九格砧制作玉磬坯并校音（ChimeFitting）,thunder_sand×1、ore_root×1、ore_axis×1,
+cofire:arms_recall_bell,唤魄铃,待查工序,核对专属交互及材料来源,pulse_ribbon×1、alloy×1、beast_spider_a×1,
+cofire:arms_reed_cuff,苇渡护腕,待查工序,核对专属交互及材料来源,ebb_reed×1、hide×1、cord×1,hide → lining_hide
+cofire:arms_relay_scythe,断驿钩镰,待查工序,核对专属交互及材料来源,beast_wyrm_b×1、ore_spring×1、timber×1,
+cofire:arms_retreat_shoes,撤阵云履,待查工序,核对专属交互及材料来源,thunder_sand×1、beast_stag_b×1、stride_core×1,
+cofire:arms_rift_saber,隙口长刀,待查工序,核对专属交互及材料来源,rift_foil×1、ore_night×1、iron×1,iron → ringing_iron
+cofire:arms_ripple_fan,照水宝扇,待查工序,核对专属交互及材料来源,echo_shuttle×1、cloth×1、timber×1,
+cofire:arms_salt_maces,盐脊双锏,待查工序,核对专属交互及材料来源,alloy×1、iron×1、scale_cord×1,iron → ringing_iron
+cofire:arms_scale_skirt,叠鳞战裙,待查工序,核对专属交互及材料来源,scale_cord×1、ore_spring×1、hide×1,hide → lining_hide
+cofire:arms_seam_guard,封隙臂盾,待查工序,核对专属交互及材料来源,rift_foil×1、alloy×1、hide×1,hide → lining_hide
+cofire:arms_shore_censer,定岸香炉,待查工序,核对专属交互及材料来源,ore_axis×1、ore_ember×1、oath_wax×1,
+cofire:arms_spark_sting,雷隙刺,待查工序,核对专属交互及材料来源,thunder_sand×1、ore_night×1、ore_spring×1,
+cofire:arms_spider_bow,蛛弦弓,已记录路径,九格砧锻制蛛弦弓（SpiderBowForging）,beast_spider_b×1、timber×1、ore_spring×1,
+cofire:arms_stele_mail,负碑甲,待查工序,核对专属交互及材料来源,beast_turtle_a×1、hide×1、coil×1,hide → lining_hide
+cofire:arms_stride_lance,随身槊,待查工序,核对专属交互及材料来源,stride_core×1、timber×1、scale_cord×1,
+cofire:arms_tide_halberd,潮骨戟,待查工序,核对专属交互及材料来源,beast_whale_a×1、iron×1、scale_cord×1,iron → ringing_iron
+cofire:arms_twin_mirror,合影铜镜,待查工序,核对专属交互及材料来源,stride_core×1、clear_lens×1、coil×1,
+cofire:arms_volt_vase,息电宝瓶,待查工序,核对专属交互及材料来源,thunder_sand×1、ore_void×1、salt_glaze×1,
+cofire:arms_wake_gourd,分浪葫芦,待查工序,核对专属交互及材料来源,timber×1、coil×1、clear_lens×1,
+cofire:arms_watch_blades,交班双刀,待查工序,核对专属交互及材料来源,oath_wax×1、ore_night×1、iron×1,iron → ringing_iron
+cofire:arms_watch_wheel,轮守金轮,待查工序,核对专属交互及材料来源,oath_wax×1、ore_spring×1、coil×1,
+cofire:ash_lens,照劫镜,待查工序,核对专属交互及材料来源,thunder_sand×1、clear_lens×1、ore_join×1,
+cofire:cage,行蜂笼,待查工序,核对专属交互及材料来源,iron×2、char×2、cord×1,iron → ringing_iron
+cofire:double_pot,双腔药炉,已记录路径,鸣铁冷坯送两仪试器架,iron×2、char×2、cord×1,
+cofire:ember_sabre,截焰刀,待查工序,核对专属交互及材料来源,ember_bead×1、iron×1、hide×1,iron → ringing_iron、hide → lining_hide
+cofire:evac_flag,避闪旗,待查工序,核对专属交互及材料来源,thunder_sand×1、ward_silk×1、timber×1,
+cofire:g_anchor,本命泊心钟,已记录路径,制箭台西4东4调校、锻造台试合 cofire:coldwork_plan/anchor_blank,alloy×2、cell×2、coil×1,
+cofire:g_apron,隔火褂,待查工序,核对专属交互及材料来源,hide×1、cord×1、char×1,hide → lining_hide
+cofire:g_atlas,对卷轮,待查工序,核对专属交互及材料来源,clear_lens×2、cell×2、coil×1,
+cofire:g_axe,拆栅斧,待查工序,核对专属交互及材料来源,iron×1、timber×1、peg×1,iron → ringing_iron
+cofire:g_balance,折路盘,待查工序,核对专属交互及材料来源,clear_lens×1、cell×1、coil×1、timber×1,
+cofire:g_basin,分泉盂,待查工序,核对专属交互及材料来源,alloy×1、salt×1、timber×1,
+cofire:g_beam,托顶鼎,待查工序,核对专属交互及材料来源,alloy×1、timber×1、peg×1,
+cofire:g_blade,剔灯刀,待查工序,核对专属交互及材料来源,iron×2、hide×1,iron → ringing_iron、hide → lining_hide
+cofire:g_bloom,候春佩,待查工序,核对专属交互及材料来源,clear_lens×1、cell×1、cloth×1、coil×1,
+cofire:g_bow,响雁弓,已记录路径,制箭台西2东4调校、锻造台试合 cofire:coldwork_plan/bow_blank,timber×1、scale_cord×1、cord×1,
+cofire:g_brace,抱柱环,已记录路径,产出表命中 coldwork_plan/brace_blank,iron×1、hide×1、peg×1,
+cofire:g_bridge,横空剑匣,待查工序,核对专属交互及材料来源,alloy×2、cell×2、timber×1,
+cofire:g_buoy,分汊漂,已记录路径,产出表命中 balance_plan/buoy_blank,paper×1、ink×1、cord×1,
+cofire:g_candle,试风灯,已记录路径,对角制坯、制箭台西1东2、锻造台试合（CraftTools）,paper×1、char×1、cord×1,paper → reed_paper
+cofire:g_cape,滴水蓑,已记录路径,制箭台调校与锻造台试合 cofire:coldwork_plan/cape_blank,hide×1、cord×1、cloth×1,
+cofire:g_chain,拖阵鞭,待查工序,核对专属交互及材料来源,alloy×1、scale_cord×2、coil×1,
+cofire:g_chalk,返程笔,已记录路径,织布机制坯、制箭台西1东3、锻造台试合（CraftTools）,ink×1、paper×1、cord×1,ink → cinnabar、paper → reed_paper
+cofire:g_chime,失步磬,已记录路径,制箭台西3东1调校、锻造台试合 cofire:coldwork_plan/threshold_blank,iron×1、coil×1、timber×1,iron → ringing_iron
+cofire:g_coat,易行衫,待查工序,核对专属交互及材料来源,cloth×1、hide×1、clear_lens×1,hide → lining_hide
+cofire:g_dew,承露盘,已记录路径,制箭台调校与锻造台试合 cofire:coldwork_plan/dew_probe_blank,cord×1、salt×1、paper×1,
+cofire:g_disc,折光佩,待查工序,核对专属交互及材料来源,clear_lens×1、cord×1,
+cofire:g_drum,换防鼓,已记录路径,潜行持两份衬皮，副手蓄息芯，备定形木，锻造台等 140 秒复点（FieldTools）,hide×2、cell×1、timber×1,
+cofire:g_fan,换气扇,待查工序,核对专属交互及材料来源,timber×1、cord×1、cloth×1,
+cofire:g_fault,认层镜,已记录路径,制箭台西3东3调校、锻造台试合 cofire:coldwork_plan/fault_blank,clear_lens×2、cell×1、iron×1,iron → ringing_iron
+cofire:g_ford,歇浪绳,待查工序,核对专属交互及材料来源,scale_cord×2、cell×1,
+cofire:g_fork,缚刃叉,已记录路径,制箭台西3东1调校、锻造台试合 cofire:coldwork_plan/fork_blank,alloy×1、hide×1、scale_cord×1,hide → lining_hide
+cofire:g_glove,拾刺手,已记录路径,制箭台调校与锻造台试合 cofire:coldwork_plan/glove_blank,hide×2、peg×1,
+cofire:g_hammer,叩甲锤,已记录路径,制箭台西4东1调校、锻造台试合 cofire:coldwork_plan/hammer_blank,alloy×1、iron×1、timber×1,iron → ringing_iron
+cofire:g_heart,本命回澜剑,已记录路径,无序制坯、制箭台西4东3、锻造台试合（CombatTools）,alloy×2、cell×1、scale_cord×1,
+cofire:g_hook,搭岸爪,已记录路径,产出表命中 coldwork_plan/hook_blank,iron×1、cord×1,
+cofire:g_keel,压舷石,已记录路径,产出表命中 balance_plan/keel_blank,iron×1、hide×1、peg×1,
+cofire:g_kite,放鸢剑,已记录路径,无序制坯、制箭台西2东4、锻造台试合（MovementTools）,alloy×1、scale_cord×1、cloth×1,
+cofire:g_lamp,续灯座,待查工序,核对专属交互及材料来源,iron×1、cell×1、coil×1,iron → ringing_iron
+cofire:g_legacy,传灯盏,待查工序,核对专属交互及材料来源,alloy×1、clear_lens×1、coil×1,
+cofire:g_lock,分洪印,待查工序,核对专属交互及材料来源,alloy×2、cell×1、peg×1,
+cofire:g_mask,滤尘罩,已记录路径,制箭台西2东2调校、锻造台试合 cofire:coldwork_plan/mask_blank,hide×1、char×1、salt×1,hide → lining_hide
+cofire:g_mat,息念席,已记录路径,制箭台西1东3调校、锻造台试合 cofire:coldwork_plan/mat_blank,cloth×1、cord×1、hide×1,hide → lining_hide
+cofire:g_net,捞月兜,已记录路径,产出表命中 coldwork_plan/net_blank,scale_cord×1、timber×1,
+cofire:g_perch,栖枝剑,已记录路径,无序制坯、制箭台西3东3、锻造台试合（MovementTools）,alloy×1、coil×1、peg×1,
+cofire:g_pike,拒马枪,已记录路径,制箭台西1东2调校、锻造台试合 cofire:coldwork_plan/pike_blank,iron×1、cord×1、peg×1,iron → ringing_iron
+cofire:g_pollen,引粉刷,已记录路径,制箭台调校与锻造台试合 cofire:coldwork_plan/pollen_blank,timber×1、cloth×1、cord×1,
+cofire:g_pot,缓沸鼎,待查工序,核对专属交互及材料来源,alloy×1、char×1、coil×1,
+cofire:g_quiet,静室帘,待查工序,核对专属交互及材料来源,cloth×2、cell×1、scale_cord×1,
+cofire:g_quiver,应手箙,已记录路径,制箭台西2东3调校、锻造台试合 cofire:coldwork_plan/quiver_blank,hide×1、scale_cord×1、coil×1,hide → lining_hide
+cofire:g_raft,芦叶筏,待查工序,核对专属交互及材料来源,timber×2、scale_cord×1、cell×1,
+cofire:g_reed,听瓮管,已记录路径,制箭台调校与锻造台试合 cofire:coldwork_plan/reed_probe_blank,timber×1、cord×1、clear_lens×1,
+cofire:g_relay,错峰盘,待查工序,核对专属交互及材料来源,alloy×1、coil×1、cell×1、peg×1,
+cofire:g_sail,逆风帆,已记录路径,产出表命中 coldwork_plan/sail_blank,cloth×2、scale_cord×1、cell×1、alloy×1,
+cofire:g_satchel,盐行囊,已记录路径,产出表命中 coldwork_plan/satchel_blank,hide×2、cord×1,
+cofire:g_scale,随身衡,已记录路径,产出表命中 coldwork_plan/scale_blank,iron×1、cord×1、paper×1,
+cofire:g_scrollcase,避潮筒,已记录路径,制箭台调校与锻造台试合 cofire:coldwork_plan/scrollcase_blank,timber×1、cloth×1、cord×1,
+cofire:g_seal,缄门印,待查工序,核对专属交互及材料来源,alloy×1、cell×1、clear_lens×1、peg×1,
+cofire:g_shade,遮苗扇,已记录路径,制箭台调校与锻造台试合 cofire:coldwork_plan/shade_blank,cord×1、paper×2,
+cofire:shadeglass,斜照镜,已记录路径,砂轮粗细磨，锻造台验光,clear_lens×1、paper×1,
+cofire:g_shear,裁雨剑,已记录路径,裁雨剑坯在制箭台西三东二调校、锻造台试合,alloy×1、clear_lens×1、cord×1,
+cofire:g_shell,脱壳衣,已记录路径,制箭台西3东4调校、锻造台试合 cofire:coldwork_plan/shell_blank,cloth×2、cell×1、hide×1,hide → lining_hide
+cofire:g_shield,拢雨盾,已记录路径,制箭台西1东4调校、锻造台试合 cofire:coldwork_plan/shield_blank,alloy×1、hide×1、cloth×1,hide → lining_hide
+cofire:g_shoes,泥板屐,已记录路径,制箭台西2东1调校、锻造台试合 cofire:coldwork_plan/shoes_blank,cord×2、hide×1,hide → lining_hide
+cofire:g_shutter,掩灯扇,待查工序,核对专属交互及材料来源,timber×1、paper×1、coil×1,paper → reed_paper
+cofire:g_sieve,择籽轮,待查工序,核对专属交互及材料来源,timber×1、clear_lens×1、coil×1,
+cofire:g_silence,缄声幡,已记录路径,潜行持两份月白绢，副手蓄息芯，备定形木，锻造台等 140 秒复点（SilenceBanner）,cloth×2、cell×1、timber×1,
+cofire:g_skiff,越岭梭,待查工序,核对专属交互及材料来源,timber×1、alloy×1、cell×1、cloth×1,
+cofire:sonar,听空珠,已记录路径,砂轮粗细磨，锻造台验光,clear_lens×1、iron×1、coil×1,
+cofire:g_stamp,重缝印,待查工序,核对专属交互及材料来源,iron×1、ink×1、paper×1,iron → ringing_iron、ink → cinnabar、paper → reed_paper
+cofire:g_step,停云履,已记录路径,制箭台西2东4调校、锻造台试合 cofire:coldwork_plan/step_blank,hide×2、cell×1、coil×1,hide → lining_hide
+cofire:g_swallow,归燕剑,已记录路径,制箭台西4东2调校、锻造台试合 cofire:coldwork_plan/swallow_blank,iron×1、coil×1、timber×1,iron → ringing_iron
+cofire:g_tong,分毒箸,待查工序,核对专属交互及材料来源,iron×1、hide×1、salt×1,iron → ringing_iron、hide → lining_hide
+cofire:g_trail,留灰珠,待查工序,核对专属交互及材料来源,clear_lens×1、char×1、alloy×1,
+cofire:g_vault,同舟柜,待查工序,核对专属交互及材料来源,timber×2、alloy×1、cell×1,
+cofire:g_veil,藏息纱,待查工序,核对专属交互及材料来源,cloth×2、coil×1,
+cofire:g_vent,地息幡,待查工序,核对专属交互及材料来源,cloth×1、cell×2、timber×1,
+cofire:g_vow,本命守契环,待查工序,核对专属交互及材料来源,alloy×1、cell×1、hide×1、coil×1,hide → lining_hide
+cofire:g_ward,让脉鼎,待查工序,核对专属交互及材料来源,alloy×2、cell×2、clear_lens×1,
+cofire:g_wick,守夜盏,已记录路径,对角制坯、制箭台西2东1、锻造台试合（CraftTools）,char×1、paper×1、cord×1,paper → reed_paper
+cofire:ground_spear,引余枪,待查工序,核对专属交互及材料来源,thunder_sand×1、iron×1、coil×1,iron → ringing_iron
+cofire:knife,解缆刃,已记录路径,鸣铁冷坯送两仪试器架,iron×2、char×2、cord×1,
+cofire:mirror,拓碑镜,待查工序,核对专属交互及材料来源,iron×2、char×2、cord×1,iron → ringing_iron
+cofire:mirror_cut,斩影尺,待查工序,核对专属交互及材料来源,stride_core×1、ore_ring×1、iron×1,iron → ringing_iron
+cofire:needle,引流针,已记录路径,产出表命中 coldwork_plan/needle_blank,iron×2、char×2、cord×1,
+cofire:plate,镇川盘,待查工序,核对专属交互及材料来源,iron×2、char×2、cord×1,iron → ringing_iron
+cofire:pulse_boots,归身履,待查工序,核对专属交互及材料来源,stride_core×1、hide×1、scale_cord×1,hide → lining_hide
+cofire:reed_probe,听汊短杖,待查工序,核对专属交互及材料来源,ebb_reed×1、timber×1,
+cofire:return_bell,回形铃,待查工序,核对专属交互及材料来源,iron×2、char×2、cord×1,iron → ringing_iron
+cofire:return_spindle,回驿纺轮,待查工序,核对专属交互及材料来源,rift_foil×1、scale_cord×1、iron×1,iron → ringing_iron
+cofire:soul_shears,断缠剪,待查工序,核对专属交互及材料来源,pulse_ribbon×1、iron×1、alloy×1,iron → ringing_iron
+cofire:split_tongs,阴阳火钳,已记录路径,九格砧首锻、翻颚回锻（JawForging）,salt_glaze×1、iron×1、coil×1,
+cofire:still_shore,止摇桩,待查工序,核对专属交互及材料来源,ore_ring×1、timber×1、iron×1,iron → ringing_iron
+cofire:switch_staff,转护杖,待查工序,核对专属交互及材料来源,echo_shuttle×1、timber×1、coil×1,
+cofire:smoke_sword,烟脊剑,已记录路径,鸣铁冷坯送两仪试器架,iron×2、char×2、cord×1,
+cofire:travel_ash_fan,拂尘云扇,已记录路径,锻造台主手 find_clear_ash、副手 beast_stag_b，按行旅图样装配（132 秒）,find_clear_ash×1、beast_stag_b×1,
+cofire:travel_brine_jar,含泉小罂,已记录路径,锻造台主手 find_salt_heart、副手 ringing_iron，按行旅图样装配（76 秒）,find_salt_heart×1、iron×1,
+cofire:travel_cliff_sail,一线风披,已记录路径,锻造台主手 find_cliff_silk、副手 scale_cord，按行旅图样装配（76 秒）,find_cliff_silk×1、scale_cord×1,
+cofire:travel_dawn_scroll,万里归卷,已记录路径,锻造台主手 find_dawn_silk、副手 trace_foil，按行旅图样装配（124 秒）,find_dawn_silk×1、trace_foil×1,
+cofire:travel_echo_bucket,沉钟潜盂,已记录路径,锻造台主手 find_well_echo、副手 coil，按行旅图样装配（84 秒）,find_well_echo×1、coil×1,
+cofire:travel_fire_kite,逐烟纸鸢,已记录路径,锻造台主手 find_ember_feather、副手 reed_paper，按行旅图样装配（84 秒）,find_ember_feather×1、paper×1,
+cofire:travel_frost_compass,寻隙罗盘,已记录路径,锻造台主手 find_rift_frost、副手 ore_void，按行旅图样装配（116 秒）,find_rift_frost×1、ore_void×1,
+cofire:travel_glass_skiff,分水轻舟,已记录路径,锻造台主手 find_river_glass、副手 scale_cord，按行旅图样装配（100 秒）,find_river_glass×1、scale_cord×1,
+cofire:travel_jade_litter,并肩行辇,已记录路径,锻造台主手 find_step_jade、副手 scale_cord，按行旅图样装配（108 秒）,find_step_jade×1、scale_cord×1,
+cofire:travel_listening_ring,遥答环,已记录路径,锻造台主手 find_bell_dew、副手 alloy，按行旅图样装配（100 秒）,find_bell_dew×1、alloy×1,
+cofire:travel_marrow_box,镇颠行箧,已记录路径,锻造台主手 find_tide_marrow、副手 lining_hide，按行旅图样装配（108 秒）,find_tide_marrow×1、hide×1,
+cofire:travel_moth_coat,藏灯斗篷,已记录路径,锻造台主手 find_pale_moth、副手 lining_hide，按行旅图样装配（92 秒）,find_pale_moth×1、hide×1,
+cofire:travel_mud_lamp,照泥提灯,已记录路径,锻造台主手 find_moon_silt、副手 timber，按行旅图样装配（68 秒）,find_moon_silt×1、timber×1,
+cofire:travel_oath_cabin,长守行庐,已记录路径,锻造台主手 find_vow_gold、副手 ore_join，按行旅图样装配（124 秒）,find_vow_gold×1、ore_join×1,
+cofire:travel_rain_step,倒雨踏盘,已记录路径,锻造台主手 find_mirror_rain、副手 ringing_iron，按行旅图样装配（92 秒）,find_mirror_rain×1、iron×1,
+cofire:travel_seed_cask,莲房渡囊,已记录路径,锻造台主手 find_hollow_seed、副手 moon_silk，按行旅图样装配（116 秒）,find_hollow_seed×1、cloth×1,
+cofire:travel_sky_anchor,坠星舟锚,已记录路径,锻造台主手 find_sky_iron、副手 scale_cord，按行旅图样装配（132 秒）,find_sky_iron×1、scale_cord×1,
+cofire:travel_wax_case,六角采药匣,已记录路径,锻造台主手 find_bee_wax、副手 lining_hide，按行旅图样装配（68 秒）,find_bee_wax×1、hide×1,

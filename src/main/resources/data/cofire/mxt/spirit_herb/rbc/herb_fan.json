@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    "cofire:rbc/crop_herb_fan"
+  ],
+  "growth": {
+    "mature_age": 1,
+    "max_age": 3,
+    "growth_rate": 0.0002777777777777778,
+    "condition": {
+      "type": "cofire:plant_site",
+      "region": "ridgewet",
+      "soil": "rock",
+      "substrate": [
+        "minecraft:grass_block",
+        "minecraft:dirt",
+        "minecraft:coarse_dirt",
+        "minecraft:gravel",
+        "minecraft:stone",
+        "minecraft:moss_block",
+        "minecraft:mud"
+      ],
+      "water": 1
+    },
+    "wild_age": 1,
+    "drops": [
+      "cofire:herb_fan"
+    ]
+  },
+  "thermal_bias": 0,
+  "main_effects": {
+    "cofire:rbc/essence/herb_fan": 1
+  }
+}

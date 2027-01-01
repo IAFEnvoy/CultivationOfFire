@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:rough_12",
+    "cofire:cord",
+    "cofire:resin"
+  ],
+  "result": {
+    "id": "cofire:scale_cord",
+    "count": 1
+  }
+}

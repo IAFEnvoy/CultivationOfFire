@@ -1,0 +1,24 @@
+{
+  "parent": "cofire:guide/natural_manual",
+  "criteria": {
+    "started": {
+      "trigger": "cofire:meditate",
+      "conditions": {
+        "definition": "cofire:hearth"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.meditate.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.meditate.description"
+    },
+    "announce_to_chat": false,
+    "frame": "task"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "animal": "minecraft:armadillo",
+  "tool": "cofire:poultice_0",
+  "result": "cofire:beast_lizard_b",
+  "group": "cofire:lizard",
+  "site": "warm_day",
+  "heal": 4
+}

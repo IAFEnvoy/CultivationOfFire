@@ -1,0 +1,41 @@
+{
+  "name": "芦雪渊火",
+  "foundation": "minecraft:quartz_block",
+  "neighbor": "minecraft:glowstone",
+  "moisture": false,
+  "vents": "WEW",
+  "temperature": 625,
+  "rate": 4,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 15368954,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "gift": {
+    "tier": 3,
+    "required": 10,
+    "offering": "minecraft:diamond",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 14
+      },
+      {
+        "kind": "simmer",
+        "strength": 15
+      }
+    ],
+    "study": {
+      "realm": "cofire:jindan",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 4
+    }
+  }
+}

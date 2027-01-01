@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:iron_sword",
+    "minecraft:ender_pearl",
+    "minecraft:prismarine_shard"
+  ],
+  "result": {
+    "id": "mxt:technique_book",
+    "components": {
+      "mxt:technique": "cofire:school_sword"
+    }
+  }
+}

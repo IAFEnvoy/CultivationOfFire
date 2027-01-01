@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:magma_cream",
+  "auxiliary": "minecraft:blaze_powder",
+  "catalyst": "minecraft:sugar",
+  "nature": "cofire:purge",
+  "result": "cofire:ember_guard",
+  "hint": "岩浆膏 → 烈焰粉 → 糖 → 凝丹",
+  "min_heat": 340,
+  "max_heat": 500,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 56,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 113,
+      "high": 272
+    },
+    "catalyst": {
+      "low": 226,
+      "high": 340
+    }
+  }
+}

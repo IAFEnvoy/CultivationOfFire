@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:lotus_furnace",
+    "cofire:ringing_iron",
+    "cofire:ringing_iron",
+    "cofire:ringing_iron",
+    "minecraft:copper_block"
+  ],
+  "result": {
+    "id": "cofire:great_furnace",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "items": "cofire:smoke_sword",
+  "spirit_capacity": {
+    "cofire:hearth": 24
+  },
+  "abilities": [
+    "cofire:sight"
+  ],
+  "hold_ticks": 30,
+  "require_owner": false,
+  "element": "cofire:metal"
+}

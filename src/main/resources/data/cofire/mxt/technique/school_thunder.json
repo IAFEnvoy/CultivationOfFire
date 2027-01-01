@@ -1,0 +1,52 @@
+{
+  "primary_color": "#597AD6",
+  "secondary_color": "#EBD894",
+  "learn_time": 100,
+  "learn_condition": {
+    "type": "mxt:realm",
+    "realm": "cofire:heti",
+    "comparison": ">="
+  },
+  "default_level": "cofire:practice_1",
+  "mastery_resource": "cofire:practice_school_thunder",
+  "configuration": {
+    "cofire:practice_1": {
+      "condition": {
+        "type": "mxt:realm",
+        "realm": "cofire:heti",
+        "comparison": ">="
+      },
+      "ability": "cofire:thunder_poles"
+    },
+    "cofire:practice_2": {
+      "condition": {
+        "type": "mxt:realm",
+        "realm": "cofire:heti",
+        "comparison": ">="
+      },
+      "ability": "cofire:thunder_arc"
+    },
+    "cofire:practice_3": {
+      "condition": {
+        "type": "mxt:realm",
+        "realm": "cofire:heti",
+        "comparison": ">="
+      }
+    },
+    "cofire:practice_4": {
+      "condition": {
+        "type": "mxt:realm",
+        "realm": "cofire:heti",
+        "comparison": ">="
+      }
+    },
+    "cofire:practice_5": {
+      "condition": {
+        "type": "mxt:realm",
+        "realm": "cofire:heti",
+        "comparison": ">="
+      },
+      "ability": "cofire:thunder_ground"
+    }
+  }
+}

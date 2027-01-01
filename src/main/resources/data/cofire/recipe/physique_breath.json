@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:diamond",
+    "minecraft:amethyst_shard",
+    "minecraft:nautilus_shell"
+  ],
+  "result": {
+    "id": "mxt:physique",
+    "components": {
+      "mxt:physique": "cofire:breath"
+    }
+  }
+}

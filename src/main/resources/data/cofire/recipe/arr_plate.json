@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:ringing_iron",
+    "cofire:coil",
+    "cofire:clear_lens"
+  ],
+  "result": {
+    "id": "cofire:arr_plate",
+    "count": 1
+  }
+}

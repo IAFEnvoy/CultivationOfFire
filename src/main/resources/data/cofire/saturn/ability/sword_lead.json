@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:iron_sword"
+  },
+  "cooldown": 80,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 8
+    }
+  ],
+  "condition": {
+    "type": "cofire:workshop_ready",
+    "move": 9
+  },
+  "entity_action": {
+    "type": "cofire:workshop_art",
+    "move": 9
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strokes": "9:72 63 54 45 36 27 38 47 56 65 74 83",
+  "inscription": "cofire:formula_5_combat",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 100,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:huashen",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.formula_5_combat",
+  "binder": "cofire:nature_flood"
+}

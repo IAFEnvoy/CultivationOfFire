@@ -1,0 +1,27 @@
+{
+  "strokes": "6:13 23 32 43 / 24 33 43 54",
+  "inscription": "cofire:sg_dry",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 80,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:lianqi",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.sg_dry",
+  "pigment": "cinnabar"
+}

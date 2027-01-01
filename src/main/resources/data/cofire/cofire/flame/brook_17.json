@@ -1,0 +1,37 @@
+{
+  "name": "枫影微火",
+  "foundation": "minecraft:moss_block",
+  "neighbor": "minecraft:lantern",
+  "moisture": false,
+  "vents": "EEE",
+  "temperature": 755,
+  "rate": 3,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 14573236,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 3
+    }
+  ],
+  "gift": {
+    "tier": 1,
+    "required": 0,
+    "offering": "minecraft:charcoal",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 5
+      }
+    ],
+    "study": {
+      "realm": "cofire:lianqi",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 0
+    }
+  }
+}

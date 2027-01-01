@@ -1,0 +1,37 @@
+{
+  "name": "听雨火",
+  "foundation": "minecraft:blackstone",
+  "neighbor": "minecraft:lava",
+  "moisture": true,
+  "vents": "EWE",
+  "temperature": 420,
+  "rate": 3,
+  "boost": 0,
+  "steady": true,
+  "rescue": true,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 5
+    }
+  ],
+  "color": 6678778,
+  "gift": {
+    "tier": 1,
+    "required": 0,
+    "offering": "minecraft:charcoal",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 2
+      }
+    ],
+    "study": {
+      "realm": "cofire:lianqi",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 0
+    }
+  }
+}

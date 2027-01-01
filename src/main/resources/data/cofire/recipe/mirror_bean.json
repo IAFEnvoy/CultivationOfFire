@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:carrot",
+    "minecraft:wheat_seeds",
+    "minecraft:amethyst_shard"
+  ],
+  "result": {
+    "id": "cofire:mirror_bean",
+    "count": 2
+  }
+}

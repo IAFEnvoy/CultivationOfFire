@@ -1,0 +1,29 @@
+{
+  "strokes": "541236|7896!",
+  "inscription": "cofire:survey",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 5
+    },
+    {
+      "type": "saturn:item",
+      "items": "cofire:glass_sedge",
+      "amount": 1
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 120,
+  "split": true,
+  "layered_substrate": "cofire:ink_silk",
+  "bridges": [
+    "541236|78B6!",
+    "547896|12B6!"
+  ]
+}

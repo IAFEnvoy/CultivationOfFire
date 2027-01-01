@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:moss"
+  ],
+  "result": {
+    "id": "cofire:stone_crust",
+    "count": 1
+  }
+}

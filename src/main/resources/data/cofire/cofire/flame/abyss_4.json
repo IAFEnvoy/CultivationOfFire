@@ -1,0 +1,41 @@
+{
+  "name": "草萤渊火",
+  "foundation": "minecraft:deepslate",
+  "neighbor": "minecraft:magma_block",
+  "moisture": false,
+  "vents": "EWW",
+  "temperature": 585,
+  "rate": 7,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 3445214,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "gift": {
+    "tier": 3,
+    "required": 10,
+    "offering": "minecraft:diamond",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 14
+      },
+      {
+        "kind": "shelter",
+        "strength": 15
+      }
+    ],
+    "study": {
+      "realm": "cofire:jindan",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 4
+    }
+  }
+}

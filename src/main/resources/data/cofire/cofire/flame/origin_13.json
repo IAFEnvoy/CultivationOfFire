@@ -1,0 +1,41 @@
+{
+  "name": "茶烟道火",
+  "foundation": "minecraft:blue_ice",
+  "neighbor": "minecraft:conduit",
+  "moisture": true,
+  "vents": "WEE",
+  "temperature": 855,
+  "rate": 8,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 12730542,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 15
+    }
+  ],
+  "gift": {
+    "tier": 5,
+    "required": 45,
+    "offering": "minecraft:netherite_ingot",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 27
+      },
+      {
+        "kind": "simmer",
+        "strength": 28
+      }
+    ],
+    "study": {
+      "realm": "cofire:huashen",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 12
+    }
+  }
+}

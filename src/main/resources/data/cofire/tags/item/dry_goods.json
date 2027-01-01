@@ -1,0 +1,27 @@
+{
+  "values": [
+    "cofire:cord",
+    "cofire:lining_hide",
+    "cofire:salt",
+    "cofire:char",
+    "cofire:reed_paper",
+    "cofire:dry_rush",
+    "cofire:moon_silk",
+    "cofire:ringing_iron",
+    "cofire:rough_4",
+    "cofire:rough_11",
+    "cofire:rough_12",
+    "cofire:rough_13",
+    "minecraft:paper",
+    "minecraft:string",
+    "minecraft:leather",
+    "minecraft:charcoal",
+    "minecraft:coal",
+    "minecraft:dried_kelp",
+    "minecraft:wheat",
+    "minecraft:wheat_seeds",
+    "minecraft:gunpowder",
+    "minecraft:bone_meal",
+    "minecraft:redstone"
+  ]
+}

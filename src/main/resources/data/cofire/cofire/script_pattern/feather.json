@@ -1,0 +1,19 @@
+{
+  "strokes": "587412|9632!",
+  "split": true,
+  "inscription": "cofire:feather",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 80
+}

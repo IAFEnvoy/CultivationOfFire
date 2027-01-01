@@ -1,0 +1,9 @@
+{
+  "color": "#F8D879",
+  "overcomes": [
+    {
+      "elements": "cofire:wood",
+      "multiplier": 1.12
+    }
+  ]
+}

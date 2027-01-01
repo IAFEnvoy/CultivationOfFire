@@ -1,0 +1,11 @@
+{
+  "priority": -100,
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "aura": {
+    "cofire:hearth": {
+      "amount": 100
+    }
+  }
+}

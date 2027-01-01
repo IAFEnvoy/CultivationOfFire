@@ -1,0 +1,6 @@
+{
+  "type": "cofire:ember_shot",
+  "range": 10,
+  "dry_damage": 3,
+  "rain_damage": 1
+}

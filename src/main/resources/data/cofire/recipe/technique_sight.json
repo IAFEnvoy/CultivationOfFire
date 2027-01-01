@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:amethyst_shard",
+    "minecraft:glow_ink_sac"
+  ],
+  "result": {
+    "id": "mxt:technique_book",
+    "components": {
+      "mxt:technique": "cofire:sight"
+    }
+  }
+}

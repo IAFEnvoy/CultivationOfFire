@@ -1,0 +1,28 @@
+{
+  "strokes": "6:21 31 41 52 / 23 34 35 25",
+  "inscription": "cofire:sg_rub",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 10
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 100,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:zhuji",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.sg_rub",
+  "substrate": "cofire:ink_silk",
+  "pigment": "cinnabar"
+}

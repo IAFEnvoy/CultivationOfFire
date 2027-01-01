@@ -1,0 +1,5 @@
+{
+  "priority": -100,
+  "tick_interval": 20,
+  "absorb_amount": 1
+}

@@ -1,0 +1,27 @@
+{
+  "strokes": "9:23 33 43 53 54 55 56 67 76 65 64 63",
+  "inscription": "cofire:formula_4_survey",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 8
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 100,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:yuanying",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.formula_4_survey",
+  "binder": "cofire:herb_crater"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#cofire:rbc/plant_coldwood",
+  "features": [
+    "cofire:rbc/plants/pine",
+    "cofire:rbc/plants/herb_wax"
+  ],
+  "step": "vegetal_decoration"
+}

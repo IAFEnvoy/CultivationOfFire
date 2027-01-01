@@ -1,0 +1,21 @@
+{
+  "blank": [
+    3,
+    2,
+    1
+  ],
+  "target": [
+    1,
+    1,
+    1
+  ],
+  "product": "cofire:shadeglass",
+  "waste": "cofire:glass_chip",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 4
+    }
+  ]
+}

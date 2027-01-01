@@ -1,0 +1,41 @@
+{
+  "name": "稻香渊火",
+  "foundation": "minecraft:dark_prismarine",
+  "neighbor": "minecraft:glowstone",
+  "moisture": false,
+  "vents": "WWW",
+  "temperature": 825,
+  "rate": 4,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 14578553,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "gift": {
+    "tier": 3,
+    "required": 10,
+    "offering": "minecraft:diamond",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 15
+      },
+      {
+        "kind": "simmer",
+        "strength": 16
+      }
+    ],
+    "study": {
+      "realm": "cofire:jindan",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 4
+    }
+  }
+}

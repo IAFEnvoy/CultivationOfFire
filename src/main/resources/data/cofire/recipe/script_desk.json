@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:cartography_table",
+    "minecraft:copper_ingot",
+    "#minecraft:planks"
+  ],
+  "result": {
+    "id": "cofire:script_desk",
+    "count": 1
+  }
+}

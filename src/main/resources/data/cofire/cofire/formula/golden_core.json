@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:golden_carrot",
+  "auxiliary": "minecraft:honeycomb",
+  "catalyst": "minecraft:glowstone_dust",
+  "nature": "cofire:restore",
+  "result": "cofire:golden_core",
+  "hint": "抱元结金丹 · 金胡萝卜、蜜脾、荧石粉 · 开炉10灵，备齐突破条件后服用，破境回18灵",
+  "min_heat": 340,
+  "max_heat": 500,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 10
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 56,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 113,
+      "high": 272
+    },
+    "catalyst": {
+      "low": 226,
+      "high": 340
+    }
+  }
+}

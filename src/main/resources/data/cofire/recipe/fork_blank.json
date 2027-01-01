@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:alloy",
+    "cofire:lining_hide",
+    "cofire:scale_cord"
+  ],
+  "result": {
+    "id": "cofire:fork_blank"
+  }
+}

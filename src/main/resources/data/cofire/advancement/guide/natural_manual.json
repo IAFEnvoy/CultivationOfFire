@@ -1,0 +1,28 @@
+{
+  "parent": "cofire:guide/natural_furnace",
+  "criteria": {
+    "manual": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:manual"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:manual"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.natural_manual.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.natural_manual.description"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  }
+}

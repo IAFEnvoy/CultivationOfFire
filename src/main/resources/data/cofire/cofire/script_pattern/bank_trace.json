@@ -1,0 +1,29 @@
+{
+  "strokes": "8541258",
+  "inscription": "cofire:bank_trace",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 10
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 120,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:heti",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.bank_trace",
+  "substrate": "cofire:ink_foil",
+  "binder": "cofire:herb_rift",
+  "sample": "minecraft:oak_pressure_plate"
+}

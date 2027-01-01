@@ -1,0 +1,16 @@
+{
+  "handbook.reader.failed": "Could not open the handbook. Check the Markdown files and reader assets in your resource packs.",
+  "handbook.reader.search": "Search",
+  "handbook.reader.close": "Close ×",
+  "handbook.reader.prev": "‹ Prev",
+  "handbook.reader.next": "Next ›",
+  "handbook.reader.empty": "No matches",
+  "handbook.reader.retry": "Try another word or clear the search.",
+  "handbook.reader.hits": "%s matches",
+  "handbook.reader.seal": "F",
+  "handbook.reader.contents": "Contents",
+  "handbook.reader.cover": "Cover",
+  "handbook.reader.hard": "Hard cover",
+  "handbook.reader.soft": "Soft cover",
+  "handbook.reader.bookmark": "Index"
+}

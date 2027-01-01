@@ -1,0 +1,21 @@
+{
+  "family": "string",
+  "seconds": 85,
+  "left": 2,
+  "right": 4,
+  "product": "cofire:g_bow",
+  "scrap": "cofire:cord",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 8
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ]
+}

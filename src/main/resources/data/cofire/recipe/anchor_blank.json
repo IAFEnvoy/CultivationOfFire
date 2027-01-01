@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:alloy",
+    "cofire:alloy",
+    "cofire:cell",
+    "cofire:cell",
+    "cofire:coil"
+  ],
+  "result": {
+    "id": "cofire:anchor_blank"
+  }
+}

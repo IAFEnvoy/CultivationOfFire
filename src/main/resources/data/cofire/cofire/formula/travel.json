@@ -1,0 +1,40 @@
+{
+  "main": "cofire:moss",
+  "auxiliary": [
+    "cofire:salt",
+    "cofire:clear_dew"
+  ],
+  "catalyst": "minecraft:charcoal",
+  "nature": "cofire:rbc/essence/moss",
+  "result": "cofire:travel",
+  "hint": "石衣 → 盐花或澄露 → 木炭 · 开炉18灵 · 防冻30秒，着火时禁服",
+  "min_heat": 330,
+  "max_heat": 460,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 18
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 60,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 120,
+      "high": 270
+    },
+    "catalyst": {
+      "low": 220,
+      "high": 340
+    }
+  }
+}

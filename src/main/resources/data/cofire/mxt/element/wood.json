@@ -1,0 +1,9 @@
+{
+  "color": "#85C773",
+  "overcomes": [
+    {
+      "elements": "cofire:earth",
+      "multiplier": 1.12
+    }
+  ]
+}

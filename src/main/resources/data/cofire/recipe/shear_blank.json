@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:alloy",
+    "cofire:clear_lens",
+    "cofire:cord"
+  ],
+  "result": {
+    "id": "cofire:shear_blank"
+  }
+}

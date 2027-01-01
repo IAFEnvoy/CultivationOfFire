@@ -1,0 +1,41 @@
+{
+  "name": "荷风星焰",
+  "foundation": "minecraft:lapis_block",
+  "neighbor": "minecraft:lodestone",
+  "moisture": false,
+  "vents": "EEW",
+  "temperature": 830,
+  "rate": 8,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 14592820,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "gift": {
+    "tier": 4,
+    "required": 24,
+    "offering": "minecraft:echo_shard",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 21
+      },
+      {
+        "kind": "shelter",
+        "strength": 22
+      }
+    ],
+    "study": {
+      "realm": "cofire:yuanying",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 8
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "mxt:free_flight",
+  "hidden": true,
+  "icon": {
+    "id": "minecraft:ender_eye"
+  },
+  "priority": 60,
+  "condition": {
+    "type": "mxt:realm",
+    "realm": "cofire:hedao"
+  },
+  "horizontal_speed": 22.4,
+  "sprint_multiplier": 1.25,
+  "max_horizontal_speed": 28,
+  "ascent_speed": 10,
+  "descent_speed": 10,
+  "altitude": {
+    "type": "mxt:surface",
+    "height": 384
+  },
+  "soft_limit": 4,
+  "takeoff_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 3
+    }
+  ],
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 2
+    }
+  ],
+  "cost_interval": 60,
+  "failure_policy": "safe_descent",
+  "sprint_cost_multiplier": 1.5
+}

@@ -1,0 +1,37 @@
+{
+  "name": "夕照微火",
+  "foundation": "minecraft:calcite",
+  "neighbor": "minecraft:lantern",
+  "moisture": false,
+  "vents": "EWW",
+  "temperature": 655,
+  "rate": 3,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 11162306,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 3
+    }
+  ],
+  "gift": {
+    "tier": 1,
+    "required": 0,
+    "offering": "minecraft:charcoal",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 4
+      }
+    ],
+    "study": {
+      "realm": "cofire:lianqi",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 0
+    }
+  }
+}

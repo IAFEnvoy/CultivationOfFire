@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:ender_eye",
+  "auxiliary": "minecraft:blaze_powder",
+  "catalyst": "minecraft:ghast_tear",
+  "nature": "cofire:restore",
+  "result": "cofire:nascent_soul",
+  "hint": "凝神化婴丹 · 末影之眼、烈焰粉、恶魂之泪 · 开炉15灵，备齐突破条件后服用，破境回24灵",
+  "min_heat": 340,
+  "max_heat": 500,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 15
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 56,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 113,
+      "high": 272
+    },
+    "catalyst": {
+      "low": 226,
+      "high": 340
+    }
+  }
+}

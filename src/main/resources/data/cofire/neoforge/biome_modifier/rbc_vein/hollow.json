@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_mountain",
+  "features": "cofire:rbc_vein/hollow",
+  "step": "underground_ores"
+}

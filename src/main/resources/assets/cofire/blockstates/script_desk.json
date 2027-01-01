@@ -1,0 +1,25 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "cofire:block/script_desk_base"
+      }
+    },
+    {
+      "apply": {
+        "model": "cofire:block/script_desk_paper"
+      },
+      "when": {
+        "paper": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "cofire:block/script_desk_pen"
+      },
+      "when": {
+        "pen": "true"
+      }
+    }
+  ]
+}

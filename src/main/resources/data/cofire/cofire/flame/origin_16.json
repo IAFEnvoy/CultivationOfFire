@@ -1,0 +1,41 @@
+{
+  "name": "稻香道火",
+  "foundation": "minecraft:diamond_block",
+  "neighbor": "minecraft:dragon_head",
+  "moisture": false,
+  "vents": "WWW",
+  "temperature": 915,
+  "rate": 6,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 8349122,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 15
+    }
+  ],
+  "gift": {
+    "tier": 5,
+    "required": 45,
+    "offering": "minecraft:netherite_ingot",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 27
+      },
+      {
+        "kind": "simmer",
+        "strength": 28
+      }
+    ],
+    "study": {
+      "realm": "cofire:huashen",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 12
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:resin",
+    "cofire:rough_7"
+  ],
+  "result": {
+    "id": "cofire:ember_core",
+    "count": 1
+  }
+}

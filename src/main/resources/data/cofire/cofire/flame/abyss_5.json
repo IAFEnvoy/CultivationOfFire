@@ -1,0 +1,41 @@
+{
+  "name": "桃溪渊火",
+  "foundation": "minecraft:deepslate",
+  "neighbor": "minecraft:enchanting_table",
+  "moisture": false,
+  "vents": "WEE",
+  "temperature": 605,
+  "rate": 8,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 10994203,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 9
+    }
+  ],
+  "gift": {
+    "tier": 3,
+    "required": 10,
+    "offering": "minecraft:diamond",
+    "powers": [
+      {
+        "kind": "strike",
+        "strength": 14
+      },
+      {
+        "kind": "temper",
+        "strength": 15
+      }
+    ],
+    "study": {
+      "realm": "cofire:jindan",
+      "affinity": "cofire:wick",
+      "craft": "FORGING",
+      "practice": 4
+    }
+  }
+}

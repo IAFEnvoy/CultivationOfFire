@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cofire:lining_hide",
+    "cofire:lining_hide",
+    "cofire:cell",
+    "cofire:coil"
+  ],
+  "result": {
+    "id": "cofire:step_blank"
+  }
+}

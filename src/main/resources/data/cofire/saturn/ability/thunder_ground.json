@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:copper_ingot"
+  },
+  "cooldown": 240,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 21
+    }
+  ],
+  "condition": {
+    "type": "cofire:thunder_ready",
+    "move": 2
+  },
+  "entity_action": {
+    "type": "cofire:thunder_art",
+    "move": 2
+  }
+}

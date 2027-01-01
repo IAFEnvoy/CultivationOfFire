@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "cofire:block/glass_sedge_patch",
+    "particle": "cofire:block/glass_sedge_patch"
+  }
+}

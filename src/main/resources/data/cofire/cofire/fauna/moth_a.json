@@ -1,0 +1,7 @@
+{
+  "animal": "minecraft:bat",
+  "tool": "minecraft:glass_bottle",
+  "result": "cofire:beast_moth_a",
+  "group": "cofire:moth",
+  "site": "cave_light"
+}

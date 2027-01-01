@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:glass_bottle"
+  },
+  "cooldown": 240,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 18
+    }
+  ],
+  "condition": {
+    "type": "cofire:workshop_ready",
+    "move": 5
+  },
+  "entity_action": {
+    "type": "cofire:workshop_art",
+    "move": 5
+  }
+}

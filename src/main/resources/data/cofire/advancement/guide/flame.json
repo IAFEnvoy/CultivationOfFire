@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "held": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cofire:rain_lamp"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cofire:rain_lamp"
+    },
+    "title": {
+      "translate": "advancement.cofire.route.flame.title"
+    },
+    "description": {
+      "translate": "advancement.cofire.route.flame.description"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "cofire:guide/start"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "溪石星焰",
+  "foundation": "minecraft:lapis_block",
+  "neighbor": "minecraft:sea_lantern",
+  "moisture": true,
+  "vents": "WWE",
+  "temperature": 770,
+  "rate": 5,
+  "boost": 0,
+  "steady": false,
+  "rescue": false,
+  "color": 10608243,
+  "bond_costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "gift": {
+    "tier": 4,
+    "required": 24,
+    "offering": "minecraft:echo_shard",
+    "powers": [
+      {
+        "kind": "mend",
+        "strength": 21
+      },
+      {
+        "kind": "strike",
+        "strength": 22
+      }
+    ],
+    "study": {
+      "realm": "cofire:yuanying",
+      "affinity": "cofire:surf",
+      "craft": "ALCHEMY",
+      "practice": 8
+    }
+  }
+}

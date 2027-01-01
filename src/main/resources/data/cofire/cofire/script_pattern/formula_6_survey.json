@@ -1,0 +1,29 @@
+{
+  "strokes": "9:24 34 43 54 / 53 44 45 56 / 47 56 65 74",
+  "inscription": "cofire:formula_6_survey",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 10
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 140,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:huashen",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.formula_6_survey",
+  "pigment": "cinnabar",
+  "binder": "cofire:echo_shuttle",
+  "sample": "cofire:stride_core"
+}

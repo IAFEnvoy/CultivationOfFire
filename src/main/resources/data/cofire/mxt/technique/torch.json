@@ -1,0 +1,45 @@
+{
+  "primary_color": "#D04423",
+  "secondary_color": "#F6B556",
+  "learn_time": 60,
+  "learn_condition": {
+    "type": "mxt:has_realm",
+    "aura": "cofire:hearth"
+  },
+  "default_level": "cofire:practice_1",
+  "mastery_resource": "cofire:practice_torch",
+  "configuration": {
+    "cofire:practice_1": {
+      "condition": {
+        "type": "mxt:has_realm",
+        "aura": "cofire:hearth"
+      },
+      "ability": "cofire:spark"
+    },
+    "cofire:practice_2": {
+      "condition": {
+        "type": "mxt:has_realm",
+        "aura": "cofire:hearth"
+      }
+    },
+    "cofire:practice_3": {
+      "condition": {
+        "type": "mxt:has_realm",
+        "aura": "cofire:hearth"
+      }
+    },
+    "cofire:practice_4": {
+      "condition": {
+        "type": "mxt:has_realm",
+        "aura": "cofire:hearth"
+      }
+    },
+    "cofire:practice_5": {
+      "condition": {
+        "type": "mxt:has_realm",
+        "aura": "cofire:hearth"
+      },
+      "ability": "cofire:torch_wall"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "main": "minecraft:allium",
+  "auxiliary": "minecraft:spider_eye",
+  "catalyst": "minecraft:sugar",
+  "nature": "cofire:sight",
+  "result": "cofire:clear_mind",
+  "hint": "绒球葱 → 蜘蛛眼 → 糖 → 凝丹",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 5
+    }
+  ],
+  "min_heat": 340,
+  "max_heat": 500,
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "heating": {
+    "extract": {
+      "low": 56,
+      "high": 170
+    },
+    "auxiliary": {
+      "low": 113,
+      "high": 272
+    },
+    "catalyst": {
+      "low": 226,
+      "high": 340
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "strokes": "6:12 22 32 42 52 53 54 44 34 24 14 13",
+  "inscription": "cofire:sg_probe",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 12
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 140,
+  "conditions": [
+    {
+      "type": "mxt:realm",
+      "realm": "cofire:yuanying",
+      "comparison": ">="
+    }
+  ],
+  "requirement": "cofire.paper.requirement.sg_probe",
+  "substrate": "cofire:ink_silk",
+  "pigment": "sig_ink"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "saturn:active",
+  "icon": {
+    "id": "minecraft:lightning_rod"
+  },
+  "cooldown": 80,
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 8
+    }
+  ],
+  "condition": {
+    "type": "cofire:thunder_ready",
+    "move": 0
+  },
+  "entity_action": {
+    "type": "cofire:thunder_art",
+    "move": 0
+  }
+}

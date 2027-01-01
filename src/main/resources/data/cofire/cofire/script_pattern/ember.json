@@ -1,0 +1,19 @@
+{
+  "pigment": "cinnabar",
+  "strokes": "852^",
+  "inscription": "cofire:ember",
+  "costs": [
+    {
+      "type": "saturn:resource",
+      "resource": "cofire:hearth",
+      "amount": 6
+    }
+  ],
+  "grades": [
+    "cofire:low",
+    "cofire:middle",
+    "cofire:high",
+    "cofire:perfect"
+  ],
+  "dry_ticks": 80
+}
